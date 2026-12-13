@@ -1,0 +1,2364 @@
+[
+  {
+    "id": "pub-001-27",
+    "slug": "pub-001-27",
+    "name": "貝掛音頭",
+    "reading": "貝掛音頭",
+    "summary": "大阪府阪南市（指出森神社周辺）に伝わる盆踊り・小歌形式の地域音頭。近代（1910年頃）からの歴史を持ち、一度は中断・衰退を経験したものの、地元保存会の尽力によって復活・継承されている。",
+    "rootsSummary": "大阪府阪南市の地域共同体に根ざした盆踊り・小歌形式の地域音頭であり、公的アーカイブ記録によれば近代（1910年頃）に起源が確認される。阪南市指定無形民俗文化財として地域文化の記憶を留めており、一度は中断・衰退を経験したものの、地元保存会の尽力によって復活・継承されている。",
+    "scope": "local",
+    "prefectures": [
+      "27"
+    ],
+    "category": "local_folk",
+    "originYear": 1910,
+    "originEra": "近代（1910年頃）",
+    "originType": "buddhist",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 36,
+    "awarenessScore": 24,
+    "generationalScore": 30,
+    "trend": "flat",
+    "declineReasons": [
+      "depopulation_aging",
+      "community_decline"
+    ],
+    "scoreRationale": "阪南市指定無形民俗文化財として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "阪南市指定無形民俗文化財 貝掛音頭",
+        "author": "泉州民俗芸能記録作成実行委員会企画制作",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "阪南市指定無形民俗文化財",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/hannan-city/catalog/c000001105",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-002-27",
+    "slug": "pub-002-27",
+    "name": "尾崎くどき",
+    "reading": "尾崎くどき",
+    "summary": "大阪府阪南市（西本願寺尾崎別院周辺）に伝わる盆踊り・小歌形式の地域音頭。近代（1998年頃）からの歴史を持ち、一度は中断・衰退を経験したものの、地元保存会の尽力によって復活・継承されている。",
+    "rootsSummary": "大阪府阪南市の地域共同体に根ざした盆踊り・小歌形式の地域音頭であり、公的アーカイブ記録によれば近代（1998年頃）に起源が確認される。阪南市指定無形民俗文化財として地域文化の記憶を留めており、一度は中断・衰退を経験したものの、地元保存会の尽力によって復活・継承されている。",
+    "scope": "local",
+    "prefectures": [
+      "27"
+    ],
+    "category": "local_folk",
+    "originYear": 1998,
+    "originEra": "近代（1998年頃）",
+    "originType": "buddhist",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 36,
+    "awarenessScore": 24,
+    "generationalScore": 30,
+    "trend": "flat",
+    "declineReasons": [
+      "depopulation_aging",
+      "community_decline"
+    ],
+    "scoreRationale": "阪南市指定無形民俗文化財として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "阪南市指定無形民俗文化財 尾崎くどき",
+        "author": "布施良雄撮影／尾崎町盆踊り保存会企画製作",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "阪南市指定無形民俗文化財",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/hannan-city/catalog/c000001205",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-003-27",
+    "slug": "pub-003-27",
+    "name": "箱作の盆踊り",
+    "reading": "箱作の盆踊り",
+    "summary": "大阪府阪南市（加茂神社周辺）に伝わる盆踊り・小歌形式の地域音頭。江戸時代後期からの歴史を持ち、一度は中断・衰退を経験したものの、地元保存会の尽力によって復活・継承されている。",
+    "rootsSummary": "大阪府阪南市の地域共同体に根ざした盆踊り・小歌形式の地域音頭であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。阪南市指定無形民俗文化財として地域文化の記憶を留めており、一度は中断・衰退を経験したものの、地元保存会の尽力によって復活・継承されている。",
+    "scope": "local",
+    "prefectures": [
+      "27"
+    ],
+    "category": "local_folk",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "buddhist",
+    "season": "summer",
+    "typicalDate": "8月頃（地域開催）",
+    "months": [
+      8
+    ],
+    "practiceScore": 36,
+    "awarenessScore": 24,
+    "generationalScore": 30,
+    "trend": "flat",
+    "declineReasons": [
+      "depopulation_aging",
+      "community_decline"
+    ],
+    "scoreRationale": "阪南市指定無形民俗文化財として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "阪南市指定無形民俗文化財 箱作の盆踊り",
+        "author": "泉州民俗芸能記録作成実行委員会企画制作",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "阪南市指定無形民俗文化財",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/hannan-city/catalog/c000001005",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-004-27",
+    "slug": "pub-004-27",
+    "name": "自然田 瑞宝寺の鉦講",
+    "reading": "自然田 瑞宝寺の鉦講",
+    "summary": "大阪府阪南市（瑞宝寺周辺）に伝わる講中・念仏などの地域信仰行事。江戸時代中期からの歴史を持ち、自治体の無形民俗文化財指定や地元保存会のもとで継承が図られている。",
+    "rootsSummary": "大阪府阪南市の地域共同体に根ざした講中・念仏などの地域信仰行事であり、公的アーカイブ記録によれば江戸時代中期に起源が確認される。阪南市指定無形民俗文化財として地域文化の記憶を留めており、自治体の無形民俗文化財指定や地元保存会のもとで継承が図られている。",
+    "scope": "local",
+    "prefectures": [
+      "27"
+    ],
+    "category": "faith",
+    "originYear": 1720,
+    "originEra": "江戸時代中期",
+    "originType": "buddhist",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 44,
+    "awarenessScore": 24,
+    "generationalScore": 34,
+    "trend": "flat",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "阪南市指定無形民俗文化財として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "阪南市指定無形民俗文化財 自然田 瑞宝寺の鉦講",
+        "author": "布施良雄撮影",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "阪南市指定無形民俗文化財",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/hannan-city/catalog/c000000305",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-005-24",
+    "slug": "pub-005-24",
+    "name": "都波岐神社中戸流獅子舞",
+    "reading": "都波岐神社中戸流獅子舞",
+    "summary": "三重県四日市市（都波岐神社周辺）に伝わる神楽・獅子舞などの奉納民俗芸能。近世以前（地域伝承）からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "三重県四日市市の地域共同体に根ざした神楽・獅子舞などの奉納民俗芸能であり、公的アーカイブ記録によれば近世以前（地域伝承）に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "24"
+    ],
+    "category": "local_folk",
+    "originYear": 1750,
+    "originEra": "近世以前（地域伝承）",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "都波岐神社中戸流獅子舞",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/suzukabunkazai/catalog/ct007073",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-006-13",
+    "slug": "pub-006-13",
+    "name": "梯子乗りと木遣り歌",
+    "reading": "梯子乗りと木遣り歌",
+    "summary": "東京都に伝わる地域固有の年中行事・民俗儀礼。明治〜大正期からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "東京都の地域共同体に根ざした地域固有の年中行事・民俗儀礼であり、公的アーカイブ記録によれば明治〜大正期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "13"
+    ],
+    "category": "local_folk",
+    "originYear": 1905,
+    "originEra": "明治〜大正期",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月・7月頃（地域開催）",
+    "months": [
+      1,
+      7
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "梯子乗りと木遣り歌",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/funabashi-digital-museum/catalog/mp000480-2022",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-007-23",
+    "slug": "pub-007-23",
+    "name": "信級中原流太々神楽囃子",
+    "reading": "信級中原流太々神楽囃子",
+    "summary": "愛知県信州新町（當信神社周辺）に伝わる神楽・獅子舞などの奉納民俗芸能。明治〜大正期からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "愛知県信州新町の地域共同体に根ざした神楽・獅子舞などの奉納民俗芸能であり、公的アーカイブ記録によれば明治〜大正期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "23"
+    ],
+    "category": "local_folk",
+    "originYear": 1905,
+    "originEra": "明治〜大正期",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "4月頃（地域開催）",
+    "months": [
+      4
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "信級中原流太々神楽囃子",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/nagano-city/catalog/cc00004461",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-008-35",
+    "slug": "pub-008-35",
+    "name": "居能盆踊り",
+    "reading": "居能盆踊り",
+    "summary": "山口県下関市（三嶋神社周辺）に伝わる盆踊り・小歌形式の地域音頭。近世以前（地域伝承）からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "山口県下関市の地域共同体に根ざした盆踊り・小歌形式の地域音頭であり、公的アーカイブ記録によれば近世以前（地域伝承）に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "35"
+    ],
+    "category": "local_folk",
+    "originYear": 1750,
+    "originEra": "近世以前（地域伝承）",
+    "originType": "buddhist",
+    "season": "summer",
+    "typicalDate": "8月頃（地域開催）",
+    "months": [
+      8
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "居能盆踊り",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/ube-city-boe/catalog/mp000650-200050",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-009-24",
+    "slug": "pub-009-24",
+    "name": "岩戸神楽舞",
+    "reading": "岩戸神楽舞",
+    "summary": "三重県道祖地区に伝わる神楽・獅子舞などの奉納民俗芸能。江戸時代後期からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "三重県道祖地区の地域共同体に根ざした神楽・獅子舞などの奉納民俗芸能であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "24"
+    ],
+    "category": "local_folk",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "12月頃（地域開催）",
+    "months": [
+      12
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "岩戸神楽舞",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/ube-city-boe/catalog/mp000260-200050",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-010-11",
+    "slug": "pub-010-11",
+    "name": "大宮前里神楽",
+    "reading": "大宮前里神楽",
+    "summary": "埼玉県中野区（善福寺周辺）に伝わる神楽・獅子舞などの奉納民俗芸能。明治〜大正期からの歴史を持ち、自治体の無形民俗文化財指定や地元保存会のもとで継承が図られている。",
+    "rootsSummary": "埼玉県中野区の地域共同体に根ざした神楽・獅子舞などの奉納民俗芸能であり、公的アーカイブ記録によれば明治〜大正期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、自治体の無形民俗文化財指定や地元保存会のもとで継承が図られている。",
+    "scope": "local",
+    "prefectures": [
+      "11"
+    ],
+    "category": "local_folk",
+    "originYear": 1905,
+    "originEra": "明治〜大正期",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "4月頃（地域開催）",
+    "months": [
+      4
+    ],
+    "practiceScore": 44,
+    "awarenessScore": 24,
+    "generationalScore": 34,
+    "trend": "flat",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "大宮前里神楽",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/suginami-city/catalog/mus-000703",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-011-15",
+    "slug": "pub-011-15",
+    "name": "芦ノ尻の道祖神祭り",
+    "reading": "芦ノ尻の道祖神祭り",
+    "summary": "新潟県に伝わる地域固有の年中行事・民俗儀礼。近世以前（地域伝承）からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "新潟県の地域共同体に根ざした地域固有の年中行事・民俗儀礼であり、公的アーカイブ記録によれば近世以前（地域伝承）に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "15"
+    ],
+    "category": "local_folk",
+    "originYear": 1750,
+    "originEra": "近世以前（地域伝承）",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月頃（地域開催）",
+    "months": [
+      1
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "芦ノ尻の道祖神祭り",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/nagano-city/catalog/cc00004234",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-012-20",
+    "slug": "pub-012-20",
+    "name": "勢獅子",
+    "reading": "勢獅子",
+    "summary": "長野県松代伊勢町（千曲市稲荷周辺）に伝わる神楽・獅子舞などの奉納民俗芸能。江戸時代後期からの歴史を持ち、自治体の無形民俗文化財指定や地元保存会のもとで継承が図られている。",
+    "rootsSummary": "長野県松代伊勢町の地域共同体に根ざした神楽・獅子舞などの奉納民俗芸能であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、自治体の無形民俗文化財指定や地元保存会のもとで継承が図られている。",
+    "scope": "local",
+    "prefectures": [
+      "20"
+    ],
+    "category": "local_folk",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 44,
+    "awarenessScore": 24,
+    "generationalScore": 34,
+    "trend": "flat",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "勢獅子",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/nagano-city/catalog/cc00004369",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-013-32",
+    "slug": "pub-013-32",
+    "name": "岡田屋百手神事",
+    "reading": "岡田屋百手神事",
+    "summary": "島根県に伝わる地域固有の年中行事・民俗儀礼。近世以前（地域伝承）からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "島根県の地域共同体に根ざした地域固有の年中行事・民俗儀礼であり、公的アーカイブ記録によれば近世以前（地域伝承）に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "32"
+    ],
+    "category": "local_folk",
+    "originYear": 1750,
+    "originEra": "近世以前（地域伝承）",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "3月頃（地域開催）",
+    "months": [
+      3
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "岡田屋百手神事",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/ube-city-boe/catalog/mp000640-200050",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-014-12",
+    "slug": "pub-014-12",
+    "name": "下総三山の七年祭り",
+    "reading": "下総三山の七年祭り",
+    "summary": "千葉県船橋市（二宮神社周辺）に伝わる地域固有の年中行事・民俗儀礼。近世以前（地域伝承）からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "千葉県船橋市の地域共同体に根ざした地域固有の年中行事・民俗儀礼であり、公的アーカイブ記録によれば近世以前（地域伝承）に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "12"
+    ],
+    "category": "local_folk",
+    "originYear": 1750,
+    "originEra": "近世以前（地域伝承）",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "9月・11月頃（地域開催）",
+    "months": [
+      9,
+      11
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "下総三山の七年祭り",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/funabashi-digital-museum/catalog/mp000270-2022",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-015-20",
+    "slug": "pub-015-20",
+    "name": "川口太神楽",
+    "reading": "川口太神楽",
+    "summary": "長野県千曲市（健大岡神社周辺）に伝わる神楽・獅子舞などの奉納民俗芸能。江戸時代中期からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "長野県千曲市の地域共同体に根ざした神楽・獅子舞などの奉納民俗芸能であり、公的アーカイブ記録によれば江戸時代中期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "20"
+    ],
+    "category": "local_folk",
+    "originYear": 1720,
+    "originEra": "江戸時代中期",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "4月頃（地域開催）",
+    "months": [
+      4
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "川口太神楽",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/nagano-city/catalog/cc00004365",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-016-14",
+    "slug": "pub-016-14",
+    "name": "海老名のささら踊り",
+    "reading": "海老名のささら踊り",
+    "summary": "神奈川県奈川県海老名市（現大谷八幡宮周辺）に伝わる祭礼を彩る伝統囃子・太鼓芸能。江戸時代後期からの歴史を持ち、自治体の無形民俗文化財指定や地元保存会のもとで継承が図られている。",
+    "rootsSummary": "神奈川県奈川県海老名市の地域共同体に根ざした祭礼を彩る伝統囃子・太鼓芸能であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、自治体の無形民俗文化財指定や地元保存会のもとで継承が図られている。",
+    "scope": "local",
+    "prefectures": [
+      "14"
+    ],
+    "category": "local_folk",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "2月頃（地域開催）",
+    "months": [
+      2
+    ],
+    "practiceScore": 44,
+    "awarenessScore": 24,
+    "generationalScore": 34,
+    "trend": "flat",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "海老名のささら踊り",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/ebina-city/catalog/photo08-028",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-017-20",
+    "slug": "pub-017-20",
+    "name": "戸隠神社太々神楽",
+    "reading": "戸隠神社太々神楽",
+    "summary": "長野県（戸隠神社周辺）に伝わる講中・念仏などの地域信仰行事。明治〜大正期からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "長野県の地域共同体に根ざした講中・念仏などの地域信仰行事であり、公的アーカイブ記録によれば明治〜大正期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "20"
+    ],
+    "category": "faith",
+    "originYear": 1905,
+    "originEra": "明治〜大正期",
+    "originType": "buddhist",
+    "season": "spring",
+    "typicalDate": "4月頃（地域開催）",
+    "months": [
+      4
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "戸隠神社太々神楽",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/nagano-city/catalog/cc00004478",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-018-20",
+    "slug": "pub-018-20",
+    "name": "高井穂神社の赤熊（奴巻）",
+    "reading": "高井穂神社の赤熊（奴巻）",
+    "summary": "長野県坂上田村（高井穂神社周辺）に伝わる藩政期の格式を伝える祭礼行列。江戸時代中期からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "長野県坂上田村の地域共同体に根ざした藩政期の格式を伝える祭礼行列であり、公的アーカイブ記録によれば江戸時代中期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "20"
+    ],
+    "category": "local_folk",
+    "originYear": 1720,
+    "originEra": "江戸時代中期",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "高井穂神社の赤熊（奴巻）",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/nagano-city/catalog/cc00004190",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-019-20",
+    "slug": "pub-019-20",
+    "name": "長谷及び越のドンドヤキ（長谷地区平）",
+    "reading": "長谷及び越のドンドヤキ（長谷地区平）",
+    "summary": "長野県長谷地区（善光寺周辺）に伝わる地域固有の年中行事・民俗儀礼。江戸時代後期からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "長野県長谷地区の地域共同体に根ざした地域固有の年中行事・民俗儀礼であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "20"
+    ],
+    "category": "local_folk",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月頃（地域開催）",
+    "months": [
+      1
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "長谷及び越のドンドヤキ（長谷地区平）",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/nagano-city/catalog/cc00004152",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-020-04",
+    "slug": "pub-020-04",
+    "name": "塩竈神社",
+    "reading": "塩竈神社",
+    "summary": "宮城県宮城県塩竃市（塩竈神社周辺）に伝わる地域固有の年中行事・民俗儀礼。江戸時代後期からの歴史を持ち、自治体の無形民俗文化財指定や地元保存会のもとで継承が図られている。",
+    "rootsSummary": "宮城県宮城県塩竃市の地域共同体に根ざした地域固有の年中行事・民俗儀礼であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、自治体の無形民俗文化財指定や地元保存会のもとで継承が図られている。",
+    "scope": "local",
+    "prefectures": [
+      "04"
+    ],
+    "category": "local_folk",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "3月・9月頃（地域開催）",
+    "months": [
+      3,
+      9
+    ],
+    "practiceScore": 44,
+    "awarenessScore": 24,
+    "generationalScore": 34,
+    "trend": "flat",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "塩竈神社",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/nagano-city/catalog/cc00004362",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-021-27",
+    "slug": "pub-021-27",
+    "name": "來田家石工用具",
+    "reading": "來田家石工用具",
+    "summary": "大阪府阪南市に伝わる地域固有の年中行事・民俗儀礼。近世以前（地域伝承）からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "大阪府阪南市の地域共同体に根ざした地域固有の年中行事・民俗儀礼であり、公的アーカイブ記録によれば近世以前（地域伝承）に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "27"
+    ],
+    "category": "local_folk",
+    "originYear": 1750,
+    "originEra": "近世以前（地域伝承）",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "6月頃（地域開催）",
+    "months": [
+      6
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "來田家石工用具",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/hannan-city/catalog/c000001400",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-022-27",
+    "slug": "pub-022-27",
+    "name": "孝行臼",
+    "reading": "孝行臼",
+    "summary": "大阪府に伝わる地域固有の年中行事・民俗儀礼。近世以前（地域伝承）からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "大阪府の地域共同体に根ざした地域固有の年中行事・民俗儀礼であり、公的アーカイブ記録によれば近世以前（地域伝承）に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "27"
+    ],
+    "category": "local_folk",
+    "originYear": 1750,
+    "originEra": "近世以前（地域伝承）",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "孝行臼",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/hannan-city/catalog/c000001700",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-023-27",
+    "slug": "pub-023-27",
+    "name": "大阪湾南岸のタコツボ漁具",
+    "reading": "大阪湾南岸のタコツボ漁具",
+    "summary": "大阪府に伝わる地域固有の年中行事・民俗儀礼。近世以前（地域伝承）からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "大阪府の地域共同体に根ざした地域固有の年中行事・民俗儀礼であり、公的アーカイブ記録によれば近世以前（地域伝承）に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "27"
+    ],
+    "category": "local_folk",
+    "originYear": 1750,
+    "originEra": "近世以前（地域伝承）",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "大阪湾南岸のタコツボ漁具",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/hannan-city/catalog/c000002700",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-024-31",
+    "slug": "pub-024-31",
+    "name": "日根郡鳥取郷の製糖用具",
+    "reading": "日根郡鳥取郷の製糖用具",
+    "summary": "鳥取県阪南市に伝わる地域固有の年中行事・民俗儀礼。江戸時代後期からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "鳥取県阪南市の地域共同体に根ざした地域固有の年中行事・民俗儀礼であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "local_folk",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "日根郡鳥取郷の製糖用具",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/hannan-city/catalog/c000002900",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-025-20",
+    "slug": "pub-025-20",
+    "name": "東横田の虫送り行事",
+    "reading": "東横田の虫送り行事",
+    "summary": "長野県東横田地区（横田神社周辺）に伝わる講中・念仏などの地域信仰行事。江戸時代後期からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "長野県東横田地区の地域共同体に根ざした講中・念仏などの地域信仰行事であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "20"
+    ],
+    "category": "faith",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "buddhist",
+    "season": "summer",
+    "typicalDate": "8月頃（地域開催）",
+    "months": [
+      8
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "東横田の虫送り行事",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/nagano-city/catalog/cc00004520",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-026-24",
+    "slug": "pub-026-24",
+    "name": "獅子神楽",
+    "reading": "獅子神楽",
+    "summary": "三重県（春日神社周辺）に伝わる神楽・獅子舞などの奉納民俗芸能。近世以前（地域伝承）からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "三重県の地域共同体に根ざした神楽・獅子舞などの奉納民俗芸能であり、公的アーカイブ記録によれば近世以前（地域伝承）に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "24"
+    ],
+    "category": "local_folk",
+    "originYear": 1750,
+    "originEra": "近世以前（地域伝承）",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "4月頃（地域開催）",
+    "months": [
+      4
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "獅子神楽",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/iga-city/catalog/mp403560-100040",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-027-12",
+    "slug": "pub-027-12",
+    "name": "引き出し",
+    "reading": "引き出し",
+    "summary": "千葉県回大網白里市に伝わる地域固有の年中行事・民俗儀礼。近世以前（地域伝承）からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "千葉県回大網白里市の地域共同体に根ざした地域固有の年中行事・民俗儀礼であり、公的アーカイブ記録によれば近世以前（地域伝承）に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "12"
+    ],
+    "category": "local_folk",
+    "originYear": 1750,
+    "originEra": "近世以前（地域伝承）",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "11月頃（地域開催）",
+    "months": [
+      11
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "引き出し",
+        "author": "出演者:永田獅子旭連",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/oamishirasato-city/catalog/mp200020-200010",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-028-21",
+    "slug": "pub-028-21",
+    "name": "土岐打囃子（土岐市無形民俗文化財）",
+    "reading": "土岐打囃子（土岐市無形民俗文化財）",
+    "summary": "岐阜県土岐市に伝わる祭礼を彩る伝統囃子・太鼓芸能。江戸時代後期からの歴史を持ち、自治体の無形民俗文化財指定や地元保存会のもとで継承が図られている。",
+    "rootsSummary": "岐阜県土岐市の地域共同体に根ざした祭礼を彩る伝統囃子・太鼓芸能であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、自治体の無形民俗文化財指定や地元保存会のもとで継承が図られている。",
+    "scope": "local",
+    "prefectures": [
+      "21"
+    ],
+    "category": "local_folk",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 44,
+    "awarenessScore": 24,
+    "generationalScore": 34,
+    "trend": "flat",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "土岐打囃子（土岐市無形民俗文化財）",
+        "author": "土岐市",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://sitereports.nabunken.go.jp/video/1094",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-029-12",
+    "slug": "pub-029-12",
+    "name": "印西伝統芸能フェスティバル（ダイジェスト）",
+    "reading": "印西伝統芸能フェスティバル（ダイジェスト）",
+    "summary": "千葉県千葉県印西市に伝わる神楽・獅子舞などの奉納民俗芸能。江戸時代後期からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "千葉県千葉県印西市の地域共同体に根ざした神楽・獅子舞などの奉納民俗芸能であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "12"
+    ],
+    "category": "local_folk",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "12月頃（地域開催）",
+    "months": [
+      12
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "印西伝統芸能フェスティバル（ダイジェスト）",
+        "author": "印西市",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://sitereports.nabunken.go.jp/video/987",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-030-30",
+    "slug": "pub-030-30",
+    "name": "旧谷山家住宅と塩津のいな踊り",
+    "reading": "旧谷山家住宅と塩津のいな踊り",
+    "summary": "和歌山県海南市に伝わる地域固有の年中行事・民俗儀礼。江戸時代後期からの歴史を持ち、自治体の無形民俗文化財指定や地元保存会のもとで継承が図られている。",
+    "rootsSummary": "和歌山県海南市の地域共同体に根ざした地域固有の年中行事・民俗儀礼であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、自治体の無形民俗文化財指定や地元保存会のもとで継承が図られている。",
+    "scope": "local",
+    "prefectures": [
+      "30"
+    ],
+    "category": "local_folk",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 44,
+    "awarenessScore": 24,
+    "generationalScore": 34,
+    "trend": "flat",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "旧谷山家住宅と塩津のいな踊り",
+        "author": "和歌山県教育委員会",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://sitereports.nabunken.go.jp/video/903",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-031-12",
+    "slug": "pub-031-12",
+    "name": "木積の箕をつくる　千葉県匝瑳市木積」 disc1",
+    "reading": "木積の箕をつくる　千葉県匝瑳市木積」 disc1",
+    "summary": "千葉県千葉県匝瑳市に伝わる地域固有の年中行事・民俗儀礼。江戸時代後期からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "千葉県千葉県匝瑳市の地域共同体に根ざした地域固有の年中行事・民俗儀礼であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "12"
+    ],
+    "category": "local_folk",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "「木積の箕をつくる　千葉県匝瑳市木積」 disc1",
+        "author": "東京文化財研究所",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://sitereports.nabunken.go.jp/video/477",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-032-04",
+    "slug": "pub-032-04",
+    "name": "みやぎ文化財チャンネル」の紹介動画（15秒CM）",
+    "reading": "みやぎ文化財チャンネル」の紹介動画（15秒CM）",
+    "summary": "宮城県に伝わる地域固有の年中行事・民俗儀礼。江戸時代後期からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "宮城県の地域共同体に根ざした地域固有の年中行事・民俗儀礼であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "04"
+    ],
+    "category": "local_folk",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "「みやぎ文化財チャンネル」の紹介動画（15秒CM）",
+        "author": "宮城県教育委員会",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://sitereports.nabunken.go.jp/video/1231",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-033-12",
+    "slug": "pub-033-12",
+    "name": "木積の箕をつくる　千葉県匝瑳市木積」 disc3",
+    "reading": "木積の箕をつくる　千葉県匝瑳市木積」 disc3",
+    "summary": "千葉県千葉県匝瑳市に伝わる地域固有の年中行事・民俗儀礼。江戸時代後期からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "千葉県千葉県匝瑳市の地域共同体に根ざした地域固有の年中行事・民俗儀礼であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "12"
+    ],
+    "category": "local_folk",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "「木積の箕をつくる　千葉県匝瑳市木積」 disc3",
+        "author": "東京文化財研究所",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://sitereports.nabunken.go.jp/video/475",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-034-12",
+    "slug": "pub-034-12",
+    "name": "木積の箕をつくる　千葉県匝瑳市木積」 disc2",
+    "reading": "木積の箕をつくる　千葉県匝瑳市木積」 disc2",
+    "summary": "千葉県千葉県匝瑳市に伝わる地域固有の年中行事・民俗儀礼。江戸時代後期からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "千葉県千葉県匝瑳市の地域共同体に根ざした地域固有の年中行事・民俗儀礼であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "12"
+    ],
+    "category": "local_folk",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "「木積の箕をつくる　千葉県匝瑳市木積」 disc2",
+        "author": "東京文化財研究所",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://sitereports.nabunken.go.jp/video/476",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-035-01",
+    "slug": "pub-035-01",
+    "name": "令和６年度　松前神楽公開公演",
+    "reading": "令和６年度　松前神楽公開公演",
+    "summary": "北海道北海道松前町に伝わる神楽・獅子舞などの奉納民俗芸能。近世以前（地域伝承）からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "北海道北海道松前町の地域共同体に根ざした神楽・獅子舞などの奉納民俗芸能であり、公的アーカイブ記録によれば近世以前（地域伝承）に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "01"
+    ],
+    "category": "local_folk",
+    "originYear": 1750,
+    "originEra": "近世以前（地域伝承）",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "4月頃（地域開催）",
+    "months": [
+      4
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "令和６年度　松前神楽公開公演",
+        "author": "松前町",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://sitereports.nabunken.go.jp/video/1400",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-036-47",
+    "slug": "pub-036-47",
+    "name": "アヤグ",
+    "reading": "アヤグ",
+    "summary": "沖縄県沖縄県南城市に伝わる地域固有の年中行事・民俗儀礼。江戸時代後期からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "沖縄県沖縄県南城市の地域共同体に根ざした地域固有の年中行事・民俗儀礼であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "47"
+    ],
+    "category": "local_folk",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "アヤグ",
+        "author": "南城市",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://sitereports.nabunken.go.jp/video/554",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-037-47",
+    "slug": "pub-037-47",
+    "name": "寄鍬（ゆしぐぇー）",
+    "reading": "寄鍬（ゆしぐぇー）",
+    "summary": "沖縄県沖縄県南城市に伝わる地域固有の年中行事・民俗儀礼。江戸時代後期からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "沖縄県沖縄県南城市の地域共同体に根ざした地域固有の年中行事・民俗儀礼であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "47"
+    ],
+    "category": "local_folk",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "寄鍬（ゆしぐぇー）",
+        "author": "南城市",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://sitereports.nabunken.go.jp/video/555",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-038-12",
+    "slug": "pub-038-12",
+    "name": "木積の箕をつくる　千葉県匝瑳市木積」映像記録5分版",
+    "reading": "木積の箕をつくる　千葉県匝瑳市木積」映像記録5分版",
+    "summary": "千葉県千葉県匝瑳市に伝わる地域固有の年中行事・民俗儀礼。江戸時代後期からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "千葉県千葉県匝瑳市の地域共同体に根ざした地域固有の年中行事・民俗儀礼であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "12"
+    ],
+    "category": "local_folk",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "「木積の箕をつくる　千葉県匝瑳市木積」映像記録5分版",
+        "author": "東京文化財研究所",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://sitereports.nabunken.go.jp/video/478",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-039-01",
+    "slug": "pub-039-01",
+    "name": "令和６年度　松前町郷土芸能大公開",
+    "reading": "令和６年度　松前町郷土芸能大公開",
+    "summary": "北海道松前町に伝わる神楽・獅子舞などの奉納民俗芸能。近世以前（地域伝承）からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "北海道松前町の地域共同体に根ざした神楽・獅子舞などの奉納民俗芸能であり、公的アーカイブ記録によれば近世以前（地域伝承）に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "01"
+    ],
+    "category": "local_folk",
+    "originYear": 1750,
+    "originEra": "近世以前（地域伝承）",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "4月頃（地域開催）",
+    "months": [
+      4
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "令和６年度　松前町郷土芸能大公開",
+        "author": "松前町",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://sitereports.nabunken.go.jp/video/1399",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-040-12",
+    "slug": "pub-040-12",
+    "name": "木積の箕をつくる　千葉県匝瑳市木積」 disc4",
+    "reading": "木積の箕をつくる　千葉県匝瑳市木積」 disc4",
+    "summary": "千葉県千葉県匝瑳市に伝わる地域固有の年中行事・民俗儀礼。江戸時代後期からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "千葉県千葉県匝瑳市の地域共同体に根ざした地域固有の年中行事・民俗儀礼であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "12"
+    ],
+    "category": "local_folk",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "「木積の箕をつくる　千葉県匝瑳市木積」 disc4",
+        "author": "東京文化財研究所",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://sitereports.nabunken.go.jp/video/474",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-041-24",
+    "slug": "pub-041-24",
+    "name": "三重県多気郡明和町　前野のお頭神事",
+    "reading": "三重県多気郡明和町　前野のお頭神事",
+    "summary": "三重県県多気郡明和町に伝わる地域固有の年中行事・民俗儀礼。江戸時代中期からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "三重県県多気郡明和町の地域共同体に根ざした地域固有の年中行事・民俗儀礼であり、公的アーカイブ記録によれば江戸時代中期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "24"
+    ],
+    "category": "local_folk",
+    "originYear": 1720,
+    "originEra": "江戸時代中期",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月頃（地域開催）",
+    "months": [
+      1
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "三重県多気郡明和町　前野のお頭神事",
+        "author": "明和町",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://sitereports.nabunken.go.jp/video/206",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-042-12",
+    "slug": "pub-042-12",
+    "name": "木積の箕をつくる　千葉県匝瑳市木積」 disc5",
+    "reading": "木積の箕をつくる　千葉県匝瑳市木積」 disc5",
+    "summary": "千葉県千葉県匝瑳市に伝わる地域固有の年中行事・民俗儀礼。江戸時代後期からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "千葉県千葉県匝瑳市の地域共同体に根ざした地域固有の年中行事・民俗儀礼であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "12"
+    ],
+    "category": "local_folk",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "「木積の箕をつくる　千葉県匝瑳市木積」 disc5",
+        "author": "東京文化財研究所",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://sitereports.nabunken.go.jp/video/473",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-043-24",
+    "slug": "pub-043-24",
+    "name": "三重県多気郡明和町　蓑村虫送り",
+    "reading": "三重県多気郡明和町　蓑村虫送り",
+    "summary": "三重県県多気郡明和町に伝わる祭礼を彩る伝統囃子・太鼓芸能。江戸時代後期からの歴史を持ち、一度は中断・衰退を経験したものの、地元保存会の尽力によって復活・継承されている。",
+    "rootsSummary": "三重県県多気郡明和町の地域共同体に根ざした祭礼を彩る伝統囃子・太鼓芸能であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、一度は中断・衰退を経験したものの、地元保存会の尽力によって復活・継承されている。",
+    "scope": "local",
+    "prefectures": [
+      "24"
+    ],
+    "category": "local_folk",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 36,
+    "awarenessScore": 18,
+    "generationalScore": 30,
+    "trend": "flat",
+    "declineReasons": [
+      "depopulation_aging",
+      "community_decline"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "三重県多気郡明和町　蓑村虫送り",
+        "author": "明和町",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://sitereports.nabunken.go.jp/video/211",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-044-24",
+    "slug": "pub-044-24",
+    "name": "明和遺産～有爾中天王踊～",
+    "reading": "明和遺産～有爾中天王踊～",
+    "summary": "三重県明和町に伝わる祭礼を彩る伝統囃子・太鼓芸能。江戸時代後期からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "三重県明和町の地域共同体に根ざした祭礼を彩る伝統囃子・太鼓芸能であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "24"
+    ],
+    "category": "local_folk",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "明和遺産～有爾中天王踊～",
+        "author": "明和町",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://sitereports.nabunken.go.jp/video/628",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-045-24",
+    "slug": "pub-045-24",
+    "name": "三重県明和町　宇爾櫻神社　天王踊",
+    "reading": "三重県明和町　宇爾櫻神社　天王踊",
+    "summary": "三重県三重県明和町（宇爾櫻神社周辺）に伝わる地域固有の年中行事・民俗儀礼。江戸時代後期からの歴史を持ち、一度は中断・衰退を経験したものの、地元保存会の尽力によって復活・継承されている。",
+    "rootsSummary": "三重県三重県明和町の地域共同体に根ざした地域固有の年中行事・民俗儀礼であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、一度は中断・衰退を経験したものの、地元保存会の尽力によって復活・継承されている。",
+    "scope": "local",
+    "prefectures": [
+      "24"
+    ],
+    "category": "local_folk",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 36,
+    "awarenessScore": 24,
+    "generationalScore": 30,
+    "trend": "flat",
+    "declineReasons": [
+      "depopulation_aging",
+      "community_decline"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "三重県明和町　宇爾櫻神社　天王踊",
+        "author": "明和町",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://sitereports.nabunken.go.jp/video/214",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-046-24",
+    "slug": "pub-046-24",
+    "name": "三重県明和町　佐田西出天王さんのお社塔",
+    "reading": "三重県明和町　佐田西出天王さんのお社塔",
+    "summary": "三重県三重県明和町（津島神社周辺）に伝わる地域固有の年中行事・民俗儀礼。江戸時代後期からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "三重県三重県明和町の地域共同体に根ざした地域固有の年中行事・民俗儀礼であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "24"
+    ],
+    "category": "local_folk",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "三重県明和町　佐田西出天王さんのお社塔",
+        "author": "明和町",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://sitereports.nabunken.go.jp/video/213",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-047-08",
+    "slug": "pub-047-08",
+    "name": "加波山講と加波山の辻祈祷",
+    "reading": "加波山講と加波山の辻祈祷",
+    "summary": "茨城県に伝わる講中・念仏などの地域信仰行事。近世以前（地域伝承）からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "茨城県の地域共同体に根ざした講中・念仏などの地域信仰行事であり、公的アーカイブ記録によれば近世以前（地域伝承）に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "08"
+    ],
+    "category": "faith",
+    "originYear": 1750,
+    "originEra": "近世以前（地域伝承）",
+    "originType": "buddhist",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "加波山講と加波山の辻祈祷 : 真壁の年中行事 加波山の修験道を伝えるまつり",
+        "author": "製作/著作（有）茨城ビデオパック",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/sakuragawa-city/catalog/mv4001030",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-048-16",
+    "slug": "pub-048-16",
+    "name": "道祖神日待占の記録",
+    "reading": "道祖神日待占の記録",
+    "summary": "富山県長野市に伝わる講中・念仏などの地域信仰行事。江戸時代後期からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "富山県長野市の地域共同体に根ざした講中・念仏などの地域信仰行事であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "16"
+    ],
+    "category": "faith",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "buddhist",
+    "season": "winter",
+    "typicalDate": "1月頃（地域開催）",
+    "months": [
+      1
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "道祖神日待占の記録",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/nagano-city/catalog/mc00004869",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-049-26",
+    "slug": "pub-049-26",
+    "name": "〈禁中行事〉四季往来",
+    "reading": "〈禁中行事〉四季往来",
+    "summary": "京都府（旧謙堂周辺）に伝わる講中・念仏などの地域信仰行事。近世以前（地域伝承）からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "京都府の地域共同体に根ざした講中・念仏などの地域信仰行事であり、公的アーカイブ記録によれば近世以前（地域伝承）に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1750,
+    "originEra": "近世以前（地域伝承）",
+    "originType": "buddhist",
+    "season": "winter",
+    "typicalDate": "1月・2月頃（地域開催）",
+    "months": [
+      1,
+      2
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "〈禁中行事〉四季往来",
+        "author": "(〔京都〕小亀勤斎(益英・三左衛門)板)",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/miyoshi-lib/catalog/mp000020",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-050-24",
+    "slug": "pub-050-24",
+    "name": "風間神社太々神楽獅子舞",
+    "reading": "風間神社太々神楽獅子舞",
+    "summary": "三重県現在西風間地区（風間神社周辺）に伝わる神楽・獅子舞などの奉納民俗芸能。江戸時代後期からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "三重県現在西風間地区の地域共同体に根ざした神楽・獅子舞などの奉納民俗芸能であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "24"
+    ],
+    "category": "local_folk",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "風間神社太々神楽獅子舞",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/nagano-city/catalog/cc00004181",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-051-23",
+    "slug": "pub-051-23",
+    "name": "敢国神社の獅子舞",
+    "reading": "敢国神社の獅子舞",
+    "summary": "愛知県（敢国神社周辺）に伝わる神楽・獅子舞などの奉納民俗芸能。近世以前（地域伝承）からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "愛知県の地域共同体に根ざした神楽・獅子舞などの奉納民俗芸能であり、公的アーカイブ記録によれば近世以前（地域伝承）に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "23"
+    ],
+    "category": "local_folk",
+    "originYear": 1750,
+    "originEra": "近世以前（地域伝承）",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月頃（地域開催）",
+    "months": [
+      1
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "敢国神社の獅子舞",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/iga-city/catalog/mp403470-100040",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-052-33",
+    "slug": "pub-052-33",
+    "name": "福石荒神社神楽獅子舞",
+    "reading": "福石荒神社神楽獅子舞",
+    "summary": "岡山県岡山県備前市（福石荒神社周辺）に伝わる盆踊り・小歌形式の地域音頭。近世以前（地域伝承）からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "岡山県岡山県備前市の地域共同体に根ざした盆踊り・小歌形式の地域音頭であり、公的アーカイブ記録によれば近世以前（地域伝承）に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "33"
+    ],
+    "category": "local_folk",
+    "originYear": 1750,
+    "originEra": "近世以前（地域伝承）",
+    "originType": "buddhist",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "福石荒神社神楽獅子舞",
+        "author": "岡山県教育庁文化財課 : オカヤマケンキョウイクチョウブンカザイカ／岡山県教育庁文化財課",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/okayama-pref-digioka/catalog/M2009052016283423849",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-053-24",
+    "slug": "pub-053-24",
+    "name": "犀川神社太神楽",
+    "reading": "犀川神社太神楽",
+    "summary": "三重県四地区（犀川神社周辺）に伝わる神楽・獅子舞などの奉納民俗芸能。江戸時代後期からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "三重県四地区の地域共同体に根ざした神楽・獅子舞などの奉納民俗芸能であり、公的アーカイブ記録によれば江戸時代後期に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "24"
+    ],
+    "category": "local_folk",
+    "originYear": 1820,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "4月頃（地域開催）",
+    "months": [
+      4
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "犀川神社太神楽",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/nagano-city/catalog/cc00004074",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-054-33",
+    "slug": "pub-054-33",
+    "name": "天曵神社宮原獅子舞",
+    "reading": "天曵神社宮原獅子舞",
+    "summary": "岡山県岡山県美作市（天曵神社周辺）に伝わる神楽・獅子舞などの奉納民俗芸能。近世以前（地域伝承）からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "岡山県岡山県美作市の地域共同体に根ざした神楽・獅子舞などの奉納民俗芸能であり、公的アーカイブ記録によれば近世以前（地域伝承）に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "33"
+    ],
+    "category": "local_folk",
+    "originYear": 1750,
+    "originEra": "近世以前（地域伝承）",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "天曵神社宮原獅子舞",
+        "author": "岡山県教育庁文化財課 : オカヤマケンキョウイクチョウブンカザイカ／岡山県教育庁文化財課",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/okayama-pref-digioka/catalog/M2009052013553923824",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-055-23",
+    "slug": "pub-055-23",
+    "name": "赤野田神社太神楽",
+    "reading": "赤野田神社太神楽",
+    "summary": "愛知県地区（赤野田神社周辺）に伝わる神楽・獅子舞などの奉納民俗芸能。近世以前（地域伝承）からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "愛知県地区の地域共同体に根ざした神楽・獅子舞などの奉納民俗芸能であり、公的アーカイブ記録によれば近世以前（地域伝承）に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "23"
+    ],
+    "category": "local_folk",
+    "originYear": 1750,
+    "originEra": "近世以前（地域伝承）",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃（地域開催）",
+    "months": [
+      10
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "赤野田神社太神楽",
+        "author": "ndl",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/nagano-city/catalog/cc00004075",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "pub-056-33",
+    "slug": "pub-056-33",
+    "name": "建部祭り",
+    "reading": "建部祭り",
+    "summary": "岡山県岡山県岡山市（七社八幡宮周辺）に伝わる神楽・獅子舞などの奉納民俗芸能。近世以前（地域伝承）からの歴史を持ち、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "rootsSummary": "岡山県岡山県岡山市の地域共同体に根ざした神楽・獅子舞などの奉納民俗芸能であり、公的アーカイブ記録によれば近世以前（地域伝承）に起源が確認される。地域伝承・公開文化財記録として地域文化の記憶を留めており、地域の暮らしや講組織の中で世代を超えて伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "33"
+    ],
+    "category": "local_folk",
+    "originYear": 1750,
+    "originEra": "近世以前（地域伝承）",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "9月・10月頃（地域開催）",
+    "months": [
+      9,
+      10
+    ],
+    "practiceScore": 26,
+    "awarenessScore": 18,
+    "generationalScore": 20,
+    "trend": "down",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "地域伝承・公開文化財記録として地元での継承努力が続く一方、全国的な認知度は限定的であり、地域担い手と保存状況から算出。",
+    "isCopyrightedSourceInterpreted": true,
+    "sources": [
+      {
+        "type": "official_archive",
+        "title": "建部祭り",
+        "author": "岡山県教育庁文化財課 : オカヤマケンキョウイクチョウブンカザイカ／岡山県教育庁文化財課",
+        "publisherOrJournal": "ジャパンサーチ公開メタデータ（自治体史・文化財記録／事実参照・独自解釈）",
+        "yearOrEra": "地域伝承・公開文化財記録",
+        "excerpt": "インターネット上に一般公開されている著作権保護資料のため本文表現や画像は転載せず、地域・時代・行事形態の客観的事実のみを参照して独自に解説を作成。",
+        "url": "https://adeac.jp/okayama-pref-digioka/catalog/M2009052015410523842",
+        "isAutoCollected": true
+      }
+    ]
+  }
+]

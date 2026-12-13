@@ -1,0 +1,2882 @@
+[
+  {
+    "id": "ed-jurokunichisai",
+    "slug": "jurokunichisai",
+    "name": "十六日祭（ジュールクニチー）",
+    "reading": "じゅうろくにちさい",
+    "summary": "沖縄県宮古・八重山地方や本島北部などで行われる「あの世（グソー）の正月」。親族が先祖の墓前に集まり重箱料理やウチカビを供えて供養する。",
+    "scope": "local",
+    "prefectures": [
+      "47"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "琉球王国時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "旧暦1月16日（2月頃）",
+    "months": [
+      2
+    ],
+    "wikipediaTitle": "十六日祭",
+    "practiceScore": 86,
+    "awarenessScore": 62,
+    "generationalScore": 84,
+    "trend": "flat",
+    "howItWasDone": "旧暦1月16日に親族総出で墓掃除をし、豚肉・かまぼこ・揚げ豆腐等を詰めた重箱（ウサンミ）を供えて三線を弾きながら共食する。",
+    "declineReasons": [],
+    "scoreRationale": "宮古・八重山では学校や職場が半休・休みになる地域もあるほど生活に密着しており地域実施度は極めて高い。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 1,
+      "monthlyViews": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "peakMonth": 3,
+      "fetchedAt": "2026-12-12"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "全国年中行事辞典",
+        "author": "三隅治雄 編著",
+        "publisherOrJournal": "東京堂出版（沖縄県の条）",
+        "yearOrEra": "2007年刊"
+      }
+    ]
+  },
+  {
+    "id": "ed-daimokudate",
+    "slug": "daimokudate",
+    "name": "題目立",
+    "reading": "だいもくたて",
+    "summary": "奈良市上深川町の八柱神社に伝わる国の重要無形民俗文化財・ユネスコ無形文化遺産。17歳前後の若者が独特の抑揚で平家物語等の台詞を朗誦する。",
+    "scope": "local",
+    "prefectures": [
+      "29"
+    ],
+    "category": "local_folk",
+    "originYear": 1450,
+    "originEra": "室町時代（1534年文書記録あり）",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月12日",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "題目立",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E9%A1%8C%E7%9B%AE%E7%AB%8B",
+    "practiceScore": 44,
+    "awarenessScore": 46,
+    "generationalScore": 38,
+    "trend": "flat",
+    "howItWasDone": "弓矢を手にした若者が神社境内に立ち、太鼓や笛の伴奏なしで源平合戦などの口上を一人で節をつけて力強く読み上げる。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "重要無形民俗文化財・ユネスコ遺産として保存されているが、少子化による若者役（上深川地区）の確保が継続課題となっている。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 1466,
+      "monthlyViews": [
+        180,
+        167,
+        122,
+        73,
+        89,
+        92,
+        147,
+        130,
+        108,
+        120,
+        135,
+        103
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-12"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "全国年中行事辞典",
+        "author": "三隅治雄 編著",
+        "publisherOrJournal": "東京堂出版（奈良県の条）",
+        "yearOrEra": "2007年刊"
+      }
+    ]
+  },
+  {
+    "id": "ed-onbe-matsuri",
+    "slug": "onbe-matsuri",
+    "name": "信州のおんべ（三九郎）",
+    "reading": "おんべ・さんくろう",
+    "summary": "長野県各地（松本・安曇野・佐久等）で行われる小正月の火祭り。松飾りや書初め・ダルマを竹のやぐらに積んで燃やし、その火で繭玉（まゆだま）を焼いて食べる。",
+    "scope": "local",
+    "prefectures": [
+      "20"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代以前",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月7日〜15日頃（小正月）",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "三九郎",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%B7%A6%E7%BE%A9%E9%95%B7",
+    "practiceScore": 60,
+    "awarenessScore": 54,
+    "generationalScore": 54,
+    "trend": "flat",
+    "howItWasDone": "子どもたちが地区を回って正月飾りを集めて高さ数メートルのやぐらを組み、点火後に柳の枝に刺した色とりどりの繭玉団子を残り火で焼いて無病息災を祈った。",
+    "declineReasons": [
+      "urbanization_fire_rules",
+      "depopulation_aging"
+    ],
+    "scoreRationale": "長野県内では地域イベントや小学校PTA協力で維持される地区が多い一方、都市部では防火上の制約から縮小もみられる。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Donto19.JPG/330px-Donto19.JPG?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "小正月に行われる火祭りの行事",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E5%B7%A6%E7%BE%A9%E9%95%B7"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 43,
+      "monthlyViews": [
+        9,
+        8,
+        1,
+        5,
+        1,
+        1,
+        3,
+        2,
+        2,
+        2,
+        4,
+        5
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-12"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "年中行事事典（改訂版）",
+        "author": "西角井正慶 編",
+        "publisherOrJournal": "三省堂",
+        "yearOrEra": "2012年刊"
+      }
+    ]
+  },
+  {
+    "id": "ed-itako-kuchiyose",
+    "slug": "itako-kuchiyose",
+    "name": "恐山のイタコの口寄せ",
+    "reading": "いたこのくちよせ",
+    "summary": "青森県下北半島の霊場・恐山大祭などで、目の不自由な女性霊媒師「イタコ」が数珠を鳴らして死者の霊を呼び寄せ語りかける東北特有の民間信仰。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "faith",
+    "originYear": 1750,
+    "originEra": "江戸時代以前",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "7月20日〜24日（恐山大祭）・秋詣り",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "イタコ",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%BF%E3%82%B3",
+    "practiceScore": 24,
+    "awarenessScore": 78,
+    "generationalScore": 16,
+    "trend": "down",
+    "howItWasDone": "オシラサマやイラタカ数珠を手に、依頼者が指定した故人の戒名や命日をもとに祭文を唱え、故人の一人称で家族へメッセージを伝えた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "全国的な知名度は非常に高いが、高齢化と後継者不足により現役のイタコが数名規模まで減少しており消滅危惧（CR）に該当する。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Inako_2006-10-09.jpg/330px-Inako_2006-10-09.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "日本の北東北で口寄せを行う巫女",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%BF%E3%82%B3"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 51367,
+      "monthlyViews": [
+        5084,
+        3930,
+        4438,
+        3666,
+        4035,
+        4116,
+        4334,
+        4767,
+        4060,
+        4230,
+        3512,
+        5195
+      ],
+      "peakMonth": 12,
+      "fetchedAt": "2026-12-12"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "縮刷版 日本民俗事典",
+        "author": "大塚民俗学会 編",
+        "publisherOrJournal": "弘文堂",
+        "yearOrEra": "1994年刊"
+      }
+    ]
+  },
+  {
+    "id": "ed-mizuki-dango",
+    "slug": "mizuki-dango",
+    "name": "みずき団子（団子さし）",
+    "reading": "みずきだんご",
+    "summary": "雪深い東北地方（福島・山形・宮城等）で、小正月に赤い木肌のミズキの枝へ紅白の団子や鯛・小判の飾りを刺して座敷に飾り豊作を願う予祝行事。",
+    "scope": "local",
+    "prefectures": [
+      "07"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代以前",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月14日〜15日（小正月）",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "団子さし",
+    "practiceScore": 38,
+    "awarenessScore": 44,
+    "generationalScore": 32,
+    "trend": "down",
+    "howItWasDone": "冬の雪景色の中で稲の花に見立てた白い団子や小判型の餅をミズキの枝いっぱいに差し、神棚や大黒柱に飾って小正月後に取り外して焼いて食べた。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "道の駅や観光施設・高齢者福祉施設での飾り付けは残るものの、一般家庭でミズキの枝を切り出して団子を刺す習慣は減少している。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "宮本常一 歳時習俗事典",
+        "author": "宮本常一 著／田村善次郎 編",
+        "publisherOrJournal": "八坂書房",
+        "yearOrEra": "2006年刊"
+      }
+    ]
+  },
+  {
+    "id": "ed-kanazawa-himuro",
+    "slug": "kanazawa-himuro",
+    "name": "金沢の氷室開き（氷室饅頭）",
+    "reading": "かなざわのひむろびらき",
+    "summary": "毎年7月1日に夏の無病息災を祈って「氷室饅頭」を食べる石川県金沢市周辺の食習慣。加賀藩が冬の雪を氷室に蓄えて夏に幕府へ献上した歴史に基づく。",
+    "scope": "local",
+    "prefectures": [
+      "17"
+    ],
+    "category": "annual",
+    "originYear": 1650,
+    "originEra": "江戸時代（加賀藩の氷室献上に由来）",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "7月1日",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "氷室饅頭",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E6%B0%B7%E5%AE%A4%E9%A5%85%E9%A0%AD",
+    "practiceScore": 80,
+    "awarenessScore": 68,
+    "generationalScore": 74,
+    "trend": "flat",
+    "howItWasDone": "旧暦6月1日に氷室を開いて氷を取り出した故事にちなみ、7月1日に白・赤・緑の三色の酒饅頭を和菓子店で購入し家族や職場へ配る。",
+    "declineReasons": [],
+    "scoreRationale": "金沢市周辺の生活習慣として極めて定着率が高く、毎年7月1日前の和菓子店は予約で賑わう。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 1953,
+      "monthlyViews": [
+        78,
+        79,
+        36,
+        56,
+        93,
+        686,
+        638,
+        63,
+        82,
+        56,
+        49,
+        37
+      ],
+      "peakMonth": 6,
+      "fetchedAt": "2026-12-12"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "全国年中行事辞典",
+        "author": "三隅治雄 編著",
+        "publisherOrJournal": "東京堂出版（石川県の条）",
+        "yearOrEra": "2007年刊"
+      }
+    ]
+  },
+  {
+    "id": "ed-hiroshima-bontoro",
+    "slug": "hiroshima-bontoro",
+    "name": "安芸門徒の盆灯籠",
+    "reading": "あきもんとのぼんとうろう",
+    "summary": "広島県安芸地域（浄土真宗安芸門徒）のお盆に、竹ひごと色紙で作った華やかな六角灯籠を墓前に多数立てる独自の墓参風景。初盆は白い灯籠を立てる。",
+    "scope": "local",
+    "prefectures": [
+      "34"
+    ],
+    "category": "faith",
+    "originYear": 1800,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月13日〜15日（お盆）",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "盆灯籠",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E7%9B%86%E7%87%88%E7%B1%A0",
+    "practiceScore": 72,
+    "awarenessScore": 58,
+    "generationalScore": 64,
+    "trend": "flat",
+    "howItWasDone": "お盆の時期になるとスーパーや花屋で色とりどりの盆灯籠が販売され、墓前に竹串を刺して並べ、お参り後に燃やしたり片付けたりした。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "広島県南部では現在も夏の原風景として定着しているが、墓地の管理規約（防火等）で持ち帰りが増えるなど変化も見られる。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Bondoro.jpg/330px-Bondoro.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "お盆の時期に墓に供える燈籠型の飾り",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E7%9B%86%E7%87%88%E7%B1%A0"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 28,
+      "monthlyViews": [
+        2,
+        3,
+        0,
+        1,
+        2,
+        0,
+        4,
+        10,
+        1,
+        1,
+        3,
+        1
+      ],
+      "peakMonth": 8,
+      "fetchedAt": "2026-12-12"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "春夏秋冬の年中行事: 日本の暮らしと伝統",
+        "author": "新谷尚紀 著",
+        "publisherOrJournal": "吉川弘文館",
+        "yearOrEra": "2021年刊"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto-minazuki-wagashi",
+    "slug": "kyoto-minazuki-wagashi",
+    "name": "京都の夏越と「水無月」",
+    "reading": "きょうとのみなづき",
+    "summary": "6月30日の夏越の祓に合わせて、氷をかたどった三角のういろうに邪気払いの小豆を乗せた和菓子「水無月」を食べ、半年の厄を落とす京都の風習。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代（宮中の氷室節句の民間化）",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "6月30日",
+    "months": [
+      6
+    ],
+    "wikipediaTitle": "水無月 (和菓子)",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E7%84%A1%E6%9C%88_(%E5%92%8C%E8%8F%93%E5%AD%90)",
+    "practiceScore": 74,
+    "awarenessScore": 72,
+    "generationalScore": 68,
+    "trend": "flat",
+    "howItWasDone": "氷が手に入らなかった庶民が三角形の白い外郎生地で氷を模し、悪魔払いの意味を持つ小豆を上に敷いて6月末に味わった。",
+    "declineReasons": [],
+    "scoreRationale": "京都府内では定番の季節行事食として定着しており、近年は全国の和菓子店やコンビニにも広がりを見せている。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Minaduki_001.jpg/330px-Minaduki_001.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "和菓子の一つ",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E7%84%A1%E6%9C%88_(%E5%92%8C%E8%8F%93%E5%AD%90)"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 13268,
+      "monthlyViews": [
+        582,
+        618,
+        511,
+        474,
+        1336,
+        6617,
+        1560,
+        484,
+        290,
+        275,
+        266,
+        255
+      ],
+      "peakMonth": 6,
+      "fetchedAt": "2026-12-12"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "年中行事事典（改訂版）",
+        "author": "西角井正慶 編",
+        "publisherOrJournal": "三省堂",
+        "yearOrEra": "2012年刊"
+      }
+    ]
+  },
+  {
+    "id": "ed-kawagoe-matsuri",
+    "slug": "kawagoe-matsuri",
+    "name": "川越氷川祭（川越まつり）",
+    "reading": "かわごえまつり",
+    "summary": "370年以上の歴史を持つ埼玉県川越市の氷川神社例大祭。江戸天下祭の様式を受け継ぐ精巧な山車が蔵造りの街並みを練り歩き「曳っかわせ」を行う。",
+    "scope": "local",
+    "prefectures": [
+      "11"
+    ],
+    "category": "local_folk",
+    "originYear": 1648,
+    "originEra": "江戸時代初期（慶安元年・松平信綱の寄進より）",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月第3土曜日・翌日曜日",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "川越氷川祭",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E8%B6%8A%E6%B0%B7%E5%B7%9D%E7%A5%AD",
+    "practiceScore": 84,
+    "awarenessScore": 82,
+    "generationalScore": 78,
+    "trend": "flat",
+    "howItWasDone": "夜の辻で山車同士が向かい合い、提灯を揺らしながらお囃子の競演「曳っかわせ」を繰り広げ、町の若衆が提灯を高く掲げて勝敗を盛り上げた。",
+    "declineReasons": [],
+    "scoreRationale": "ユネスコ無形文化遺産に登録され、地元町内と青年層の熱意により関東有数の秋祭りとして盛況を維持している。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Kawagoe_Festival4.jpg/330px-Kawagoe_Festival4.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "埼玉県川越市の川越氷川神社の祭礼",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E8%B6%8A%E6%B0%B7%E5%B7%9D%E7%A5%AD"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 6270,
+      "monthlyViews": [
+        389,
+        329,
+        231,
+        250,
+        368,
+        273,
+        451,
+        437,
+        544,
+        1916,
+        756,
+        326
+      ],
+      "peakMonth": 10,
+      "fetchedAt": "2026-12-12"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "全国年中行事辞典",
+        "author": "三隅治雄 編著",
+        "publisherOrJournal": "東京堂出版（埼玉県の条）",
+        "yearOrEra": "2007年刊"
+      }
+    ]
+  },
+  {
+    "id": "ed-nagasaki-kunchi",
+    "slug": "nagasaki-kunchi",
+    "name": "長崎くんち",
+    "reading": "ながさきくんち",
+    "summary": "長崎市の諏訪神社秋季大祭。7年に一度回る「踊町」が龍踊・鯨の潮吹き・コッコデショなど和漢洋の要素を取り入れた奉納踊りを披露する。",
+    "scope": "local",
+    "prefectures": [
+      "42"
+    ],
+    "category": "local_folk",
+    "originYear": 1634,
+    "originEra": "江戸時代初期（寛永11年・諏訪神社奉納踊り）",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月7日〜9日",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "長崎くんち",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B4%8E%E3%81%8F%E3%82%93%E3%81%A1",
+    "practiceScore": 86,
+    "awarenessScore": 88,
+    "generationalScore": 82,
+    "trend": "flat",
+    "howItWasDone": "各町内が数年前から準備を重ね、本番では「モッテコーイ」のアンコール掛け声に応えて重い曳き物や龍を何度も回転させた。",
+    "declineReasons": [],
+    "scoreRationale": "町ごとの当番制（踊町）と市民の強い誇りによって、現代都市の祭礼として極めて高い継承度を誇っている。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Jaodori_of_Nagasaki_Kunchi.jpg/330px-Jaodori_of_Nagasaki_Kunchi.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "長崎市のお祭り",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B4%8E%E3%81%8F%E3%82%93%E3%81%A1"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 25278,
+      "monthlyViews": [
+        1603,
+        1230,
+        1025,
+        870,
+        1176,
+        1187,
+        1457,
+        1501,
+        2571,
+        9153,
+        2458,
+        1047
+      ],
+      "peakMonth": 10,
+      "fetchedAt": "2026-12-12"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "全国年中行事辞典",
+        "author": "三隅治雄 編著",
+        "publisherOrJournal": "東京堂出版（長崎県の条）",
+        "yearOrEra": "2007年刊"
+      }
+    ]
+  },
+  {
+    "id": "ed-tsuruoka-bakemono",
+    "slug": "tsuruoka-bakemono",
+    "name": "鶴岡天神祭（化けものまつり）",
+    "reading": "つるおかてんじんさい",
+    "summary": "山形県鶴岡市で性別・年齢を問わず派手な襦袢と編み笠・手ぬぐいで顔を隠し、無言のまま道行く人に酒やジュースを振る舞う異色の祭り。",
+    "scope": "local",
+    "prefectures": [
+      "06"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代後期（菅原道真の配流を見送った故事）",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "5月25日",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "鶴岡天神祭",
+    "practiceScore": 64,
+    "awarenessScore": 52,
+    "generationalScore": 58,
+    "trend": "flat",
+    "howItWasDone": "正体を明かさずに3年間誰にも気づかれずにお参りできれば願いが叶うと伝えられ、徳利と杯を抱えて静かに酒を注いで歩いた。",
+    "declineReasons": [],
+    "scoreRationale": "地域住民と地元若者団体の継続参加により、山形県庄内地方の春を締めくくる風物詩として受け継がれている。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "全国年中行事辞典",
+        "author": "三隅治雄 編著",
+        "publisherOrJournal": "東京堂出版（山形県の条）",
+        "yearOrEra": "2007年刊"
+      }
+    ]
+  },
+  {
+    "id": "ed-iwaki-jangara",
+    "slug": "iwaki-jangara",
+    "name": "いわきのじゃんがら念仏踊り",
+    "reading": "いわきのじゃんがら",
+    "summary": "福島県いわき地方のお盆に、浴衣とたすき掛け姿の青年たちが太鼓と摺鉦を打ち鳴らし、新盆を迎えた家の庭先で輪になって供養する盆行事。",
+    "scope": "local",
+    "prefectures": [
+      "07"
+    ],
+    "category": "faith",
+    "originYear": 1680,
+    "originEra": "江戸時代中期（祐天上人由来説など）",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月13日〜15日（お盆）",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "じゃんがら念仏踊",
+    "practiceScore": 62,
+    "awarenessScore": 56,
+    "generationalScore": 56,
+    "trend": "flat",
+    "howItWasDone": "新盆の家から迎えられると庭先で力強く太鼓を打ち、念仏歌に合わせて腰を落とし跳ねるように踊って故人の霊を慰めた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "市内の保存会や青年団が新盆宅を回る伝統が守られているが、震災後の人口移動や若年人口減への対応が続けられている。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "全国年中行事辞典",
+        "author": "三隅治雄 編著",
+        "publisherOrJournal": "東京堂出版（福島県の条）",
+        "yearOrEra": "2007年刊"
+      }
+    ]
+  },
+  {
+    "id": "ed-izumo-karasade",
+    "slug": "izumo-karasade",
+    "name": "出雲の神等去出祭（カラサデ）",
+    "reading": "いずものからさでさい",
+    "summary": "島根県の出雲大社や万九千神社で、全国から集まった八百万の神々がそれぞれの国へお帰りになるのを見送る「神在月」の最終神事。",
+    "scope": "local",
+    "prefectures": [
+      "32"
+    ],
+    "category": "faith",
+    "originYear": 1100,
+    "originEra": "平安〜中世（神在月の締めくくり）",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "旧暦10月17日・26日頃",
+    "months": [
+      11
+    ],
+    "wikipediaTitle": "神在月",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%84%A1%E6%9C%88",
+    "practiceScore": 68,
+    "awarenessScore": 58,
+    "generationalScore": 56,
+    "trend": "flat",
+    "howItWasDone": "神官が本殿の戸を叩いて神々に旅立ちを促し、氏子や参拝者は静粛に神々を見送り、直会としてぜんざい（神在餅）を味わった。",
+    "declineReasons": [],
+    "scoreRationale": "出雲の地域信仰および冬の出雲観光の象徴行事として、神職と地元氏子により連綿と守られている。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 450,
+      "monthlyViews": [
+        32,
+        27,
+        29,
+        18,
+        32,
+        23,
+        34,
+        30,
+        34,
+        67,
+        74,
+        50
+      ],
+      "peakMonth": 11,
+      "fetchedAt": "2026-12-12"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "知っておきたい 日本の年中行事事典",
+        "author": "菊池健策 著",
+        "publisherOrJournal": "吉川弘文館",
+        "yearOrEra": "2012年刊"
+      }
+    ]
+  },
+  {
+    "id": "ed-miyazaki-hyottoko",
+    "slug": "miyazaki-hyottoko",
+    "name": "日向ひょっとこ夏祭り",
+    "reading": "ひゅうがひょっとこなつまつり",
+    "summary": "赤い着物に白い帯・豆絞りの頬かむりをした「ひょっとこ」「おかめ」「きつね」が独特の腰使いでコミカルに踊る宮崎県日向市の夏行事。",
+    "scope": "local",
+    "prefectures": [
+      "45"
+    ],
+    "category": "local_folk",
+    "originYear": 1900,
+    "originEra": "明治後期〜大正期（橘ひょっとこ踊りの創始）",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月第1金・土曜日",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "日向ひょっとこ夏祭り",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%90%91%E3%81%B2%E3%82%87%E3%81%A3%E3%81%A8%E3%81%93%E5%A4%8F%E7%A5%AD%E3%82%8A",
+    "practiceScore": 76,
+    "awarenessScore": 72,
+    "generationalScore": 72,
+    "trend": "flat",
+    "howItWasDone": "塩見永田地区に伝わる豊作・夫婦和合の踊りを原型に、狐・おかめ・ひょっとこの三役が笛太鼓の軽快な囃子に合わせて通りを踊り歩く。",
+    "declineReasons": [],
+    "scoreRationale": "全国から踊り手が集う参加型祭事として定着しており、若い世代の継承も活発に行われている。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/%E6%97%A5%E5%90%91%E3%81%B2%E3%82%87%E3%81%A3%E3%81%A8%E3%81%93%E5%A4%8F%E7%A5%AD%E3%82%8A%E3%83%91%E3%83%AC%E3%83%BC%E3%83%89.jpg/330px-%E6%97%A5%E5%90%91%E3%81%B2%E3%82%87%E3%81%A3%E3%81%A8%E3%81%93%E5%A4%8F%E7%A5%AD%E3%82%8A%E3%83%91%E3%83%AC%E3%83%BC%E3%83%89.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "日向ひょっとこ夏祭り",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%90%91%E3%81%B2%E3%82%87%E3%81%A3%E3%81%A8%E3%81%93%E5%A4%8F%E7%A5%AD%E3%82%8A"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 6496,
+      "monthlyViews": [
+        570,
+        547,
+        398,
+        424,
+        559,
+        387,
+        668,
+        966,
+        515,
+        576,
+        461,
+        425
+      ],
+      "peakMonth": 8,
+      "fetchedAt": "2026-12-12"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "全国年中行事辞典",
+        "author": "三隅治雄 編著",
+        "publisherOrJournal": "東京堂出版（宮崎県の条）",
+        "yearOrEra": "2007年刊"
+      }
+    ]
+  },
+  {
+    "id": "ed-akita-miyoshi-bonten",
+    "slug": "akita-miyoshi-bonten",
+    "name": "太平山三吉神社の梵天祭",
+    "reading": "みよしじんじゃぼんてんさい",
+    "summary": "秋田市の太平山三吉神社で、五色の布や幣束で飾った重い「梵天」を若者たちが先陣を競って拝殿へ押し込み奉納する「けんか梵天」。",
+    "scope": "local",
+    "prefectures": [
+      "05"
+    ],
+    "category": "faith",
+    "originYear": 1650,
+    "originEra": "江戸時代以前（力の神・三吉霊神の冬祭）",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月17日",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "三吉神社 (秋田市)",
+    "practiceScore": 66,
+    "awarenessScore": 52,
+    "generationalScore": 60,
+    "trend": "flat",
+    "howItWasDone": "厳寒の1月に各町内や職場から担ぎ出された梵天が「ジョヤサ、ジョヤサ」の掛け声とともに激しくぶつかり合いながら本殿を目指した。",
+    "declineReasons": [],
+    "scoreRationale": "秋田市周辺の冬を代表する勇壮な神事として、企業・地域・学生の参加により継続されている。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "全国年中行事辞典",
+        "author": "三隅治雄 編著",
+        "publisherOrJournal": "東京堂出版（秋田県の条）",
+        "yearOrEra": "2007年刊"
+      }
+    ]
+  },
+  {
+    "id": "ed-hatuyama-wakagi",
+    "slug": "hatuyama-wakagi",
+    "name": "初山と若木迎え",
+    "reading": "はつやまとわかぎむかえ",
+    "summary": "新年に初めて山へ入り山の神に酒や餅を供えて、小正月用の若木（ヌルデやミズキ等）や薪を伐り出してくる農山村の仕事始め行事。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1650,
+    "originEra": "江戸時代以前",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月2日〜6日頃（仕事始め）",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "若木迎え",
+    "practiceScore": 18,
+    "awarenessScore": 28,
+    "generationalScore": 14,
+    "trend": "down",
+    "howItWasDone": "恵方に向いた山へ出かけてお神酒と米を山の神に供え、その年の最初の木を伐って自宅へ持ち帰り正月の炉にくべた。",
+    "declineReasons": [
+      "depopulation_aging",
+      "westernization"
+    ],
+    "scoreRationale": "林業や薪炭生活の消滅とともに全国から姿を消し、現代ではごく一部の山村伝承として記憶されるのみとなっている。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.41／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      }
+    ]
+  },
+  {
+    "id": "ed-mikka-shogatsu",
+    "slug": "mikka-shogatsu",
+    "name": "三日正月（とろろ正月）",
+    "reading": "みっかしょうがつ",
+    "summary": "正月三が日の締めくくりに、おせち料理の合間にとろろ汁（麦とろ）を食べて胃腸を整え、無病息災を祈る新春の食習慣。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代以前",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月3日",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "三日とろろ",
+    "practiceScore": 26,
+    "awarenessScore": 42,
+    "generationalScore": 22,
+    "trend": "down",
+    "howItWasDone": "1月3日に自然薯や長芋をすりおろしてだし汁でのばし、麦飯にかけて食べることで風邪予防と長寿を願った。",
+    "declineReasons": [
+      "simplification",
+      "westernization"
+    ],
+    "scoreRationale": "「三が日」の最終日としての意識は残るが、1月3日にとろろを食べる風習は北関東・東北など一部地域を除き薄れつつある。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.45／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      },
+      {
+        "type": "classical_book",
+        "title": "国史大年表",
+        "author": "日置昌一 著",
+        "publisherOrJournal": "平凡社（NDL Lab PDM）",
+        "yearOrEra": "1940年刊",
+        "url": "https://dl.ndl.go.jp/pid/1918373/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-kamagami-toshitori",
+    "slug": "kamagami-toshitori",
+    "name": "釜神様の年取り",
+    "reading": "かまがみさまのとしとり",
+    "summary": "宮城県や岩手県南部の旧家の竈（かまど）の柱に祀られる、いかめしい面の火伏せ・家の守り神「釜神様」へ正月の膳を供える年取り行事。",
+    "scope": "regional",
+    "prefectures": [
+      "04",
+      "03"
+    ],
+    "category": "faith",
+    "originYear": 1650,
+    "originEra": "江戸時代以前",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "12月下旬・1月（小正月）",
+    "months": [
+      1,
+      12
+    ],
+    "wikipediaTitle": "釜神",
+    "practiceScore": 20,
+    "awarenessScore": 34,
+    "generationalScore": 16,
+    "trend": "down",
+    "howItWasDone": "台所の竈の煙で黒光りする木彫りや土製の釜神面を清め、年越しや小正月に餅・魚・お神酒を供えて家内安全と火の用心を祈った。",
+    "declineReasons": [
+      "westernization",
+      "depopulation_aging"
+    ],
+    "scoreRationale": "竈のない現代住宅への建て替えにより釜神様を祀る家庭が激減し、郷土博物館や古民家保存施設で伝えられる存在となっている。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.47／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      }
+    ]
+  },
+  {
+    "id": "ed-tanasagashi",
+    "slug": "tanasagashi",
+    "name": "棚さがし（正月四日の雑炊）",
+    "reading": "たなさがし",
+    "summary": "正月三が日の間に神棚や仏壇へ供えた餅や料理を1月4日に下げ、すべてまとめて雑炊や鍋にして一家で感謝して食べ尽くす行事。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代以前",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月4日",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 22,
+    "generationalScore": 12,
+    "trend": "down",
+    "howItWasDone": "三が日のご馳走の残りと供え物を無駄なく煮込んで「棚さがし雑炊」とし、ハレの日から日常の仕事始めへ区切りをつけた。",
+    "declineReasons": [
+      "simplification",
+      "westernization"
+    ],
+    "scoreRationale": "食品保存や食生活の変化により名称・習慣ともに現代の暮らしからほぼ忘れ去られている。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.56／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      },
+      {
+        "type": "classical_book",
+        "title": "色道大鏡",
+        "author": "畠山箕山 著",
+        "publisherOrJournal": "古典社（NDL Lab PDM）",
+        "yearOrEra": "1930年刊",
+        "url": "https://dl.ndl.go.jp/pid/1464952/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-muika-toshikoshi-kani",
+    "slug": "muika-toshikoshi-kani",
+    "name": "六日年越と蟹の年取り",
+    "reading": "むいかとしこし",
+    "summary": "1月7日の七草を控えた6日の夜を「六日年越（七日正月前夜）」として祝い、関東・甲信の一部では爪を切ったりサワガニを戸口に挟んで厄除けをした古俗。",
+    "scope": "regional",
+    "prefectures": [
+      "13",
+      "14",
+      "19",
+      "20"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代以前",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月6日夜",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "六日年越",
+    "practiceScore": 16,
+    "awarenessScore": 26,
+    "generationalScore": 14,
+    "trend": "down",
+    "howItWasDone": "6日の晩に七草を準備して「唐土の鳥」を囃し、また川蟹を串に刺して戸口へ飾り魔除けとする地域もあった。",
+    "declineReasons": [
+      "westernization",
+      "simplification"
+    ],
+    "scoreRationale": "七草がゆの前夜の「六日年越」という節目意識そのものが現代ではほぼ失われている。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.59／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      }
+    ]
+  },
+  {
+    "id": "ed-awabo-hiebo",
+    "slug": "awabo-hiebo",
+    "name": "粟穂・稗穂（ものづくり）",
+    "reading": "あわぼ・ひえぼ",
+    "summary": "小正月にヌルデや竹の枝を削って粟や稗の大きな穂に見立てた飾りを作り、堆肥の上や庭先へ立てて秋の豊かな収穫を先取りして祈る予祝行事。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1650,
+    "originEra": "江戸時代以前",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月14日（小正月）",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "粟穂稗穂",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E9%A4%85%E8%8A%B1",
+    "practiceScore": 19,
+    "awarenessScore": 28,
+    "generationalScore": 16,
+    "trend": "down",
+    "howItWasDone": "皮を剥いた白い木片を粟穂に、皮付きのものを稗穂に見立てて竹の先へ挿し、たわわに実った穀物の姿を庭に再現した。",
+    "declineReasons": [
+      "depopulation_aging",
+      "westernization"
+    ],
+    "scoreRationale": "雑穀栽培の衰退と農村生活の変容に伴い、一部の資料館再現や保存地区を除き実施が途絶えつつある。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 103,
+      "monthlyViews": [
+        29,
+        12,
+        12,
+        4,
+        2,
+        4,
+        4,
+        4,
+        7,
+        7,
+        8,
+        10
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-12"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.95／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      },
+      {
+        "type": "classical_book",
+        "title": "農と祭",
+        "author": "早川孝太郎 著",
+        "publisherOrJournal": "ぐろりあ・そさえて（NDL Lab PDM）",
+        "yearOrEra": "1942年刊",
+        "url": "https://dl.ndl.go.jp/pid/1460096/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-nogu-no-toshitori",
+    "slug": "nogu-no-toshitori",
+    "name": "農具の年取り",
+    "reading": "のうぐのとしとり",
+    "summary": "一年の農作業を支えた鍬・鎌・臼などの農具をきれいに洗い清め、座敷や土間に並べて鏡餅や松を供え感謝を捧げる農村の年取り儀礼。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1650,
+    "originEra": "江戸時代以前",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "12月31日または1月14日",
+    "months": [
+      1,
+      12
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 18,
+    "awarenessScore": 24,
+    "generationalScore": 14,
+    "trend": "down",
+    "howItWasDone": "年末や小正月に農具へ御神酒と餅を供えて休息させ、道具に宿る霊力を労って翌年の豊作と無事故を祈った。",
+    "declineReasons": [
+      "westernization",
+      "depopulation_aging"
+    ],
+    "scoreRationale": "農業機械化と専業農家の減少により、手道具を座敷に並べて祀る習慣は全国でほとんど見られなくなった。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.106／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      },
+      {
+        "type": "classical_book",
+        "title": "日向馬関田の伝承",
+        "author": "楢木範行 著",
+        "publisherOrJournal": "鹿児島民俗研究会（NDL Lab PDM）",
+        "yearOrEra": "1937年刊",
+        "url": "https://dl.ndl.go.jp/pid/1222697/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-kezuribana",
+    "slug": "kezuribana",
+    "name": "削り花（削り掛け）",
+    "reading": "けずりばな",
+    "summary": "柳やヌルデの生木を小刀で薄くカール状に削り掛け、花や稲穂のように仕立てて神棚・墓・玄関へ供える小正月の呪術的飾り。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "中世〜江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月14日〜15日（小正月）",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "削り掛け",
+    "practiceScore": 24,
+    "awarenessScore": 36,
+    "generationalScore": 18,
+    "trend": "down",
+    "howItWasDone": "白い生木を薄く削って房状にした「削り掛け」を家の各所や井戸・便所神にも供え、新年の清浄と豊作を祈念した。",
+    "declineReasons": [
+      "depopulation_aging",
+      "westernization"
+    ],
+    "scoreRationale": "東北や信州・東京の社寺縁日（鷽替え等）に名残を留めるが、家庭で生木を削る手仕事は急速に失われている。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.109／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      },
+      {
+        "type": "classical_book",
+        "title": "歴史と民俗",
+        "author": "中山太郎 著",
+        "publisherOrJournal": "三笠書房（NDL Lab PDM）",
+        "yearOrEra": "1941年刊",
+        "url": "https://dl.ndl.go.jp/pid/1460023/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-okkado-bo",
+    "slug": "okkado-bo",
+    "name": "おっかど棒と門入道",
+    "reading": "おっかどぼう",
+    "summary": "関東から甲信地方の小正月に、ヌルデの丸太を二つ割りにして男女の顔や「十二月」の文字を描き、家の戸口の両脇に立てて悪霊を防いだ魔除け棒。",
+    "scope": "regional",
+    "prefectures": [
+      "10",
+      "11",
+      "19",
+      "20"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代以前",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月14日（小正月）",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 14,
+    "awarenessScore": 22,
+    "generationalScore": 12,
+    "trend": "down",
+    "howItWasDone": "白木の丸太に墨で素朴な顔を描いた一対の木偶を門柱に立てかけ、疫病や災難が敷居をまたぐのを防ぐ結界とした。",
+    "declineReasons": [
+      "depopulation_aging",
+      "urbanization_fire_rules"
+    ],
+    "scoreRationale": "住宅様式の変化と地域の伝承断絶により、現在では民俗資料館の展示品として知られる程度にまで減少している。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.125／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      }
+    ]
+  },
+  {
+    "id": "ed-torioi-koshogatsu",
+    "slug": "torioi-koshogatsu",
+    "name": "小正月の鳥追い",
+    "reading": "とりおい",
+    "summary": "小正月の夜や早朝、子どもたちが拍子木や板を打ち鳴らしながら「鳥追い歌」を唱えて集落を巡り、田畑を荒らす害鳥を追い払う予祝行事。",
+    "scope": "regional",
+    "prefectures": [
+      "15",
+      "10",
+      "20",
+      "07"
+    ],
+    "category": "annual",
+    "originYear": 1650,
+    "originEra": "江戸時代以前",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月14日〜15日（小正月）",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "鳥追い",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E8%BF%BD%E3%81%84",
+    "practiceScore": 28,
+    "awarenessScore": 44,
+    "generationalScore": 24,
+    "trend": "down",
+    "howItWasDone": "雪国の鳥追い小屋に集まった子どもたちが「あーら、ほいほい、鳥追いだ」と声を揃えて歌い、害鳥の来襲を未然に防ぐ呪術を行った。",
+    "declineReasons": [
+      "depopulation_aging",
+      "community_decline"
+    ],
+    "scoreRationale": "新潟県魚沼や長野県の一部で観光・保存行事として継承されるが、かつての広域農村行事としては大幅に縮小している。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Children_watching_%22Torioi%22%2C_Kuwadoridani_Niigata%2C_1940.jpg/330px-Children_watching_%22Torioi%22%2C_Kuwadoridani_Niigata%2C_1940.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "鳥追い",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E8%BF%BD%E3%81%84"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 4022,
+      "monthlyViews": [
+        708,
+        367,
+        375,
+        298,
+        289,
+        274,
+        267,
+        296,
+        248,
+        263,
+        290,
+        347
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-12"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.135／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      }
+    ]
+  },
+  {
+    "id": "ed-mochi-no-kayu-kayukakibo",
+    "slug": "mochi-no-kayu-kayukakibo",
+    "name": "望の粥と粥掻棒",
+    "reading": "もちのかゆとかゆかきぼう",
+    "summary": "小正月の朝に小豆粥を炊いて無病息災を祈り、その粥をかき混ぜたヌルデの棒（粥掻棒）を保存して果樹を叩いたり田植えの呪いに用いた行事。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1000,
+    "originEra": "平安時代（『枕草子』等にも見える）",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月15日朝（小正月）",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "小豆粥",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%B1%86%E7%B2%A5",
+    "practiceScore": 26,
+    "awarenessScore": 38,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "小豆粥を炊いた割り木を「成るか成らぬか」と柿の木に当てて豊作を祈る成木責め（なりきぜめ）と連動して行われた。",
+    "declineReasons": [
+      "simplification",
+      "westernization"
+    ],
+    "scoreRationale": "小豆粥を食べる家庭は一部残るものの、粥掻棒を作って農耕呪術に用いる作法はほぼ消滅している。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Korean_red_bean_porridge-Patjuk-01.jpg/330px-Korean_red_bean_porridge-Patjuk-01.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "小豆を用いた粥",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%B1%86%E7%B2%A5"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 8662,
+      "monthlyViews": [
+        4298,
+        537,
+        404,
+        239,
+        793,
+        335,
+        186,
+        243,
+        225,
+        268,
+        354,
+        780
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-12"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.148／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      }
+    ]
+  },
+  {
+    "id": "ed-kayuzue-yomeiwai",
+    "slug": "kayuzue-yomeiwai",
+    "name": "粥杖と嫁祝い",
+    "reading": "かゆづえとよめいわい",
+    "summary": "小正月の小豆粥をかき回した棒（粥杖）で新嫁の腰を軽く叩き、子宝と安産を祝った平安時代以来の予祝儀礼。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "lifecycle",
+    "originYear": 1000,
+    "originEra": "平安時代（『枕草子』『狭衣物語』に記述）",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月15日（小正月）",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "粥杖",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E7%B2%A5%E6%9D%96",
+    "practiceScore": 14,
+    "awarenessScore": 32,
+    "generationalScore": 12,
+    "trend": "down",
+    "howItWasDone": "『枕草子』にも宮中の女房たちが粥杖を隠して打ち合う情景が描かれ、近世農村では新婚の嫁を祝う小正月行事として各地に伝わった。",
+    "declineReasons": [
+      "westernization",
+      "community_decline"
+    ],
+    "scoreRationale": "現代の人権・生活感覚の変化もあって習俗としては完全に過去のものとなり、古典文学・民俗学の記録として残る。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 1173,
+      "monthlyViews": [
+        148,
+        104,
+        131,
+        76,
+        105,
+        97,
+        85,
+        78,
+        76,
+        72,
+        82,
+        119
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-12"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.164／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      }
+    ]
+  },
+  {
+    "id": "ed-tsutsugayu-shinji",
+    "slug": "tsutsugayu-shinji",
+    "name": "筒粥神事（粥占）",
+    "reading": "つつがゆしんじ",
+    "summary": "小正月の夜に大釜で小豆粥を炊く際、束ねた葦や竹の筒を一緒に入れ、筒の中に入った米粒の数や状態でその年の農作物の豊凶・世相を占う年占神事。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "faith",
+    "originYear": 1200,
+    "originEra": "鎌倉〜室町時代以前",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月14日〜15日（小正月）",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "筒粥",
+    "practiceScore": 44,
+    "awarenessScore": 48,
+    "generationalScore": 36,
+    "trend": "flat",
+    "howItWasDone": "諏訪大社や枚岡神社など各地の古社で厳寒の夜に粥を炊き上げ、翌朝に葦の筒を割って品種ごとの豊凶を神職が読み上げた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "全国数十か所の古社で現在も厳粛に斎行されており、農業気象への関心から報道されることも多い。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.177／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      },
+      {
+        "type": "classical_book",
+        "title": "横浜市史稿",
+        "author": "横浜市 編",
+        "publisherOrJournal": "横浜市（NDL Lab PDM）",
+        "yearOrEra": "1933年刊",
+        "url": "https://dl.ndl.go.jp/pid/1213723/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-toriyobari",
+    "slug": "toriyobari",
+    "name": "鳥よばり（カラス呼び）",
+    "reading": "とりよばり",
+    "summary": "正月の朝、山の神の使いとされるカラスを「カーカー、餅食いに来い」と呼んで田畑や庭の切り株へ餅を供え、その食べ方で一年の吉凶を占った行事。",
+    "scope": "regional",
+    "prefectures": [
+      "20",
+      "15"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代以前",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月11日または1月15日",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 20,
+    "generationalScore": 12,
+    "trend": "down",
+    "howItWasDone": "供えた餅をカラスがすぐ咥えて飛び去れば豊作と喜び、農耕と自然の生き物の共生を確かめる素朴な年占だった。",
+    "declineReasons": [
+      "depopulation_aging",
+      "westernization"
+    ],
+    "scoreRationale": "現代の都市化・カラス害意識の変化により生活行事としてはほぼ消滅している。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.237／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      }
+    ]
+  },
+  {
+    "id": "ed-hatsuka-shogatsu",
+    "slug": "hatsuka-shogatsu",
+    "name": "二十日正月（骨正月）",
+    "reading": "はつかしょうがつ",
+    "summary": "1月20日を正月の本当の納め日（しまい正月）とし、正月に食べた塩鮭やブリの頭・骨まで大根と煮込んで食べ尽くす「骨正月」の風習。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1650,
+    "originEra": "江戸時代以前",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月20日",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "二十日正月",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E5%8D%81%E6%97%A5%E6%AD%A3%E6%9C%88",
+    "practiceScore": 24,
+    "awarenessScore": 46,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "この日に正月飾りの名残や残った祝い肴をすべて食べ終え、関西では「骨正月」、関東では「恵比寿講」と重ねて祝った。",
+    "declineReasons": [
+      "simplification",
+      "westernization"
+    ],
+    "scoreRationale": "1月7日や15日で正月を終える現代の暦感覚に押され、20日を節目とする家庭は大幅に減少している。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 4350,
+      "monthlyViews": [
+        3365,
+        263,
+        57,
+        46,
+        40,
+        39,
+        49,
+        49,
+        64,
+        61,
+        105,
+        212
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-12"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.250／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      },
+      {
+        "type": "classical_book",
+        "title": "西頸城年中行事",
+        "publisherOrJournal": "西頸城郡郷土研究会（NDL Lab PDM）",
+        "yearOrEra": "1941年刊",
+        "url": "https://dl.ndl.go.jp/pid/1460103/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-taro-jiro-tsuitachi",
+    "slug": "taro-jiro-tsuitachi",
+    "name": "太郎の朔日・次郎の朔日",
+    "reading": "たろうのついたち",
+    "summary": "旧暦2月1日を1月1日（太郎の朔日）に次ぐ「次郎の朔日」「重ね正月」と呼び、厄年の人が早く年を重ねて厄をやり過ごすために再び雑煮を祝った風習。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代以前",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "2月1日（重ね正月）",
+    "months": [
+      2
+    ],
+    "wikipediaTitle": "重ね正月",
+    "practiceScore": 16,
+    "awarenessScore": 24,
+    "generationalScore": 14,
+    "trend": "down",
+    "howItWasDone": "年の初めを二度祝うことで厄年を一日でも早く抜けようとする庶民の知恵で、厄払いの餅つきや小豆飯が行われた。",
+    "declineReasons": [
+      "calendar_shift",
+      "simplification"
+    ],
+    "scoreRationale": "新暦移行と厄年観の変化により、現代ではほとんど知られなくなった暦の習俗である。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.257／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      }
+    ]
+  },
+  {
+    "id": "ed-umahiki-feb",
+    "slug": "umahiki-feb",
+    "name": "二月の馬曳き（初午団子）",
+    "reading": "うまひき",
+    "summary": "農作業の相棒であった馬の無病息災を祈り、藁で作った小さな馬に団子や餅を背負わせて道祖神や馬頭観音へ納めた農村の早春行事。",
+    "scope": "regional",
+    "prefectures": [
+      "03",
+      "20"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代以前",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "2月8日・初午頃",
+    "months": [
+      2
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 14,
+    "awarenessScore": 20,
+    "generationalScore": 12,
+    "trend": "down",
+    "howItWasDone": "子どもたちが藁馬を引いて村境の祠へ参り、馬の労をねぎらって春の農耕開始の無事を願った。",
+    "declineReasons": [
+      "westernization",
+      "depopulation_aging"
+    ],
+    "scoreRationale": "農耕馬そのものが耕運機・トラクターへ置き換わったことで、生活の現場から姿を消した。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.276／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      }
+    ]
+  },
+  {
+    "id": "ed-junisama-yamanokami",
+    "slug": "junisama-yamanokami",
+    "name": "十二様（二月十二日の山の神祭）",
+    "reading": "じゅうにさま",
+    "summary": "新潟・群馬・長野などの山村で、山の神を「十二様」と呼び、2月12日と12月12日は山仕事を一切休んでオコゼや餅を供える山岳信仰の祭日。",
+    "scope": "regional",
+    "prefectures": [
+      "15",
+      "10",
+      "20"
+    ],
+    "category": "faith",
+    "originYear": 1650,
+    "originEra": "江戸時代以前",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "2月12日・12月12日",
+    "months": [
+      2
+    ],
+    "wikipediaTitle": "山の神",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E3%81%AE%E7%A5%9E",
+    "practiceScore": 22,
+    "awarenessScore": 30,
+    "generationalScore": 18,
+    "trend": "down",
+    "howItWasDone": "この日は山の神が木の本数を数えるため山へ入ると災いがあると忌まれ、男たちが宿に集まって山の神講の直会を開いた。",
+    "declineReasons": [
+      "depopulation_aging",
+      "community_decline"
+    ],
+    "scoreRationale": "林業従事者の減少と山村の高齢化に伴い、禁忌や講の維持が極めて難しくなっている。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 35084,
+      "monthlyViews": [
+        8304,
+        2762,
+        2281,
+        2030,
+        2236,
+        2083,
+        1960,
+        2428,
+        2378,
+        2403,
+        2957,
+        3262
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-12"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.286／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      }
+    ]
+  },
+  {
+    "id": "ed-nehan-e-yashoma",
+    "slug": "nehan-e-yashoma",
+    "name": "涅槃会と「やしょうま」",
+    "reading": "ねはんえとやしょうま",
+    "summary": "釈迦入滅の2月15日の涅槃会に合わせ、長野県などで色とりどりの模様を断面に出した米粉団子「やしょうま」を作って仏前に供え分け合う行事。",
+    "scope": "regional",
+    "prefectures": [
+      "20",
+      "16",
+      "17"
+    ],
+    "category": "faith",
+    "originYear": 1600,
+    "originEra": "江戸時代以前（釈迦入滅法要と郷土菓子）",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "2月15日（または3月15日）",
+    "months": [
+      2
+    ],
+    "wikipediaTitle": "やしょうま",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%82%84%E3%81%9B%E3%81%86%E3%81%BE",
+    "practiceScore": 40,
+    "awarenessScore": 46,
+    "generationalScore": 34,
+    "trend": "flat",
+    "howItWasDone": "食紅やヨモギで色付けした米粉生地を金太郎飴のように組み合わせて蒸し、切り分けた美しい団子を子どもや近所へ配った。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "長野県内の道の駅や家庭料理伝承教室で親しまれているが、自宅で作る世帯は減少傾向にある。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 73,
+      "monthlyViews": [
+        9,
+        16,
+        6,
+        9,
+        3,
+        4,
+        3,
+        4,
+        5,
+        1,
+        9,
+        4
+      ],
+      "peakMonth": 2,
+      "fetchedAt": "2026-12-12"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.296／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      }
+    ]
+  },
+  {
+    "id": "ed-shanichi-jijinko",
+    "slug": "shanichi-jijinko",
+    "name": "社日（地神講）",
+    "reading": "しゃにち",
+    "summary": "春と秋の彼岸前後の「社日」に土地の守護神（地神様・産土神）を祀り、春は豊作を祈り秋は初穂を供えて感謝する農村の講行事。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "faith",
+    "originYear": 1600,
+    "originEra": "江戸時代（中国の社日と土地神信仰の融合）",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "春分・秋分に最も近い戊の日",
+    "months": [
+      3,
+      9
+    ],
+    "wikipediaTitle": "社日",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E7%A4%BE%E6%97%A5",
+    "practiceScore": 24,
+    "awarenessScore": 42,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "西日本を中心に五角柱の地神塔の前へ農家が持ち寄った餅や酒を供え、この日は土を掘る作業を控えた。",
+    "declineReasons": [
+      "depopulation_aging",
+      "community_decline"
+    ],
+    "scoreRationale": "農村の地神講の解散が進み、現代では暦の雑節名としてわずかに見かける程度となっている。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 7937,
+      "monthlyViews": [
+        613,
+        657,
+        1772,
+        429,
+        389,
+        510,
+        560,
+        436,
+        1700,
+        324,
+        249,
+        298
+      ],
+      "peakMonth": 3,
+      "fetchedAt": "2026-12-12"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.299／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      },
+      {
+        "type": "academic_paper",
+        "title": "出社を望んでいるのは誰か",
+        "publisherOrJournal": "Works Discussion Paper",
+        "yearOrEra": "2022年",
+        "url": "https://www.jstage.jst.go.jp/article/works/61/0/61_1/_article/-char/ja/",
+        "doi": "10.34391/works.61.0_1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-yakujin-okuri",
+    "slug": "yakujin-okuri",
+    "name": "春の疫神送り（道切り）",
+    "reading": "やくじんおくり",
+    "summary": "季節の変わり目に流行する疫病を防ぐため、巨大な藁草履や注連縄を村境へ吊るし、鐘や太鼓で疫神を村の外へ送り出した民間呪術。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "faith",
+    "originYear": 1600,
+    "originEra": "中世〜江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "2月〜3月頃",
+    "months": [
+      2,
+      3
+    ],
+    "wikipediaTitle": "道切り",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E9%81%93%E5%88%87%E3%82%8A",
+    "practiceScore": 22,
+    "awarenessScore": 34,
+    "generationalScore": 18,
+    "trend": "down",
+    "howItWasDone": "村の入り口に大きな草履を掛けて「この村には巨人が住んでいる」と疫神を威嚇し、災厄の侵入を阻む結界を張った。",
+    "declineReasons": [
+      "depopulation_aging",
+      "urbanization_fire_rules"
+    ],
+    "scoreRationale": "千葉・茨城・長野など一部集落の「道切り」行事として文化財保存されるほかは全国でほぼ消滅している。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tsuji-kiri%2CObama-cho%2CChoshi-city%2CJapan.JPG/330px-Tsuji-kiri%2CObama-cho%2CChoshi-city%2CJapan.JPG?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "村の出入り口にあたる道や辻で行われる民俗習慣",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E9%81%93%E5%88%87%E3%82%8A"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 5963,
+      "monthlyViews": [
+        551,
+        503,
+        532,
+        485,
+        519,
+        480,
+        454,
+        514,
+        398,
+        472,
+        700,
+        355
+      ],
+      "peakMonth": 11,
+      "fetchedAt": "2026-12-12"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.306／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      }
+    ]
+  },
+  {
+    "id": "ed-misotaki",
+    "slug": "misotaki",
+    "name": "春の味噌炊き（味噌玉づくり）",
+    "reading": "みそたき",
+    "summary": "冬の寒仕込みから春の彼岸にかけ、家族や近所で大釜に大豆を煮て突き、丸めた味噌玉を軒先に吊るして一年分の自家製味噌を仕込んだ季節仕事。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1650,
+    "originEra": "江戸時代以前",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "3月〜4月（春彼岸前後）",
+    "months": [
+      3
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 28,
+    "awarenessScore": 38,
+    "generationalScore": 24,
+    "trend": "down",
+    "howItWasDone": "近隣同士が「結（ゆい）」で助け合いながら大量の大豆を炊き上げ、味噌玉が発酵する香りが春の農村の風物詩だった。",
+    "declineReasons": [
+      "westernization",
+      "simplification"
+    ],
+    "scoreRationale": "市販味噌の普及で家庭の定番行事からは退いたが、近年は手前味噌づくりワークショップで静かな再評価も見られる。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.309／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      }
+    ]
+  },
+  {
+    "id": "ed-rokugatsu-tsuitachi-kogori",
+    "slug": "rokugatsu-tsuitachi-kogori",
+    "name": "六月朔日（氷室の朔日・歯固め）",
+    "reading": "ろくがつついたち",
+    "summary": "夏の始まりである6月1日に、正月に作って乾かしておいた「氷餅（凍み餅）」や炒り豆を食べて歯を丈夫にし、夏負けを防ぐ歯固めの行事。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1100,
+    "originEra": "平安時代（宮中の氷室節会から民間へ）",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "6月1日（旧暦6月1日）",
+    "months": [
+      6
+    ],
+    "wikipediaTitle": "氷室の節句",
+    "practiceScore": 24,
+    "awarenessScore": 36,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "宮中で氷室の氷を献上した故事に倣い、庶民は白い氷餅や干したかき餅を噛みしめて暑気払いを祈った。",
+    "declineReasons": [
+      "calendar_shift",
+      "simplification"
+    ],
+    "scoreRationale": "石川県金沢の「氷室饅頭」などに名残が生きる一方、全国的な六月朔日の歯固め習慣はほとんど忘れられている。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "年中行事覚書",
+        "author": "柳田国男 著",
+        "publisherOrJournal": "修道社（p.118／NDL公開目次参照）",
+        "yearOrEra": "1955年刊",
+        "url": "https://dl.ndl.go.jp/pid/9542708"
+      },
+      {
+        "type": "classical_book",
+        "title": "昨夢紀事",
+        "author": "中根雪江 著",
+        "publisherOrJournal": "日本史籍協会（NDL Lab PDM）",
+        "yearOrEra": "1922年刊",
+        "url": "https://dl.ndl.go.jp/pid/941489/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-kamabuta-tsuitachi",
+    "slug": "kamabuta-tsuitachi",
+    "name": "釜蓋朔日（地獄の釜の蓋が開く日）",
+    "reading": "かまぶたついたち",
+    "summary": "お盆の月の初日（旧暦7月1日）に地獄の釜の蓋が開いて精霊が旅立つと信じられ、墓掃除や道普請（盆道刈り）を始め饅頭を供えたお盆入りの節目。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代以前",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月1日（旧暦7月1日）",
+    "months": [
+      7,
+      8
+    ],
+    "wikipediaTitle": "釜蓋朔日",
+    "practiceScore": 22,
+    "awarenessScore": 38,
+    "generationalScore": 18,
+    "trend": "down",
+    "howItWasDone": "この日の早朝に草むらへ耳を当てると地獄の釜の蓋が開く音が聞こえると言い伝えられ、盆の迎え支度に取り掛かった。",
+    "declineReasons": [
+      "simplification",
+      "calendar_shift"
+    ],
+    "scoreRationale": "お盆本体の13日〜16日は残るが、1日の「釜蓋朔日」を知る世代は年々少なくなっている。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.355／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      },
+      {
+        "type": "classical_book",
+        "title": "歳時習俗語彙",
+        "author": "柳田国男 著",
+        "publisherOrJournal": "民間伝承の会（NDL Lab PDM）",
+        "yearOrEra": "1939年刊",
+        "url": "https://dl.ndl.go.jp/pid/1440930/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-nihyakutoka-kazamatsuri",
+    "slug": "nihyakutoka-kazamatsuri",
+    "name": "二百十日の風祭り",
+    "reading": "にひゃくとおかのふうさい",
+    "summary": "稲の開花・結実期と重なる台風襲来時期の「二百十日」に、風神を鎮めて暴風雨の被害を免れるよう神社で風鎮祭や踊りを行った農耕行事。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1650,
+    "originEra": "江戸時代（渋川春海の貞享暦採用以降）",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "9月1日頃（立春から210日目）",
+    "months": [
+      9
+    ],
+    "wikipediaTitle": "二百十日",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E7%99%BE%E5%8D%81%E6%97%A5",
+    "practiceScore": 28,
+    "awarenessScore": 52,
+    "generationalScore": 22,
+    "trend": "down",
+    "howItWasDone": "富山県の「おわら風の盆」や奈良の龍田大社風鎮大祭のように、風の神を慰める歌と祈りが全国各地で営まれた。",
+    "declineReasons": [
+      "westernization",
+      "depopulation_aging"
+    ],
+    "scoreRationale": "天気予報の発達と農業人口の減少により、特定の有名祭礼を除き一般家庭の雑節意識は薄れつつある。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 12666,
+      "monthlyViews": [
+        684,
+        714,
+        470,
+        452,
+        601,
+        649,
+        936,
+        4321,
+        2396,
+        593,
+        446,
+        404
+      ],
+      "peakMonth": 8,
+      "fetchedAt": "2026-12-12"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.374／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      },
+      {
+        "type": "classical_book",
+        "title": "国体と民俗",
+        "author": "中山太郎 著",
+        "publisherOrJournal": "東洋堂（NDL Lab PDM）",
+        "yearOrEra": "1942年刊",
+        "url": "https://dl.ndl.go.jp/pid/1460021/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-kakashi-age",
+    "slug": "kakashi-age",
+    "name": "案山子祭（案山子上げ）",
+    "reading": "かかしあげ",
+    "summary": "稲刈りを終えた旧暦10月10日に、一年間田んぼを見守ってくれた案山子（かかし）を田の神の依り代として庭先へ迎え入れ、餅や大根を供えて感謝する収穫祭。",
+    "scope": "regional",
+    "prefectures": [
+      "20",
+      "11",
+      "10"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代以前",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "旧暦10月10日（十日夜）",
+    "months": [
+      10,
+      11
+    ],
+    "wikipediaTitle": "十日夜",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%8D%81%E6%97%A5%E5%A4%9C",
+    "practiceScore": 18,
+    "awarenessScore": 30,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "案山子に新しい笠や蓑を着せて箕の上に餅を供え、秋の収穫を終えた田の神が山へ帰るのを見送った。",
+    "declineReasons": [
+      "depopulation_aging",
+      "calendar_shift"
+    ],
+    "scoreRationale": "長野県などの一部保存地域を除き、案山子そのものを神として祀り上げる儀礼はほとんど見られなくなった。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 5114,
+      "monthlyViews": [
+        408,
+        269,
+        197,
+        235,
+        222,
+        210,
+        221,
+        305,
+        569,
+        882,
+        1256,
+        340
+      ],
+      "peakMonth": 11,
+      "fetchedAt": "2026-12-12"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "年中行事覚書",
+        "author": "柳田国男 著",
+        "publisherOrJournal": "修道社（p.132／NDL公開目次参照）",
+        "yearOrEra": "1955年刊",
+        "url": "https://dl.ndl.go.jp/pid/9542708"
+      },
+      {
+        "type": "classical_book",
+        "title": "農と民俗学",
+        "author": "倉田一郎 著",
+        "publisherOrJournal": "六人社（NDL Lab PDM）",
+        "yearOrEra": "1944年刊",
+        "url": "https://dl.ndl.go.jp/pid/1460082/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-kariage-kobashiage",
+    "slug": "kariage-kobashiage",
+    "name": "刈り上げ祝い（小箸あげ）",
+    "reading": "かりあげいわい",
+    "summary": "秋の稲刈りがすべて終わった晩に、刈り上げ餅をつき新米の飯と鎌を神棚へ供えて、手伝ってくれた親族や隣人と労をねぎらう収穫感謝の宴。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1650,
+    "originEra": "江戸時代以前",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月下旬〜11月",
+    "months": [
+      10,
+      11
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 26,
+    "generationalScore": 16,
+    "trend": "down",
+    "howItWasDone": "使い終えた稲刈り鎌を洗って床の間へ飾り、餅やぼたもちを「刈り上げ餅」として配り合った。",
+    "declineReasons": [
+      "depopulation_aging",
+      "westernization"
+    ],
+    "scoreRationale": "コンバイン導入による短期作業化と農村共同体の変化で、昔ながらの刈り上げ祝いは大幅に簡略化されている。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.396／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      }
+    ]
+  },
+  {
+    "id": "ed-hyakusho-ebisuko",
+    "slug": "hyakusho-ebisuko",
+    "name": "百姓恵比須講（十月・十一月の恵比寿講）",
+    "reading": "ひゃくしょうえびすこう",
+    "summary": "商家の十日戎とは別に、農村で旧暦10月20日（神無月に留守番をする恵比寿様）を祀り、尾頭付きの魚や一升桝の財布を供えて五穀豊穣と家運を祈った講。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "faith",
+    "originYear": 1650,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月20日または11月20日",
+    "months": [
+      10,
+      11
+    ],
+    "wikipediaTitle": "えびす講",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%88%E3%81%B3%E3%81%99%E8%AC%9B",
+    "practiceScore": 26,
+    "awarenessScore": 44,
+    "generationalScore": 22,
+    "trend": "down",
+    "howItWasDone": "神々がみな出雲へ旅立つ10月に村に残る恵比寿様へ感謝し、農家の座敷で鯛や大根・赤飯を供えて親族で食した。",
+    "declineReasons": [
+      "community_decline",
+      "depopulation_aging"
+    ],
+    "scoreRationale": "商業地のえびす祭りは賑わう一方、農家の座敷で営まれる「百姓恵比須講」は急速に姿を消しつつある。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Harimaebisumaturi38.JPG/330px-Harimaebisumaturi38.JPG?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "10月20日ないし11月20日に催される祭礼または民間行事",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E3%81%88%E3%81%B3%E3%81%99%E8%AC%9B"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 19976,
+      "monthlyViews": [
+        3773,
+        973,
+        595,
+        491,
+        664,
+        553,
+        634,
+        591,
+        929,
+        2875,
+        6539,
+        1359
+      ],
+      "peakMonth": 11,
+      "fetchedAt": "2026-12-12"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "年中行事",
+        "author": "柳田國男 著",
+        "publisherOrJournal": "日東出版社（p.44／NDL公開目次参照）",
+        "yearOrEra": "1949年刊",
+        "url": "https://dl.ndl.go.jp/pid/1701812"
+      },
+      {
+        "type": "classical_book",
+        "title": "農と民俗学",
+        "author": "倉田一郎 著",
+        "publisherOrJournal": "六人社（NDL Lab PDM）",
+        "yearOrEra": "1944年刊",
+        "url": "https://dl.ndl.go.jp/pid/1460082/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-kanayama-ko",
+    "slug": "kanayama-ko",
+    "name": "金山講（鍛冶・鉱山の講）",
+    "reading": "かなやまこう",
+    "summary": "鉱山や鍛冶・鋳物に携わる職人が金属の神・金山毘古神を祀り、作業安全と商売繁盛を祈って仲間で集まった職能講（ふいご祭りとも連動）。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "faith",
+    "originYear": 1650,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "11月8日頃",
+    "months": [
+      11
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 18,
+    "awarenessScore": 26,
+    "generationalScore": 14,
+    "trend": "down",
+    "howItWasDone": "11月の祭日に仕事場を清めて講中が集まり、火伏せの祈祷と直会を行って職人同士の結束を固めた。",
+    "declineReasons": [
+      "westernization",
+      "community_decline"
+    ],
+    "scoreRationale": "伝統的な手打ち鍛冶や国内鉱山の閉山に伴い、現存する講はごく限られた産地のみとなっている。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.408／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      }
+    ]
+  },
+  {
+    "id": "ed-daishiko-shimotsukigayu",
+    "slug": "daishiko-shimotsukigayu",
+    "name": "大師講（霜月粥・だいしこ）",
+    "reading": "だいしこう",
+    "summary": "11月23〜24日に「お大師様」が村を訪れると伝えられ、小豆粥や長い箸（片方だけ長い不揃いの箸）を供えて冬支度の無事を祈る東日本・北陸の古俗。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "faith",
+    "originYear": 1500,
+    "originEra": "室町〜江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "11月23日〜24日（旧暦11月）",
+    "months": [
+      11
+    ],
+    "wikipediaTitle": "大師講",
+    "practiceScore": 24,
+    "awarenessScore": 40,
+    "generationalScore": 18,
+    "trend": "down",
+    "howItWasDone": "雪の降る夜に貧しい子だくさんのお大師様が足跡を隠す「大師講吹き」の伝説とともに、小豆粥や団子を供えた。",
+    "declineReasons": [
+      "depopulation_aging",
+      "calendar_shift"
+    ],
+    "scoreRationale": "北陸や東北の年配世帯・寺院に記憶が残るものの、現代の若年層にはほとんど知られていない。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "年中行事",
+        "author": "柳田國男 著",
+        "publisherOrJournal": "日東出版社（p.27／NDL公開目次参照）",
+        "yearOrEra": "1949年刊",
+        "url": "https://dl.ndl.go.jp/pid/1701812"
+      },
+      {
+        "type": "classical_book",
+        "title": "日本の伝説",
+        "author": "柳田国男 著",
+        "publisherOrJournal": "三国書房（NDL Lab PDM）",
+        "yearOrEra": "1940年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453752/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-omitama-no-meshi",
+    "slug": "omitama-no-meshi",
+    "name": "おみたま（御魂の飯）",
+    "reading": "おみたま",
+    "summary": "大晦日の晩、炊き立ての白飯を丸く握って12個（閏年は13個）お盆に並べ、一本ずつ箸を突き立てて歳神様・祖霊に供える東日本の年越し儀礼。",
+    "scope": "regional",
+    "prefectures": [
+      "08",
+      "09",
+      "11",
+      "13"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代以前",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "12月31日（大晦日）",
+    "months": [
+      12
+    ],
+    "wikipediaTitle": "御魂の飯",
+    "practiceScore": 18,
+    "awarenessScore": 28,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "正月は祖霊を迎える祭祀でもあった名残として、大晦日に御魂の飯を神棚や仏壇へ供え、元旦から下げて食べた。",
+    "declineReasons": [
+      "simplification",
+      "westernization"
+    ],
+    "scoreRationale": "「飯に箸を垂直に立てる」姿が現代の葬礼マナーと混同されて忌まれるようになり、急速に廃れた古俗である。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.435／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      }
+    ]
+  },
+  {
+    "id": "ed-kuwagami-sama",
+    "slug": "kuwagami-sama",
+    "name": "鍬神様（年末の農具納め）",
+    "reading": "くわがみさま",
+    "summary": "年末に田畑の鍬を清めて神棚の下や座敷に立て掛け、松や注連飾りを添えて「鍬神様」として年を越させる中部・東北農村の信仰。",
+    "scope": "regional",
+    "prefectures": [
+      "20",
+      "06",
+      "07"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代以前",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "12月下旬",
+    "months": [
+      12
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 20,
+    "generationalScore": 12,
+    "trend": "down",
+    "howItWasDone": "農作業の命綱であった鍬に神が宿ると考え、新しい年を迎える前に感謝の餅と酒を供えた。",
+    "declineReasons": [
+      "depopulation_aging",
+      "westernization"
+    ],
+    "scoreRationale": "農業機械化により鍬を神格化して年越しをさせる家はほとんど見られなくなった。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "農村の年中行事",
+        "author": "武田久吉 著",
+        "publisherOrJournal": "竜星閣（p.442／NDL公開目次参照）",
+        "yearOrEra": "1943年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453405"
+      }
+    ]
+  },
+  {
+    "id": "ed-sanbai-oroshi",
+    "slug": "sanbai-oroshi",
+    "name": "サンバイ降ろし（田の神迎え）",
+    "reading": "さんばいおろし",
+    "summary": "中国・四国地方で田植えの開始日に、田の畦へ栗の枝や苗束を立てて田の神「サンバイ様」を天から迎え降ろし、豊作を祈る農耕神事。",
+    "scope": "regional",
+    "prefectures": [
+      "32",
+      "34",
+      "38"
+    ],
+    "category": "faith",
+    "originYear": 1500,
+    "originEra": "中世〜江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "5月〜6月（田植え始め）",
+    "months": [
+      5,
+      6
+    ],
+    "wikipediaTitle": "サンバイ",
+    "practiceScore": 24,
+    "awarenessScore": 34,
+    "generationalScore": 18,
+    "trend": "down",
+    "howItWasDone": "田植えの朝に苗三把と酒・きな粉飯を畦の祭壇へ供え、歌い手と早乙女がサンバイ様を讃える田植歌を歌いながら植え始めた。",
+    "declineReasons": [
+      "depopulation_aging",
+      "westernization"
+    ],
+    "scoreRationale": "壬生の花田植などの文化財行事に姿を残すが、一般農家の田植え始め儀礼としてはほぼ姿を消した。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "年中行事覚書",
+        "author": "柳田国男 著",
+        "publisherOrJournal": "修道社（p.105／NDL公開目次参照）",
+        "yearOrEra": "1955年刊",
+        "url": "https://dl.ndl.go.jp/pid/9542708"
+      }
+    ]
+  },
+  {
+    "id": "ed-usu-no-mekiri",
+    "slug": "usu-no-mekiri",
+    "name": "臼の目切り（年末の石臼直し）",
+    "reading": "うすのめきり",
+    "summary": "年末のそば粉挽きや餅つきに備え、すり減った石臼の溝（目）を職人の「目切り屋」が鏨（たがね）で彫り直して正月の食支度を整えた師走の風物詩。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代以前",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "12月（餅つき・年越し前）",
+    "months": [
+      12
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 12,
+    "awarenessScore": 20,
+    "generationalScore": 10,
+    "trend": "down",
+    "howItWasDone": "師走になると目切り職人が家々を巡って石臼の溝を刻み、そのカンカンと響く音が年の瀬の訪れを告げていた。",
+    "declineReasons": [
+      "westernization",
+      "simplification"
+    ],
+    "scoreRationale": "製粉工場と市販の粉・餅の普及により、家庭の石臼文化とともに完全に消滅しつつある。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "年中行事覚書",
+        "author": "柳田国男 著",
+        "publisherOrJournal": "修道社（p.155／NDL公開目次参照）",
+        "yearOrEra": "1955年刊",
+        "url": "https://dl.ndl.go.jp/pid/9542708"
+      },
+      {
+        "type": "classical_book",
+        "title": "世渡風俗圖會",
+        "author": "[清水晴風] [編並画]",
+        "publisherOrJournal": "[ ]（NDL Lab PDM）",
+        "yearOrEra": "1800年刊",
+        "url": "https://dl.ndl.go.jp/pid/2550813/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-nijusanya-machi",
+    "slug": "nijusanya-machi",
+    "name": "二十三夜待（月待講）",
+    "reading": "にじゅうさんやまち",
+    "summary": "旧暦23日の夜、村の女性や講仲間が宿に集まって飲食や世間話をしながら深夜の月の出を拝み、勢至菩薩へ安産や家内安全を祈った月待信仰。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "faith",
+    "originYear": 1550,
+    "originEra": "室町〜江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "旧暦毎月23日（特に1月・11月）",
+    "months": [
+      1,
+      11
+    ],
+    "wikipediaTitle": "月待行事",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E6%9C%88%E5%BE%85%E5%A1%94",
+    "practiceScore": 20,
+    "awarenessScore": 38,
+    "generationalScore": 16,
+    "trend": "down",
+    "howItWasDone": "三体に分かれて昇るという「三尊の月」を待つため夜更けまで語り合い、記念として路傍に二十三夜塔を建立した。",
+    "declineReasons": [
+      "community_decline",
+      "depopulation_aging"
+    ],
+    "scoreRationale": "全国の路傍に無数の二十三夜塔が残る一方、実際に集まって月の出を待つ講行事はほぼ途絶えている。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 7,
+      "monthlyViews": [
+        0,
+        2,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "peakMonth": 2,
+      "fetchedAt": "2026-12-12"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "年中行事覚書",
+        "author": "柳田国男 著",
+        "publisherOrJournal": "修道社（p.158／NDL公開目次参照）",
+        "yearOrEra": "1955年刊",
+        "url": "https://dl.ndl.go.jp/pid/9542708"
+      },
+      {
+        "type": "classical_book",
+        "title": "日向馬関田の伝承",
+        "author": "楢木範行 著",
+        "publisherOrJournal": "鹿児島民俗研究会（NDL Lab PDM）",
+        "yearOrEra": "1937年刊",
+        "url": "https://dl.ndl.go.jp/pid/1222697/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-aizu-bongama",
+    "slug": "aizu-bongama",
+    "name": "盆竈（ぼんがま・子ども盆飯）",
+    "reading": "ぼんがま",
+    "summary": "東北地方などの農村で、お盆の期間に子どもたちが川原や空き地へ小さな竈（かまど）を築き、各家から集めた米と野菜で飯を炊いて皆で食べた行事。",
+    "scope": "regional",
+    "prefectures": [
+      "07",
+      "03",
+      "05"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代以前",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月13日〜16日（お盆）",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "盆竈",
+    "practiceScore": 16,
+    "awarenessScore": 26,
+    "generationalScore": 14,
+    "trend": "down",
+    "howItWasDone": "大人と離れて子どもたちだけで屋外の竈に火を起こし、無縁仏や精霊にも供えながら夏の食事を囲んだ。",
+    "declineReasons": [
+      "depopulation_aging",
+      "urbanization_fire_rules"
+    ],
+    "scoreRationale": "防火・安全上の配慮や子どもの減少により、現在では郷土体験イベント以外ではほとんど見られなくなった。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "年中行事",
+        "author": "柳田國男 著",
+        "publisherOrJournal": "日東出版社（p.69／NDL公開目次参照）",
+        "yearOrEra": "1949年刊",
+        "url": "https://dl.ndl.go.jp/pid/1701812"
+      },
+      {
+        "type": "classical_book",
+        "title": "歳時習俗語彙",
+        "author": "柳田国男 編",
+        "publisherOrJournal": "民間伝承の会（NDL Lab PDM）",
+        "yearOrEra": "1939年刊",
+        "url": "https://dl.ndl.go.jp/pid/1875573/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "name": "nihon-fushu-archive",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "enrich:data": "node scripts/enrich-data.mjs",
+    "harvest:catalog": "node scripts/harvest-catalog.mjs",
+    "harvest:ndl": "node scripts/harvest-ndl-pdm.mjs",
+    "harvest:interpreted": "node scripts/harvest-public-copyrighted.mjs",
+    "import:editorial": "node scripts/import-editorial-csv.mjs",
+    "update:pulse": "node scripts/update-ai-pulse.mjs"
+  },
+  "dependencies": {
+    "adm-zip": "^0.6.1",
+    "fast-xml-parser": "^5.12.1",
+    "lucide-react": "^1.90.0",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}

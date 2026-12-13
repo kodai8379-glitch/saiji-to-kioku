@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f5f1e6;
+  --surface: #fcfbf7;
+  --surface-muted: #ebe4d4;
+  --border-ink: #d5ccb8;
+  --foreground: #1c1a17;
+  --muted: #5a544b;
+  --accent-indigo: #1b3554;
+  --accent-vermilion: #b53d26;
+  --accent-pine: #275e43;
+  --accent-ochre: #9e6a12;
+  --accent-slate: #3f536e;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans-jp), "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  --font-serif: var(--font-serif-jp), "Hiragino Mincho ProN", "Yu Mincho", serif;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans-jp), "Hiragino Kaku Gothic ProN", sans-serif;
+}
+
+.font-editorial {
+  font-family: var(--font-serif-jp), "Hiragino Mincho ProN", serif;
+}
+
+.paper-panel {
+  background-color: var(--surface);
+  border: 1px solid var(--border-ink);
+}
+
+@media (min-width: 1024px) {
+  .lg-vertical-rl {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+  }
+}

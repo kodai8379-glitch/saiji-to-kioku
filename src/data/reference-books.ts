@@ -1,0 +1,221 @@
+import type { SourceReference } from '@/types/custom';
+
+export const VERIFIED_BOOKS: Record<string, SourceReference> = {
+  // === 古書・古典籍（パブリックドメイン・歴史的典拠） ===
+  engishiki: {
+    type: 'classical_book',
+    title: '延喜式',
+    author: '藤原忠平 ほか編',
+    publisherOrJournal: '平安時代朝廷（律令施行細則）',
+    yearOrEra: '927年（延長5年）完成',
+    excerpt: '宮中における五節句・年中行事・神事の作法や供物の規定を体系的に記録した古典。',
+    url: 'https://dl.ndl.go.jp/search/searchResult?keyword=%E5%BB%B6%E5%96%9C%E5%BC%8F',
+  },
+  nihon_shoki: {
+    type: 'classical_book',
+    title: '日本書紀',
+    author: '舎人親王 ほか編',
+    publisherOrJournal: '奈良時代正史',
+    yearOrEra: '720年（養老4年）成立',
+    excerpt: '古代の薬猟（五月五日）・神事・宮廷儀礼など、日本の年中行事の最古級の記録を収める。',
+    url: 'https://dl.ndl.go.jp/search/searchResult?keyword=%E6%97%A5%E6%9C%AC%E6%9B%B8%E7%B4%80',
+  },
+  makura_no_soshi: {
+    type: 'classical_book',
+    title: '枕草子',
+    author: '清少納言',
+    publisherOrJournal: '平安中期随筆',
+    yearOrEra: '1000年頃成立',
+    excerpt: '「頃は正月、三月、四月…」など平安貴族の季節行事や端午・七夕・節句の風情を活写。',
+    url: 'https://dl.ndl.go.jp/search/searchResult?keyword=%E6%9E%95%E8%8D%89%E5%AD%90',
+  },
+  tsurezuregusa: {
+    type: 'classical_book',
+    title: '徒然草',
+    author: '吉田兼好',
+    publisherOrJournal: '鎌倉〜南北朝期随筆',
+    yearOrEra: '1330年頃成立',
+    excerpt: '「折節の移り変わるこそ」をはじめ、追儺・灌仏会・盂蘭盆・大晦日の様子など中世の歳時を伝える。',
+    url: 'https://dl.ndl.go.jp/search/searchResult?keyword=%E5%BE%92%E7%84%B6%E8%8D%89',
+  },
+  morisada_manko: {
+    type: 'classical_book',
+    title: '守貞謾稿（近世風俗志）',
+    author: '喜田川守貞',
+    publisherOrJournal: '江戸後期風俗考証',
+    yearOrEra: '1837〜1853年頃執筆',
+    excerpt: '江戸と京坂（京都・大坂）の風俗・年中行事・食・冠婚葬祭の地域差を図版入りで克明に比較。',
+    url: 'https://dl.ndl.go.jp/search/searchResult?keyword=%E5%AE%88%E8%B2%9E%E8%AC%AC%E7%A8%BF',
+  },
+  edo_meisho_zue: {
+    type: 'classical_book',
+    title: '江戸名所図会',
+    author: '斎藤幸雄・長谷川雪旦 画',
+    publisherOrJournal: '江戸後期地誌',
+    yearOrEra: '1834〜1836年刊',
+    excerpt: '江戸各地の社寺縁日・酉の市・ほおずき市・花見など庶民の行事風景を絵図とともに収録。',
+    url: 'https://dl.ndl.go.jp/search/searchResult?keyword=%E6%B1%9F%E6%88%B8%E5%90%8D%E6%89%80%E5%9B%B3%E4%BC%9A',
+  },
+  toto_saijiki: {
+    type: 'classical_book',
+    title: '東都歳事記',
+    author: '斎藤月岑 編・長谷川雪旦 画',
+    publisherOrJournal: '江戸後期歳時記',
+    yearOrEra: '1838年（天保9年）刊',
+    excerpt: '江戸の1年間の年中行事・縁日・町人のしきたりを月日順に網羅した都市民俗の第一級資料。',
+    url: 'https://dl.ndl.go.jp/search/searchResult?keyword=%E6%9D%B1%E9%83%BD%E6%AD%B3%E4%BA%8B%E8%A8%98',
+  },
+  saiji_shuzoku_goi: {
+    type: 'classical_book',
+    title: '歳時習俗語彙',
+    author: '柳田國男 編',
+    publisherOrJournal: '民間伝承の会（近代民俗学古典）',
+    yearOrEra: '1939年（昭和14年）刊',
+    excerpt: '全国各地に散在していた正月・小正月・節句・盆・亥の子等の民間呼称と儀礼を集大成した民俗学の古典。',
+    url: 'https://dl.ndl.go.jp/search/searchResult?keyword=%E6%AD%B3%E6%99%82%E7%BF%92%E4%BF%97%E8%AA%9E%E5%BD%99',
+  },
+
+  // === 市販の信頼できる書籍・事典 ===
+  sanseido_nenchu: {
+    type: 'published_book',
+    title: '年中行事事典（改訂版）',
+    author: '西角井正慶 編（改訂版）',
+    publisherOrJournal: '三省堂',
+    yearOrEra: '2012年改訂版',
+    excerpt: '日本の主な年中行事約340項目を季節順に収録し、民俗学的見地から本来の姿と歴史的意義を解説する定番事典。',
+  },
+  tokyodo_zenkoku: {
+    type: 'published_book',
+    title: '全国年中行事辞典',
+    author: '三隅治雄 編著',
+    publisherOrJournal: '東京堂出版',
+    yearOrEra: '2007年刊',
+    excerpt: '47都道府県・地域別の伝統行事や失われかけた民俗行事を網羅的に解説した地域民俗資料の決定版。',
+  },
+  miyamoto_saiji: {
+    type: 'published_book',
+    title: '宮本常一 歳時習俗事典',
+    author: '宮本常一 著／田村善次郎 編',
+    publisherOrJournal: '八坂書房',
+    yearOrEra: '2006年刊',
+    excerpt: '日本中を歩いて記録した民俗学者・宮本常一が、農山漁村の暮らしに根ざした歳時と消えゆく習俗を綴った一冊。',
+  },
+  kobundo_minzoku: {
+    type: 'published_book',
+    title: '縮刷版 日本民俗事典',
+    author: '大塚民俗学会 編',
+    publisherOrJournal: '弘文堂',
+    yearOrEra: '1994年刊',
+    excerpt: '人生儀礼・民間信仰・村落伝承・衣食住など約2,400項目を収載する本格的な民俗学総合事典。',
+  },
+  shintani_nenchu: {
+    type: 'published_book',
+    title: '春夏秋冬の年中行事: 日本の暮らしと伝統',
+    author: '新谷尚紀',
+    publisherOrJournal: '吉川弘文館',
+    yearOrEra: '2021年刊',
+    excerpt: '国立歴史民俗博物館名誉教授による、季節ごとの行事の由来・意味・現代における変化を全国事例とともに解説した入門・解説書。',
+  },
+  kikuchi_nenchu: {
+    type: 'published_book',
+    title: '知っておきたい 日本の年中行事事典',
+    author: '菊池健策',
+    publisherOrJournal: '吉川弘文館',
+    yearOrEra: '2012年刊',
+    excerpt: '暮らしの中の季節感と行事の願い、地域での継承の工夫を分かりやすく整理した実用事典。',
+  },
+  wasurerareta_nihonjin: {
+    type: 'published_book',
+    title: '忘れられた日本人',
+    author: '宮本常一',
+    publisherOrJournal: '岩波文庫',
+    yearOrEra: '1984年（初版1960年）',
+    excerpt: '高度経済成長以前の離島・山村の共同体と人々の生活史を描き、風習を支えた暮らしの実像を伝える名著。',
+  },
+  tono_monogatari: {
+    type: 'published_book',
+    title: '遠野物語',
+    author: '柳田國男',
+    publisherOrJournal: '新潮文庫／角川ソフィア文庫 ほか',
+    yearOrEra: '1910年（明治43年）初刊',
+    excerpt: '岩手県遠野地方の民間伝承・山の信仰・小正月の習俗などを記録した近代日本民俗学の原点。',
+  },
+
+  // === 統計・公的アーカイブ ===
+  hakuhodo_teiten: {
+    type: 'survey_report',
+    title: '生活定点 1992-2026（年中行事・生活習慣調査）',
+    author: '博報堂生活総合研究所',
+    publisherOrJournal: '博報堂生活総合研究所',
+    yearOrEra: '1992年〜継続調査（2年毎）',
+    excerpt: '首都40km圏・阪神30km圏の20〜69歳男女（有効回収約2,200〜3,000名）を対象とした訪問留置法による長期時系列調査。',
+    url: 'https://seikatsusoken.jp/teiten/',
+  },
+  bunka_kunishitei: {
+    type: 'official_archive',
+    title: '国指定文化財等データベース（重要無形民俗文化財）',
+    author: '文化庁',
+    publisherOrJournal: '文化庁公式データベース',
+    yearOrEra: '随時更新',
+    excerpt: '国が指定する重要無形民俗文化財および記録作成等の措置を講ずべき無形の民俗文化財の公式台帳。',
+    url: 'https://kunishitei.bunka.go.jp/',
+  },
+};
+
+export const RECOMMENDED_COMMERCIAL_BOOKS: {
+  id: string;
+  title: string;
+  author: string;
+  publisher: string;
+  point: string;
+}[] = [
+  {
+    id: 'sanseido_nenchu',
+    title: '年中行事事典（改訂版）',
+    author: '西角井正慶 編',
+    publisher: '三省堂',
+    point: '約340項目の年中行事を季節順に網羅した定番事典。まず最初の一冊として最適。',
+  },
+  {
+    id: 'tokyodo_zenkoku',
+    title: '全国年中行事辞典',
+    author: '三隅治雄 編著',
+    publisher: '東京堂出版',
+    point: '47都道府県のローカル行事・地域差の裏付けを取るのに最も強い大著。',
+  },
+  {
+    id: 'miyamoto_saiji',
+    title: '宮本常一 歳時習俗事典',
+    author: '宮本常一 著／田村善次郎 編',
+    publisher: '八坂書房',
+    point: '消えゆく庶民の暮らしと農山漁村の歳時を足で調べた記録の集成。',
+  },
+  {
+    id: 'kobundo_minzoku',
+    title: '縮刷版 日本民俗事典',
+    author: '大塚民俗学会 編',
+    publisher: '弘文堂',
+    point: '信仰・村落伝承・人生儀礼など2,400項目を収める学術的リファレンス。',
+  },
+  {
+    id: 'shintani_nenchu',
+    title: '春夏秋冬の年中行事: 日本の暮らしと伝統',
+    author: '新谷尚紀',
+    publisher: '吉川弘文館',
+    point: '歴史的起源から現代での変化まで、平易で現代読者にも伝えやすい解説書。',
+  },
+  {
+    id: 'kikuchi_nenchu',
+    title: '知っておきたい 日本の年中行事事典',
+    author: '菊池健策',
+    publisher: '吉川弘文館',
+    point: '暮らしの知恵と行事に込められた願いを丁寧に整理した実用事典。',
+  },
+  {
+    id: 'wasurerareta_nihonjin',
+    title: '忘れられた日本人／遠野物語',
+    author: '宮本常一／柳田國男',
+    publisher: '岩波文庫／新潮文庫 ほか',
+    point: '風習の奥にある日本人の暮らしと民間伝承の原点に触れる民俗学の古典的名著。',
+  },
+];

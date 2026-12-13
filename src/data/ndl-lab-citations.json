@@ -1,0 +1,699 @@
+{
+  "hatsumode": [
+    {
+      "type": "classical_book",
+      "title": "江戸の生活（120コマ該当）",
+      "author": "三田村鳶魚 著",
+      "publisherOrJournal": "大東出版社（NDL Lab PDM全文検索）",
+      "yearOrEra": "1941年刊",
+      "excerpt": "該当抜粋：「江戶市民の初詣/224 (0120.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/1460041/1/120",
+      "isAutoCollected": true
+    }
+  ],
+  "hanami": [
+    {
+      "type": "classical_book",
+      "title": "神武天皇御聖業",
+      "author": "花見朔己 著",
+      "publisherOrJournal": "神武聖徳奉讃会（NDL Lab PDM全文検索）",
+      "yearOrEra": "1940年刊",
+      "excerpt": "該当抜粋：「67特257 6 8〓9 S〓〓2 l 50 181m 6 8〓9 9 18特257 67帝國大學史料編纂官花見朔己先生著神武天皇御聖業神武聖德奉讃會發行おほみかみめのみこと愛嬌者の字受賣命に命して何者」",
+      "url": "https://dl.ndl.go.jp/pid/1101020/1/1",
+      "isAutoCollected": true
+    }
+  ],
+  "obon": [
+    {
+      "type": "classical_book",
+      "title": "仏教生活叢書（17コマ該当）",
+      "publisherOrJournal": "法蔵館（NDL Lab PDM全文検索）",
+      "yearOrEra": "1940年刊",
+      "excerpt": "該当抜粋：「お盆會/24 (0017.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/1033684/1/17",
+      "isAutoCollected": true
+    }
+  ],
+  "higan": [
+    {
+      "type": "classical_book",
+      "title": "他力真実の信心（71コマ該当）",
+      "author": "住田智見 著",
+      "publisherOrJournal": "丁字屋書店（NDL Lab PDM全文検索）",
+      "yearOrEra": "1933年刊",
+      "excerpt": "該当抜粋：「このお彼岸の時節/129 (0071.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/1054354/1/71",
+      "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "他力真実の信心（70コマ該当）",
+      "author": "住田智見 著",
+      "publisherOrJournal": "丁子屋書店（NDL Lab PDM全文検索）",
+      "yearOrEra": "1936年刊",
+      "excerpt": "該当抜粋：「このお彼岸の時節/129 (0070.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/1034841/1/70",
+      "isAutoCollected": true
+    }
+  ],
+  "toji-yuzuyu": [
+    {
+      "type": "classical_book",
+      "title": "大日本史（36コマ該当）",
+      "author": "源光圀 修||斉昭 補||慶篤 校",
+      "publisherOrJournal": "徳川篤敬（NDL Lab PDM全文検索）",
+      "yearOrEra": "1900年刊",
+      "excerpt": "該当抜粋：「冬至受賀 (0036.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/1911734/1/36",
+      "isAutoCollected": true
+    }
+  ],
+  "nanakusa-gayu": [
+    {
+      "type": "classical_book",
+      "title": "猿島郡郷土誌 : 紀元二千六百年記念",
+      "publisherOrJournal": "猿島郡教育会事務所（NDL Lab PDM全文検索）",
+      "yearOrEra": "1942年刊",
+      "excerpt": "該当抜粋：「245-同同七日十一日七草と称し七草がゆを食す。鍬入りと称し畑田に入始め休業す。般に休業。大賽日と称す。休業す。惠比壽講と称す。休業す。天神講と称し天神様を祭る。」",
+      "url": "https://dl.ndl.go.jp/pid/1877642/1/1",
+      "isAutoCollected": true
+    }
+  ],
+  "doyo-no-ushi": [
+    {
+      "type": "classical_book",
+      "title": "豊橋の年中行事",
+      "author": "豊橋市教育会 編",
+      "publisherOrJournal": "豊橋市教育会（NDL Lab PDM全文検索）",
+      "yearOrEra": "1935年刊",
+      "excerpt": "該当抜粋：「一一これを土用餅と一一二土用鰻(土用の丑の日)夏の土用の丑の日に鰻を喰べると夏病をしないといふ。」",
+      "url": "https://dl.ndl.go.jp/pid/1455856/1/1",
+      "isAutoCollected": true
+    }
+  ],
+  "kagamibiraki": [
+    {
+      "type": "classical_book",
+      "title": "普通礼法",
+      "author": "矢島錦蔵 著",
+      "publisherOrJournal": "文学社（NDL Lab PDM全文検索）",
+      "yearOrEra": "1901年刊",
+      "excerpt": "該当抜粋：「(六)鏡開きの祝鏡開き又は具足開きとも云ふ鏡開きは女子の祝。具足開きは男子の祝なり。」",
+      "url": "https://dl.ndl.go.jp/pid/759201/1/1",
+      "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "多紀郡風俗調査",
+      "author": "私立多紀郡教育会 編",
+      "publisherOrJournal": "私立多紀郡教育会（NDL Lab PDM全文検索）",
+      "yearOrEra": "1916年刊",
+      "excerpt": "該当抜粋：「火を焚きて徹夜する習慣があつたが、漸次に廢一月、鏡開き鏡開きとは元來甲冑の櫃に供へた鏡餅を斧で囃し初めて、小切にこなし、之れを燒いて〓まし雜煮とし、水菜、花鰹を上置きにして、祝ひ食したものであるが、今は」",
+      "url": "https://dl.ndl.go.jp/pid/944997/1/1",
+      "isAutoCollected": true
+    }
+  ],
+  "omiyamairi": [
+    {
+      "type": "classical_book",
+      "title": "産育習俗語彙",
+      "author": "柳田国男 著",
+      "publisherOrJournal": "愛育会（NDL Lab PDM全文検索）",
+      "yearOrEra": "1935年刊",
+      "excerpt": "該当抜粋：「(中、一ノ四)八、火の忌明ウブアキ上野多野郡では、男兒は二十九日目、女兒は三十九日目をウプアキ又はウプヤアキ又は「お宮參り」と云つて、お宮參りをする。」",
+      "url": "https://dl.ndl.go.jp/pid/1453470/1/1",
+      "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "産育習俗語彙",
+      "author": "柳田国男 著",
+      "publisherOrJournal": "恩賜財団愛育会（NDL Lab PDM全文検索）",
+      "yearOrEra": "1935年刊",
+      "excerpt": "該当抜粋：「(中、一ノ四)一八、火の忌明ウブアキ上野多野郡では、男兒は二十九日 目、女兒は三十九日目をウブアキ又はウブヤアキ又は「お宮參り」と云つて、お宮參りをする。」",
+      "url": "https://dl.ndl.go.jp/pid/1462320/1/1",
+      "isAutoCollected": true
+    }
+  ],
+  "nagoshi-no-harae": [
+    {
+      "type": "classical_book",
+      "title": "小笠原流女礼抄",
+      "publisherOrJournal": "倉地武太夫（NDL Lab PDM全文検索）",
+      "yearOrEra": "1896年刊",
+      "excerpt": "該当抜粋：「天下泰平國土安一祈念全主上御萬々歲隨て身家の事〓祈る也一拍手扇をふやくの替りに初の如く堅3持て一再拜ミ扇を腰に收め退席§cん榊葉お木綿取乘打拂ふ身よえ穢の雲霧も無を橘の北門の身潔も初あみて今そ〓むる我身成祓歌ある六月晦3水無月夏越」",
+      "url": "https://dl.ndl.go.jp/pid/759019/1/1",
+      "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "大祓詞新釈",
+      "author": "神崎一作 著",
+      "publisherOrJournal": "宣揚社（NDL Lab PDM全文検索）",
+      "yearOrEra": "1935年刊",
+      "excerpt": "該当抜粋：「大祓は水無月(六月)の大祓、即ち夏越の祓に於いて、ほら、なごしはらへいかいみろくぐわつおこな意味であるかとわか如何なるらましが判る。」",
+      "url": "https://dl.ndl.go.jp/pid/1035495/1/1",
+      "isAutoCollected": true
+    }
+  ],
+  "choyo-no-sekku": [
+    {
+      "type": "classical_book",
+      "title": "関ケ原戦役に就て",
+      "author": "造機修養会, 結晶修養会 著",
+      "publisherOrJournal": "造機修養会（NDL Lab PDM全文検索）",
+      "yearOrEra": "1928年刊",
+      "excerpt": "該当抜粋：「慶長四年九月の重陽の節句の時に家康は伏見から大阪に秀賴を賀する爲に參りました。是より先曩き前田利家は先程申しましたやうに四月に死んで其の後は利長が利家の職を繼いで居つたのであります。」",
+      "url": "https://dl.ndl.go.jp/pid/1105814/1/1",
+      "isAutoCollected": true
+    }
+  ],
+  "kanbutsue-hanamatsuri": [
+    {
+      "type": "classical_book",
+      "title": "江戸年中行事図絵（12コマ該当）",
+      "author": "吾妻健三郎 著",
+      "publisherOrJournal": "東陽堂（NDL Lab PDM全文検索）",
+      "yearOrEra": "1893年刊",
+      "excerpt": "該当抜粋：「四月・灌仏会 (0012.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/767855/1/12",
+      "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "浄土宗勤行用集（14コマ該当）",
+      "author": "桑田寛随, 角田俊徹 編",
+      "publisherOrJournal": "其中堂（NDL Lab PDM全文検索）",
+      "yearOrEra": "1910年刊",
+      "excerpt": "該当抜粋：「灌仏会/76p (0014.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/821263/1/14",
+      "isAutoCollected": true
+    }
+  ],
+  "jinjitsu-no-sekku": [
+    {
+      "type": "classical_book",
+      "title": "高岡霊験記",
+      "author": "一戸岳逸 編",
+      "publisherOrJournal": "一戸充（NDL Lab PDM全文検索）",
+      "yearOrEra": "1939年刊",
+      "excerpt": "該当抜粋：「う洞公卿征(以外)御家中年頭の服も御家初てあらざる烏帽新せ(子素袍にて登城させヽ常上下たるべしと 、衛門なり上已まで以斗目表橋と着きで期目付以上はも不断御幕屏風を饒らせ、是造御代々行せらヶ樣れざりし人日」",
+      "url": "https://dl.ndl.go.jp/pid/1114272/1/1",
+      "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "遠敷郡案内",
+      "publisherOrJournal": "遠敷郡案内編纂会（NDL Lab PDM全文検索）",
+      "yearOrEra": "1908年刊",
+      "excerpt": "該当抜粋：「coねんがくわいれいおよび月極めて稱なり一日より三日迄當·主又は家の重立ちたる者が年賀廻禮をなす四日及六日はかくしうそうりよくわいれいじんじつぢつていかくかなヽくさがゆいは各宗の僧侶が廻禮をなす七日は人日」",
+      "url": "https://dl.ndl.go.jp/pid/764540/1/1",
+      "isAutoCollected": true
+    }
+  ],
+  "hatsuuma": [
+    {
+      "type": "classical_book",
+      "title": "江戸年中行事図絵（10コマ該当）",
+      "author": "吾妻健三郎 著",
+      "publisherOrJournal": "東陽堂（NDL Lab PDM全文検索）",
+      "yearOrEra": "1893年刊",
+      "excerpt": "該当抜粋：「二月・初午 (0010.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/767855/1/10",
+      "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "自慢白島年中行事（10コマ該当）",
+      "author": "小鷹狩元凱 著",
+      "publisherOrJournal": "弘洲雨屋（NDL Lab PDM全文検索）",
+      "yearOrEra": "1928年刊",
+      "excerpt": "該当抜粋：「初午/13 (0010.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/1455514/1/10",
+      "isAutoCollected": true
+    }
+  ],
+  "jizobon": [
+    {
+      "type": "classical_book",
+      "title": "短歌歳時記（107コマ該当）",
+      "author": "吉井勇 著",
+      "publisherOrJournal": "臼井書房（NDL Lab PDM全文検索）",
+      "yearOrEra": "1942年刊",
+      "excerpt": "該当抜粋：「地藏盆/190 (0107.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/1128163/1/107",
+      "isAutoCollected": true
+    }
+  ],
+  "torinoichi": [
+    {
+      "type": "classical_book",
+      "title": "諸國年中行事（21コマ該当）",
+      "author": "鐵道省 編纂",
+      "publisherOrJournal": "日本旅行協會（NDL Lab PDM全文検索）",
+      "yearOrEra": "1939年刊",
+      "excerpt": "該当抜粋：「酉の市 (0021.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/1901351/1/21",
+      "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "風俗帖 : 随筆（54コマ該当）",
+      "author": "木村荘八 著",
+      "publisherOrJournal": "双雅房（NDL Lab PDM全文検索）",
+      "yearOrEra": "1942年刊",
+      "excerpt": "該当抜粋：「酉の市の見世物/80 (0054.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/1142672/1/54",
+      "isAutoCollected": true
+    }
+  ],
+  "inoko": [
+    {
+      "type": "classical_book",
+      "title": "自慢白島年中行事（19コマ該当）",
+      "author": "小鷹狩元凱 著",
+      "publisherOrJournal": "弘洲雨屋（NDL Lab PDM全文検索）",
+      "yearOrEra": "1928年刊",
+      "excerpt": "該当抜粋：「亥の子祭り/31 (0019.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/1455514/1/19",
+      "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "童話の国 : 伝説お伽（42コマ該当）",
+      "author": "藤沢衛彦 著",
+      "publisherOrJournal": "成象堂（NDL Lab PDM全文検索）",
+      "yearOrEra": "1924年刊",
+      "excerpt": "該当抜粋：「お亥の子祭 （肥前） / 73 (0042.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/982600/1/42",
+      "isAutoCollected": true
+    }
+  ],
+  "harikuyo": [
+    {
+      "type": "classical_book",
+      "title": "郷土を中心としたる行事教育の実際（252コマ該当）",
+      "author": "安部清見 著",
+      "publisherOrJournal": "教育実際社（NDL Lab PDM全文検索）",
+      "yearOrEra": "1932年刊",
+      "excerpt": "該当抜粋：「第十八章 針供養會 (0252.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/1075405/1/252",
+      "isAutoCollected": true
+    }
+  ],
+  "koshin-machi": [
+    {
+      "type": "classical_book",
+      "title": "道教百話（22コマ該当）",
+      "author": "支那民俗研究会 編",
+      "publisherOrJournal": "日華共栄社（NDL Lab PDM全文検索）",
+      "yearOrEra": "1924年刊",
+      "excerpt": "該当抜粋：「第二章 庚申待と道敎/19 (0022.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/1913761/1/22",
+      "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "貞操帯秘聞 : 民俗随筆（71コマ該当）",
+      "author": "佐藤紅霞 著",
+      "publisherOrJournal": "丸之内出版社（NDL Lab PDM全文検索）",
+      "yearOrEra": "1934年刊",
+      "excerpt": "該当抜粋：「庚申待と神の申子の話/125 (0071.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/1057494/1/71",
+      "isAutoCollected": true
+    }
+  ],
+  "mushi-okuri": [
+    {
+      "type": "classical_book",
+      "title": "郷土の童話と詩（86コマ該当）",
+      "author": "心耕学園童話詩文の会 著",
+      "publisherOrJournal": "心耕学園（NDL Lab PDM全文検索）",
+      "yearOrEra": "1936年刊",
+      "excerpt": "該当抜粋：「虫送り/164 (0086.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/1090774/1/86",
+      "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "郷土史研究（54コマ該当）",
+      "publisherOrJournal": "雄山閣（NDL Lab PDM全文検索）",
+      "yearOrEra": "1935年刊",
+      "excerpt": "該当抜粋：「虫送り (0054.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/1209224/1/54",
+      "isAutoCollected": true
+    }
+  ],
+  "kotoyoka": [
+    {
+      "type": "classical_book",
+      "title": "歳時習俗語彙（197コマ該当）",
+      "author": "柳田国男 著",
+      "publisherOrJournal": "民間伝承の会（NDL Lab PDM全文検索）",
+      "yearOrEra": "1939年刊",
+      "excerpt": "該当抜粋：「三四 事八日/374 (0197.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/1440930/1/197",
+      "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "歳時習俗語彙（197コマ該当）",
+      "author": "柳田国男 編",
+      "publisherOrJournal": "民間伝承の会（NDL Lab PDM全文検索）",
+      "yearOrEra": "1939年刊",
+      "excerpt": "該当抜粋：「三四 事八日/374 (0197.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/1875573/1/197",
+      "isAutoCollected": true
+    }
+  ],
+  "fuigo-matsuri": [
+    {
+      "type": "classical_book",
+      "title": "土佐民間年中行事に関する調査",
+      "author": "高知県女子師範学校郷土室 編",
+      "publisherOrJournal": "高知県女子師範学校（NDL Lab PDM全文検索）",
+      "yearOrEra": "1936年刊",
+      "excerpt": "該当抜粋：「(+10その他)ふいご祭り。八日鍛冶屋ではふいごの神を祭り休業する。一八、中山。吾、弘岡下。高、須崎。幡入野)○鍛冶屋では休業し蜜柑などを投げて子供等に拾はす。人民で三里)琴平樣。」",
+      "url": "https://dl.ndl.go.jp/pid/1463247/1/1",
+      "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "稲荷神社志料",
+      "author": "大貫真浦 編",
+      "publisherOrJournal": "大貫真浦（NDL Lab PDM全文検索）",
+      "yearOrEra": "1904年刊",
+      "excerpt": "該当抜粋：「、二五年十一月七日壬午被立五社奉幣使、伊、一緒、○中畧、是去秋比、依霖雨被行御稻荷神社志料稻荷神社志料於是取當山埴士、以覺堪鎔刀、得名譽以爲當社加護、今至冶工釘工總尊信稻荷矣、山城名所寺社物語二稻荷社ふいご」",
+      "url": "https://dl.ndl.go.jp/pid/815119/1/1",
+      "isAutoCollected": true
+    }
+  ],
+  "kawabitarimochi": [
+    {
+      "type": "classical_book",
+      "title": "諸国風俗問状答 : 校註",
+      "author": "中山太郎 編",
+      "publisherOrJournal": "東洋堂（NDL Lab PDM全文検索）",
+      "yearOrEra": "1942年刊",
+      "excerpt": "該当抜粋：「此の日に小豆飯を祝ふのは、川浸り餅と同じく水難を除ける厭勝であらう。2節季候は祝人系の物貰ひである。」",
+      "url": "https://dl.ndl.go.jp/pid/1460055/1/1",
+      "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "歳時習俗語彙",
+      "author": "柳田国男 著",
+      "publisherOrJournal": "民間伝承の会（NDL Lab PDM全文検索）",
+      "yearOrEra": "1939年刊",
+      "excerpt": "該当抜粋：「ハナヨゴシモチ上總市原郡で十二月一日の川浸り餅をハナヨゴシ餅、同夷隅郡ではハナミダシ餅といふ(各郡誌)。」",
+      "url": "https://dl.ndl.go.jp/pid/1440930/1/1",
+      "isAutoCollected": true
+    }
+  ],
+  "uzukiyoka-tentobana": [
+    {
+      "type": "classical_book",
+      "title": "沼田之楽音寺（30コマ該当）",
+      "author": "沢井常四郎 著",
+      "publisherOrJournal": "三原図書館（NDL Lab PDM全文検索）",
+      "yearOrEra": "1941年刊",
+      "excerpt": "該当抜粋：「五〇、 天正十四年卯月八日頼源法印置文/50 (0030.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/1040610/1/30",
+      "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "千代田城大奥（17コマ該当）",
+      "author": "永島今四郎, 太田贇雄 編",
+      "publisherOrJournal": "朝野新聞社（NDL Lab PDM全文検索）",
+      "yearOrEra": "1892年刊",
+      "excerpt": "該当抜粋：「（五） 卯月八日/21 (0017.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/772936/1/17",
+      "isAutoCollected": true
+    }
+  ],
+  "namahage": [
+    {
+      "type": "classical_book",
+      "title": "昭和十六年の国史学界",
+      "publisherOrJournal": "筑波家国史研究部（NDL Lab PDM全文検索）",
+      "yearOrEra": "1942年刊",
+      "excerpt": "該当抜粋：「〓究-宮城縣白石地方-北上マタギの話、香川縣仲多度郡榎井村の童謠など(追加)女が若水を汲む例尾張一宮の桃花祭と馬の頭尾張田縣神社の豐年祭オロケ風呂オナゴシのことどもオシラに關する諸問題オシラサマその他男鹿」",
+      "url": "https://dl.ndl.go.jp/pid/1140444/1/1",
+      "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "国史学界",
+      "author": "筑波家国史研究部 編",
+      "publisherOrJournal": "筑波家国史研究部（NDL Lab PDM全文検索）",
+      "yearOrEra": "1942年刊",
+      "excerpt": "該当抜粋：「のお茶蟹と人生片平といふ姓蔭膳のこと海民信仰論(三) -船靈信仰を中心として-女が若水を汲む例尾張一宮の桃花祭と馬の頭尾張田縣神社の豐年祭オロケ風呂オナゴシのことどもオシラに關する諸問題オシラサマその他男鹿」",
+      "url": "https://dl.ndl.go.jp/pid/1917655/1/1",
+      "isAutoCollected": true
+    }
+  ],
+  "soma-nomaoi": [
+    {
+      "type": "classical_book",
+      "title": "流れ山と麦つき唄 : 相馬民謡（9コマ該当）",
+      "author": "ささふね 編",
+      "publisherOrJournal": "芸文堂（NDL Lab PDM全文検索）",
+      "yearOrEra": "1926年刊",
+      "excerpt": "該当抜粋：「相馬野馬追 / 5 (0009.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/905105/1/9",
+      "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "諸國年中行事（78コマ該当）",
+      "author": "鐵道省 編纂",
+      "publisherOrJournal": "日本旅行協會（NDL Lab PDM全文検索）",
+      "yearOrEra": "1939年刊",
+      "excerpt": "該当抜粋：「相馬野馬追 (0078.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/1901351/1/78",
+      "isAutoCollected": true
+    }
+  ],
+  "kiraigo": [
+    {
+      "type": "classical_book",
+      "title": "建暦正本選択本願念仏集",
+      "author": "勤息義城 訂",
+      "publisherOrJournal": "沢田文栄堂（NDL Lab PDM全文検索）",
+      "yearOrEra": "1888年刊",
+      "excerpt": "該当抜粋：「釋標舉以何二私釈引文四雜次二明所値佛明過去佛」引引三三-四勸勵私尺二三自驗二雜行失二-正行得二時爾日答顧仰以何五讀數供養四稱名三禮拜二観察讀誦若禮〓心一心一二別釋標舉以何三重釋慶立由三四結勸此第十三念佛〓善振爲引文弥陀経三- -簡餘行聖鬼來」",
+      "url": "https://dl.ndl.go.jp/pid/822048/1/1",
+      "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "郷土史研究",
+      "publisherOrJournal": "雄山閣（NDL Lab PDM全文検索）",
+      "yearOrEra": "1935年刊",
+      "excerpt": "該当抜粋：「嵯峨〓凉寺の狂言も卽ち根原はこれで、從つて後には能狂言と同じ筋のものや、お伽噺の新作が出來たりして、古曲は廢れて行つたが、本來の狂言は、鬼が主人公として活躍するので、他には千葉縣匝瑳郡南條村の廣濟寺の鬼來迎」",
+      "url": "https://dl.ndl.go.jp/pid/1209224/1/1",
+      "isAutoCollected": true
+    }
+  ],
+  "tokan-ya": [
+    {
+      "type": "classical_book",
+      "title": "明治卅七八年日露戦史（88コマ該当）",
+      "author": "参謀本部 編",
+      "publisherOrJournal": "偕行社（NDL Lab PDM全文検索）",
+      "yearOrEra": "1915年刊",
+      "excerpt": "該当抜粋：「第二十一 第四軍諸隊之位置（三月十日夜） (0088.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/774365/1/88",
+      "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "明治卅七八年日露戦史（23コマ該当）",
+      "author": "参謀本部 編",
+      "publisherOrJournal": "偕行社（NDL Lab PDM全文検索）",
+      "yearOrEra": "1915年刊",
+      "excerpt": "該当抜粋：「第四 第二軍諸隊之位置（一月二十日夜） (0023.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/774363/1/23",
+      "isAutoCollected": true
+    }
+  ],
+  "obisha": [
+    {
+      "type": "published_book",
+      "title": "先祖の話",
+      "author": "柳田国男 著",
+      "publisherOrJournal": "筑摩書房（NDL Lab PDM全文検索）",
+      "yearOrEra": "1946年刊",
+      "excerpt": "該当抜粋：「關東東部に今も規則正しく行はれて居る村々の春祭、普通にビシャ又はオビシャ(御歩射)と呼ばれる合同の日待には、仲間の家々を順まはりに使ふのだが、是には必ず打板といふ廣い板を牀の上に敷いて、すべての供物と飾」",
+      "url": "https://dl.ndl.go.jp/pid/1454074/1/1",
+      "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "日本の祭",
+      "author": "柳田国男 著",
+      "publisherOrJournal": "弘文堂（NDL Lab PDM全文検索）",
+      "yearOrEra": "1942年刊",
+      "excerpt": "該当抜粋：「千葉茨城の二縣などで、春の始めのオビシャといふ集會の如きは、今日はもはや弓を射る式ですらもない。」",
+      "url": "https://dl.ndl.go.jp/pid/1062580/1/1",
+      "isAutoCollected": true
+    }
+  ],
+  "chakkirako": [
+    {
+      "type": "classical_book",
+      "title": "郷土民謡舞踊辞典",
+      "author": "小寺融吉 著",
+      "publisherOrJournal": "富山房（NDL Lab PDM全文検索）",
+      "yearOrEra": "1941年刊",
+      "excerpt": "該当抜粋：「大踊は三列に並び、先づ前踊子十二人、赤鉢卷、平袖、黑の角帶にチャッキラコを持?。次に團扇踊子十二人、紫鉢卷、白木綿の着付、黑の角帶、手甲脚袢。次に麻上下に扇の音頭十二人。」",
+      "url": "https://dl.ndl.go.jp/pid/1460789/1/1",
+      "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "郷土民謡舞踊辞典",
+      "author": "小寺融吉 著",
+      "publisherOrJournal": "富山房（NDL Lab PDM全文検索）",
+      "yearOrEra": "1941年刊",
+      "excerpt": "該当抜粋：「大踊は三列に並び、先づ前踊子十二人、赤鉢卷、平袖、黑の角帶にチャッキラコを持?。次に團扇踊子十二人、紫鉢卷、白木綿の着付、黑の角帶、手甲脚祥。次に麻上下に扇の音頭十二人。」",
+      "url": "https://dl.ndl.go.jp/pid/1453476/1/1",
+      "isAutoCollected": true
+    }
+  ],
+  "yoshida-no-himatsuri": [
+    {
+      "type": "classical_book",
+      "title": "甲斐繁昌記（24コマ該当）",
+      "author": "佐野通正 編",
+      "publisherOrJournal": "甲斐繁昌記編纂所（NDL Lab PDM全文検索）",
+      "yearOrEra": "1903年刊",
+      "excerpt": "該当抜粋：「吉田の火祭/30p (0024.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/764958/1/24",
+      "isAutoCollected": true
+    }
+  ],
+  "ise-okihiki": [
+    {
+      "type": "classical_book",
+      "title": "伊勢音頭の由来及び消長",
+      "author": "畑嘉聞 著",
+      "publisherOrJournal": "伊勢音頭の会（NDL Lab PDM全文検索）",
+      "yearOrEra": "1933年刊",
+      "excerpt": "該当抜粋：「(イ)伊勢の御造營のお木曳の中、川曳の發聲木遺り子奉曳-木曾の山から、よいやよー(吉哉よ)一同囃子あーやつとこせー(あゝ長久へ)よいやな(吉哉な)木遺り子木曾の山から通ばる越へて、今は五十鈴の宮柱、一同囃子」",
+      "url": "https://dl.ndl.go.jp/pid/1463965/1/1",
+      "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "宇治山田市史",
+      "author": "宇治山田市 編",
+      "publisherOrJournal": "宇治山田市（NDL Lab PDM全文検索）",
+      "yearOrEra": "1929年刊",
+      "excerpt": "該当抜粋：「··法樂停止······二座廢絕······奉納能再興······三島竹翁······素謠各流第二節神樂歌一五九一神樂歌····時代······歌詞第三節田植歌一六〇一田植歌·····歌詞第四節木遣歌お木曳歌」",
+      "url": "https://dl.ndl.go.jp/pid/1266086/1/1",
+      "isAutoCollected": true
+    }
+  ],
+  "todaiji-shunie": [
+    {
+      "type": "classical_book",
+      "title": "日本考古図録大成",
+      "publisherOrJournal": "日東書院（NDL Lab PDM全文検索）",
+      "yearOrEra": "1931年刊",
+      "excerpt": "該当抜粋：「現在東大寺修二會には、古式の錫杖を使用して、奈良朝當時の法會をそのまゝ傳へて居る。これを以て見れば旣に奈良朝の錫杖を使用して居たのである。」",
+      "url": "https://dl.ndl.go.jp/pid/1193189/1/1",
+      "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "仏教論文総目録",
+      "author": "仏典研究会 編",
+      "publisherOrJournal": "潮書房（NDL Lab PDM全文検索）",
+      "yearOrEra": "1931年刊",
+      "excerpt": "該当抜粋：「〇〔12100〕放生會考泉の舍東獄傳燈明三二、三〔12101〕記觀八幡放生會太宰春台佛〓公論明二五、九法隆寺西圓堂の追儺會に就て吉田覺胤寧樂大一四、二大佛開眼とその遺物橋川正寧樂昭四、三〔12104〕東大寺修二會稻垣晋」",
+      "url": "https://dl.ndl.go.jp/pid/1912422/1/1",
+      "isAutoCollected": true
+    }
+  ],
+  "kamiarizuki-kamiarisai": [
+    {
+      "type": "classical_book",
+      "title": "島根県史",
+      "author": "島根県内務部島根県史編纂掛 編",
+      "publisherOrJournal": "島根県（NDL Lab PDM全文検索）",
+      "yearOrEra": "1926年刊",
+      "excerpt": "該当抜粋：「とせられしものなりとはいへ後世の如き統一的制御には及ばずして唯其大綱を總攬せし者なるべし大國主神讓國の際の語に「如吾防禦者國內諸神必當同禦、今我奉避誰復敢有不順者」とは唯一片の傲語のみにはあらざるべし其の餘風は今尙出雲」",
+      "url": "https://dl.ndl.go.jp/pid/965761/1/1",
+      "isAutoCollected": true
+    }
+  ],
+  "saidaiji-eyo": [
+    {
+      "type": "classical_book",
+      "title": "諸國年中行事（63コマ該当）",
+      "author": "鐵道省 編纂",
+      "publisherOrJournal": "日本旅行協會（NDL Lab PDM全文検索）",
+      "yearOrEra": "1939年刊",
+      "excerpt": "該当抜粋：「西大寺會陽 (0063.jp2)」",
+      "url": "https://dl.ndl.go.jp/pid/1901351/1/63",
+      "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "中国鉄道案内誌",
+      "author": "中国鉄道株式会社 編",
+      "publisherOrJournal": "駸々堂（NDL Lab PDM全文検索）",
+      "yearOrEra": "1903年刊",
+      "excerpt": "該当抜粋：「至ると同途筋を取り江尾宿にて道を北に轉し是より徒步三里にして達すべし文別に間道としては久世、勝山等より上德山に出づるものあれど道路險惡にして步行に艱む所多し故に車行を望むものは米子街道に賴るを便とす●西大寺會陽詣」",
+      "url": "https://dl.ndl.go.jp/pid/766234/1/1",
+      "isAutoCollected": true
+    }
+  ],
+  "hakata-gion-yamakasa": [
+    {
+      "type": "classical_book",
+      "title": "福岡市市制施行五十年史",
+      "author": "福岡市 編",
+      "publisherOrJournal": "福岡市（NDL Lab PDM全文検索）",
+      "yearOrEra": "1939年刊",
+      "excerpt": "該当抜粋：「決議ヲ以テ市長ヨリ縣當局ニ要望セラレタシ右市會議則第十二條ニ依リ及建議候也提出者扇玉外明二治名(原案可決)一、山笠補助建議○市會建議案(昭和十二年三月八日)山笠建設補助ニ關スル建議案六百年ノ傳統ヲ誇ル博多祇園山笠」",
+      "url": "https://dl.ndl.go.jp/pid/1246716/1/1",
+      "isAutoCollected": true
+    }
+  ],
+  "shoro-nagashi": [
+    {
+      "type": "classical_book",
+      "title": "天正遣欧使節記",
+      "author": "浜田青陵 著",
+      "publisherOrJournal": "岩波書店（NDL Lab PDM全文検索）",
+      "yearOrEra": "1931年刊",
+      "excerpt": "該当抜粋：「長い橋など、到る處「イルミネーション」が施されたばかりでなく、二艘の船には薪を積んで種々の火を點じて奇7巧を見せ終夜歡を盡し、使節も船に乘つて之を見物したのは、如何にも兩國の花火、大阪の天神祭、さては長崎」",
+      "url": "https://dl.ndl.go.jp/pid/1212625/1/1",
+      "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "歴史民俗朝鮮漫談",
+      "author": "今村鞆 著",
+      "publisherOrJournal": "南山吟社（NDL Lab PDM全文検索）",
+      "yearOrEra": "1930年刊",
+      "excerpt": "該当抜粋：「推定せられ得る、又惡い夢を見た時、之を河へ流す事も、行はれたと思はる、之れに關係續緣あるのは、古いミソギの圖に、河邊にヌサを立て、土器三枚を重ねたものを置き、紙の舟を流す圖が書いてあり又ギオンの舟祭り、長崎」",
+      "url": "https://dl.ndl.go.jp/pid/1886449/1/1",
+      "isAutoCollected": true
+    }
+  ],
+  "okinawa-muchii": [
+    {
+      "type": "classical_book",
+      "title": "炉辺叢書",
+      "publisherOrJournal": "郷土研究社（NDL Lab PDM全文検索）",
+      "yearOrEra": "1925年刊",
+      "excerpt": "該当抜粋：「(一〇一)十二月八日をムーチー(餅より來る語)と稱し、ムーチーを作つて祖靈に供へ又親族に配つた。」",
+      "url": "https://dl.ndl.go.jp/pid/1904767/1/1",
+      "isAutoCollected": true
+    }
+  ]
+}
