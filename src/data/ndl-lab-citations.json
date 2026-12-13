@@ -89,6 +89,14 @@
       "excerpt": "該当抜粋：「一一これを土用餅と一一二土用鰻(土用の丑の日)夏の土用の丑の日に鰻を喰べると夏病をしないといふ。」",
       "url": "https://dl.ndl.go.jp/pid/1455856/1/1",
       "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "古今年中行事通",
+      "author": "相馬直胤",
+      "publisherOrJournal": "通叢書",
+      "yearOrEra": "1930年刊",
+      "url": "https://dl.ndl.go.jp/pid/1444228"
     }
   ],
   "kagamibiraki": [
@@ -694,6 +702,26 @@
       "excerpt": "該当抜粋：「(一〇一)十二月八日をムーチー(餅より來る語)と稱し、ムーチーを作つて祖靈に供へ又親族に配つた。」",
       "url": "https://dl.ndl.go.jp/pid/1904767/1/1",
       "isAutoCollected": true
+    }
+  ],
+  "hakata-tamaseseri": [
+    {
+      "type": "classical_book",
+      "title": "諸國年中行事",
+      "author": "鐵道省編",
+      "publisherOrJournal": "日本旅行協会",
+      "yearOrEra": "1939年刊",
+      "url": "https://dl.ndl.go.jp/pid/1901351"
+    }
+  ],
+  "jusanya": [
+    {
+      "type": "classical_book",
+      "title": "古今年中行事通",
+      "author": "相馬直胤",
+      "publisherOrJournal": "通叢書",
+      "yearOrEra": "1930年刊",
+      "url": "https://dl.ndl.go.jp/pid/1444228"
     }
   ]
 }

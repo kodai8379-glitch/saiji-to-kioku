@@ -52,16 +52,37 @@ const FEATURED_ITEMS: CustomItem[] = ALL_SEEDS.map((seed) =>
   ),
 );
 
+const normCoreName = (s: string): string =>
+  s
+    .replace(/（.*?）|\(.*?\)/g, '')
+    .replace(/[・\s　の之]/g, '')
+    .trim();
+
+const IMPORTANT_FOLK_NAMES = new Set(
+  CATALOG_HARVESTED.filter((c) => c.isImportantIntangibleFolk).map((c) =>
+    normCoreName(c.name),
+  ),
+);
+
 const SEEN_SLUGS = new Set(FEATURED_ITEMS.map((i) => i.slug));
+const SEEN_CORE_NAMES = new Set(FEATURED_ITEMS.map((i) => normCoreName(i.name)));
 
 const EDITORIAL_ITEMS: CustomItem[] = EDITORIAL_IMPORTED.filter((i) => {
   if (SEEN_SLUGS.has(i.slug)) return false;
   SEEN_SLUGS.add(i.slug);
+  SEEN_CORE_NAMES.add(normCoreName(i.name));
   return true;
-}).map(buildEditorialImportedItem);
+}).map((raw) => {
+  const item = buildEditorialImportedItem(raw);
+  if (IMPORTANT_FOLK_NAMES.has(normCoreName(item.name))) {
+    item.isImportantIntangibleFolk = true;
+  }
+  return item;
+});
 
 const CATALOG_ITEMS: CustomItem[] = CATALOG_HARVESTED.filter((i) => {
   if (SEEN_SLUGS.has(i.slug)) return false;
+  if (SEEN_CORE_NAMES.has(normCoreName(i.name))) return false;
   SEEN_SLUGS.add(i.slug);
   return true;
 }).map(buildCatalogCustomItem);

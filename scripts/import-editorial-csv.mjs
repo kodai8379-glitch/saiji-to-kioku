@@ -221,14 +221,31 @@ async function main() {
     [...nat.NATIONAL_CUSTOMS, ...east.LOCAL_CUSTOMS_EAST, ...west.LOCAL_CUSTOMS_WEST].map((s) => s.slug),
   );
 
-  const imported = [];
-  for (const row of rows) {
+  let existingMap = new Map();
+  try {
+    const prevRaw = await fs.readFile(OUT_PATH, 'utf-8');
+    const prevList = JSON.parse(prevRaw);
+    if (Array.isArray(prevList)) {
+      existingMap = new Map(prevList.map((item) => [item.slug, item]));
+    }
+  } catch {
+    // no existing cache
+  }
+
+  const validRows = rows.filter((row) => {
     const slug = row.slug;
     if (!slug || !row['名称'] || existingSlugs.has(slug)) {
       console.warn(`Skipping invalid/duplicate slug: ${slug}`);
-      continue;
+      return false;
     }
+    return true;
+  });
 
+  const imported = new Array(validRows.length);
+  let cursor = 0;
+
+  async function processRow(row, idx) {
+    const slug = row.slug;
     const prefsRaw = (row['都道府県コード'] || 'ALL')
       .split(/[,;]/)
       .map((s) => s.trim().padStart(2, '0'))
@@ -247,27 +264,52 @@ async function main() {
       .map((s) => s.trim())
       .filter(Boolean);
 
-    const { wikipediaUrl, media, pv } = await fetchWikiAndPv(row['Wikipedia記事名']);
-    const autoSources = await fetchNdlLabAndJstage(row['名称']);
+    const cached = existingMap.get(slug);
+    const sameWiki = cached && (cached.wikipediaTitle || '') === (row['Wikipedia記事名'] || '');
+    const { wikipediaUrl, media, pv } = sameWiki
+      ? {
+          wikipediaUrl: cached.wikipediaUrl,
+          media: cached.media ?? null,
+          pv: cached.wikiPageviews ?? null,
+        }
+      : await fetchWikiAndPv(row['Wikipedia記事名']);
+
+    const autoSources = cached
+      ? (cached.sources || []).filter((s) => s.isAutoCollected)
+      : await fetchNdlLabAndJstage(row['名称']);
 
     const sources = [];
     if (row['出典書名']) {
+      const yearMatch = String(row['出典年'] || '').match(/(\d{4})/);
+      const pubYear = yearMatch ? Number(yearMatch[1]) : null;
+      const isClassical = pubYear !== null && pubYear <= 1945;
       sources.push({
-        type: 'published_book',
+        type: isClassical ? 'classical_book' : 'published_book',
         title: row['出典書名'],
         author: row['出典著者'] || undefined,
-        publisherOrJournal: row['出典出版社・ページ'] || '市販書籍・参考資料',
+        publisherOrJournal:
+          row['出典出版社・ページ'] ||
+          (isClassical
+            ? '国立国会図書館デジタルコレクション'
+            : '市販書籍・参考資料'),
         yearOrEra: row['出典年'] || '刊行年不明',
         url: row['出典URL'] || undefined,
       });
     }
     sources.push(...autoSources);
+    const seenSourceTitles = new Set();
+    const dedupedSources = sources.filter((s) => {
+      const key = String(s.title || '').trim();
+      if (!key || seenSourceTitles.has(key)) return false;
+      seenSourceTitles.add(key);
+      return true;
+    });
 
     const practiceScore = Math.max(0, Math.min(100, Number(row['実施度']) || 50));
     const awarenessScore = Math.max(0, Math.min(100, Number(row['知名度']) || 50));
     const generationalScore = Math.max(0, Math.min(100, Number(row['世代継承度']) || 45));
 
-    imported.push({
+    imported[idx] = {
       id: `ed-${slug}`,
       slug,
       name: row['名称'],
@@ -293,10 +335,18 @@ async function main() {
       scoreRationale: row['スコア根拠'] || '編集部調査および文献・Wikipedia PVに基づき算出。',
       media,
       wikiPageviews: pv,
-      sources,
-    });
-    console.log(`Imported editorial custom: ${slug} (${row['名称']})`);
+      sources: dedupedSources,
+    };
+    console.log(`Imported editorial custom: ${slug} (${row['名称']})${cached ? ' [cached]' : ''}`);
   }
+
+  const workers = Array.from({ length: 4 }, async () => {
+    while (cursor < validRows.length) {
+      const idx = cursor++;
+      await processRow(validRows[idx], idx);
+    }
+  });
+  await Promise.all(workers);
 
   await fs.writeFile(OUT_PATH, JSON.stringify(imported, null, 2), 'utf-8');
   console.log(`Saved ${imported.length} editorial customs to ${OUT_PATH}`);
