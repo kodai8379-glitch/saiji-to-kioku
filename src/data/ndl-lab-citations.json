@@ -2151,5 +2151,27 @@
       "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/kagoshima.html",
       "isAutoCollected": true
     }
+  ],
+  "tobunken9-17-622-2": [
+    {
+      "type": "official_archive",
+      "title": "石川県「石川県文化財一覧（県指定）」",
+      "author": "石川県教育委員会",
+      "publisherOrJournal": "石川県教育委員会",
+      "yearOrEra": "2026",
+      "url": "https://www.pref.ishikawa.lg.jp/kyoiku/bunkazai/ichiran/kenichiran.html",
+      "isAutoCollected": true
+    }
+  ],
+  "tobunken9-17-623": [
+    {
+      "type": "official_archive",
+      "title": "石川県「石川県文化財一覧（県指定）」",
+      "author": "石川県教育委員会",
+      "publisherOrJournal": "石川県教育委員会",
+      "yearOrEra": "2026",
+      "url": "https://www.pref.ishikawa.lg.jp/kyoiku/bunkazai/ichiran/kenichiran.html",
+      "isAutoCollected": true
+    }
   ]
 }

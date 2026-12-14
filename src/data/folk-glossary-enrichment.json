@@ -1441,5 +1441,31 @@
       "sourceTitle": "にっぽん伝統食図鑑",
       "sourceUrl": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/kagoshima.html"
     }
+  ],
+  "tobunken9-17-622-2": [
+    {
+      "ti": -1010588932,
+      "headword": "ぞんべら祭と万歳楽土 附『農之次第』1巻",
+      "place": "17",
+      "meaning": "石川県輪島市に伝わる「ぞんべら祭と万歳楽土 附『農之次第』1巻」。石川県指定無形民俗文化財に指定されている。",
+      "categories": [
+        "県指定無形民俗文化財"
+      ],
+      "sourceTitle": "石川県「石川県文化財一覧（県指定）」",
+      "sourceUrl": "https://www.pref.ishikawa.lg.jp/kyoiku/bunkazai/ichiran/kenichiran.html"
+    }
+  ],
+  "tobunken9-17-623": [
+    {
+      "ti": -1736476711,
+      "headword": "重蔵神社如月祭のお当行事 附お当行事関係文書9点",
+      "place": "17",
+      "meaning": "石川県輪島市に伝わる「重蔵神社如月祭のお当行事 附お当行事関係文書9点」。石川県指定無形民俗文化財に指定されている。",
+      "categories": [
+        "県指定無形民俗文化財"
+      ],
+      "sourceTitle": "石川県「石川県文化財一覧（県指定）」",
+      "sourceUrl": "https://www.pref.ishikawa.lg.jp/kyoiku/bunkazai/ichiran/kenichiran.html"
+    }
   ]
 }
