@@ -170,6 +170,14 @@
       "excerpt": "該当抜粋：「大祓は水無月(六月)の大祓、即ち夏越の祓に於いて、ほら、なごしはらへいかいみろくぐわつおこな意味であるかとわか如何なるらましが判る。」",
       "url": "https://dl.ndl.go.jp/pid/1035495/1/1",
       "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "無形文化遺産総合データベース",
+      "author": "東京文化財研究所 無形文化遺産部",
+      "publisherOrJournal": "東京文化財研究所 無形文化遺産総合データベース",
+      "yearOrEra": "2026年刊",
+      "url": "https://www.tobunken.go.jp/ich/mukei_database/"
     }
   ],
   "choyo-no-sekku": [
@@ -259,6 +267,14 @@
       "excerpt": "該当抜粋：「地藏盆/190 (0107.jp2)」",
       "url": "https://dl.ndl.go.jp/pid/1128163/1/107",
       "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "無形文化遺産総合データベース",
+      "author": "東京文化財研究所 無形文化遺産部",
+      "publisherOrJournal": "東京文化財研究所 無形文化遺産総合データベース",
+      "yearOrEra": "2026年刊",
+      "url": "https://www.tobunken.go.jp/ich/mukei_database/"
     }
   ],
   "torinoichi": [
@@ -358,6 +374,14 @@
       "excerpt": "該当抜粋：「虫送り (0054.jp2)」",
       "url": "https://dl.ndl.go.jp/pid/1209224/1/54",
       "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "無形文化遺産総合データベース",
+      "author": "東京文化財研究所 無形文化遺産部",
+      "publisherOrJournal": "東京文化財研究所 無形文化遺産総合データベース",
+      "yearOrEra": "2026年刊",
+      "url": "https://www.tobunken.go.jp/ich/mukei_database/"
     }
   ],
   "kotoyoka": [
@@ -588,6 +612,14 @@
       "excerpt": "該当抜粋：「吉田の火祭/30p (0024.jp2)」",
       "url": "https://dl.ndl.go.jp/pid/764958/1/24",
       "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "無形文化遺産総合データベース",
+      "author": "東京文化財研究所 無形文化遺産部",
+      "publisherOrJournal": "東京文化財研究所 無形文化遺産総合データベース",
+      "yearOrEra": "2026年刊",
+      "url": "https://www.tobunken.go.jp/ich/mukei_database/"
     }
   ],
   "ise-okihiki": [
@@ -768,6 +800,46 @@
       "title": "無形文化遺産総合データベース",
       "author": "東京文化財研究所 無形文化遺産部",
       "publisherOrJournal": "外部公開アーカイブ",
+      "yearOrEra": "2026年刊",
+      "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+    }
+  ],
+  "nachi-no-ogi-matsuri": [
+    {
+      "type": "official_archive",
+      "title": "無形文化遺産総合データベース",
+      "author": "東京文化財研究所 無形文化遺産部",
+      "publisherOrJournal": "東京文化財研究所 無形文化遺産総合データベース",
+      "yearOrEra": "2026年刊",
+      "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+    }
+  ],
+  "gujo-odori": [
+    {
+      "type": "official_archive",
+      "title": "無形文化遺産総合データベース",
+      "author": "東京文化財研究所 無形文化遺産部",
+      "publisherOrJournal": "東京文化財研究所 無形文化遺産総合データベース",
+      "yearOrEra": "2026年刊",
+      "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+    }
+  ],
+  "mizumi-dengaku": [
+    {
+      "type": "official_archive",
+      "title": "無形文化遺産総合データベース",
+      "author": "東京文化財研究所 無形文化遺産部",
+      "publisherOrJournal": "東京文化財研究所 無形文化遺産総合データベース",
+      "yearOrEra": "2026年刊",
+      "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+    }
+  ],
+  "aenokoto": [
+    {
+      "type": "official_archive",
+      "title": "無形文化遺産総合データベース",
+      "author": "東京文化財研究所 無形文化遺産部",
+      "publisherOrJournal": "東京文化財研究所 無形文化遺産総合データベース",
       "yearOrEra": "2026年刊",
       "url": "https://www.tobunken.go.jp/ich/mukei_database/"
     }
