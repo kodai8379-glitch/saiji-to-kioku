@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { Search } from 'lucide-react';
-import type { CustomItem, PrefectureInfo } from '@/types/custom';
+import type { CustomSummary, PrefectureInfo } from '@/types/custom';
 import { REGIONS } from '@/data/prefectures';
 import { JapanMap } from '@/components/JapanMap';
 
@@ -11,7 +11,7 @@ export function LocalHubClient({
   allCustoms,
   prefectures,
 }: {
-  allCustoms: CustomItem[];
+  allCustoms: CustomSummary[];
   prefectures: PrefectureInfo[];
 }) {
   const [selectedPrefCode, setSelectedPrefCode] = useState('05');

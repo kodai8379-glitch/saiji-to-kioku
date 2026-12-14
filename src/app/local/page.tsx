@@ -1,4 +1,4 @@
-import { ALL_CUSTOMS, PREFECTURES } from '@/data';
+import { ALL_CUSTOMS, PREFECTURES, toCustomSummary } from '@/data';
 import { LocalHubClient } from '@/components/LocalHubClient';
 import type { Metadata } from 'next';
 
@@ -9,5 +9,10 @@ export const metadata: Metadata = {
 };
 
 export default function LocalPage() {
-  return <LocalHubClient allCustoms={ALL_CUSTOMS} prefectures={PREFECTURES} />;
+  return (
+    <LocalHubClient
+      allCustoms={ALL_CUSTOMS.map(toCustomSummary)}
+      prefectures={PREFECTURES}
+    />
+  );
 }

@@ -2,6 +2,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { BookOpen, Cpu, Database, Scale } from 'lucide-react';
 import {
+  REKIHAKU_GLOSSARY_STATS,
   getAllCollectedSourcesByType,
   getArchiveStats,
 } from '@/data';
@@ -207,6 +208,37 @@ export default function SourcesPage() {
             </p>
           </div>
         </div>
+      </section>
+
+      {/* Rekihaku Folk Glossary DB Layer */}
+      <section className="paper-panel p-6 space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#D5CCB8] pb-3">
+          <div className="flex items-center gap-2">
+            <Database className="h-5 w-5 text-[#275E43]" />
+            <h2 className="font-editorial text-xl font-bold text-[#1C1A17]">
+              別レイヤー：国立歴史民俗博物館「民俗語彙データベース」連携
+            </h2>
+          </div>
+          <Link
+            href="/glossary"
+            className="text-xs font-semibold text-[#1B3554] hover:underline"
+          >
+            民俗語彙辞典（/glossary）を開く →
+          </Link>
+        </div>
+        <p className="text-xs leading-relaxed text-[#5A544B]">
+          国立歴史民俗博物館『民俗語彙データベース』（平凡社『綜合日本民俗語彙』に基づく全32分類・計{' '}
+          <strong>{REKIHAKU_GLOSSARY_STATS.totalCount.toLocaleString()}</strong>
+          語）を直接取得し、既存の風習ページと一致した語彙（
+          <strong>{REKIHAKU_GLOSSARY_STATS.mergedGlossaryCount.toLocaleString()}</strong>
+          語 →{' '}
+          <strong>{REKIHAKU_GLOSSARY_STATS.enrichedCustomsCount.toLocaleString()}</strong>
+          件の風習）は既存風習の「民俗語彙・伝承地の記録」および出典として統合しました。全語彙は{' '}
+          <Link href="/glossary" className="font-semibold text-[#1B3554] hover:underline">
+            民俗語彙辞典
+          </Link>
+          にて分類Ⅰ（32分類）・都道府県・50音・フリーワードで検索できます。
+        </p>
       </section>
 
       {/* Recommended Commercial Books */}

@@ -5,6 +5,7 @@ import { ArrowLeft } from 'lucide-react';
 import {
   ALL_CUSTOMS,
   PREFECTURES,
+  REKIHAKU_GLOSSARY_STATS,
   getAllCustomsForPrefecture,
   getPrefectureByCode,
 } from '@/data';
@@ -40,6 +41,8 @@ export default async function PrefectureDetailPage({
   if (!pref) notFound();
 
   const { local, national } = getAllCustomsForPrefecture(pref.code);
+  const glossaryPrefCount =
+    REKIHAKU_GLOSSARY_STATS.prefectures.find((p) => p.code === pref.code)?.count ?? 0;
   const neighbors = PREFECTURES.filter(
     (p) => p.region === pref.region && p.code !== pref.code,
   );
@@ -88,12 +91,26 @@ export default async function PrefectureDetailPage({
               {pref.regionalDifferences.localNote}
             </p>
           </div>
-          <div className="paper-panel px-5 py-3 text-center">
-            <div className="text-[11px] text-[#5A544B]">収録風習・文化財</div>
-            <div className="font-editorial text-2xl font-bold text-[#1C1A17]">
-              {local.length}
-              <span className="ml-0.5 text-xs font-normal text-[#5A544B]">件</span>
+          <div className="flex flex-wrap gap-3">
+            <div className="paper-panel px-5 py-3 text-center">
+              <div className="text-[11px] text-[#5A544B]">収録風習・文化財</div>
+              <div className="font-editorial text-2xl font-bold text-[#1C1A17]">
+                {local.length}
+                <span className="ml-0.5 text-xs font-normal text-[#5A544B]">件</span>
+              </div>
             </div>
+            {glossaryPrefCount > 0 && (
+              <Link
+                href={`/glossary?pref=${pref.code}`}
+                className="paper-panel px-5 py-3 text-center transition hover:border-[#1B3554]"
+              >
+                <div className="text-[11px] text-[#5A544B]">歴博 民俗語彙</div>
+                <div className="font-editorial text-2xl font-bold text-[#1B3554]">
+                  {glossaryPrefCount.toLocaleString()}
+                  <span className="ml-0.5 text-xs font-normal text-[#5A544B]">語 →</span>
+                </div>
+              </Link>
+            )}
           </div>
         </div>
       </section>

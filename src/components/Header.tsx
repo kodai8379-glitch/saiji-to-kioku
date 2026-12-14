@@ -7,6 +7,7 @@ const NAV_ITEMS = [
   { href: '/', label: '風習一覧' },
   { href: '/calendar', label: '歳時記暦' },
   { href: '/local', label: 'あなたの街' },
+  { href: '/glossary', label: '民俗語彙' },
   { href: '/sources', label: '出典と設計' },
 ];
 

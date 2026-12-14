@@ -1,0 +1,490 @@
+{
+  "sourceTitle": "民俗語彙データベース（綜合日本民俗語彙）",
+  "sourceUrl": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
+  "harvestedAt": "2026-12-14T17:31:45.151Z",
+  "totalCount": 32695,
+  "categories": [
+    {
+      "id": "00",
+      "name": "居住",
+      "count": 1674,
+      "file": "cat-00.json"
+    },
+    {
+      "id": "01",
+      "name": "衣服",
+      "count": 1604,
+      "file": "cat-01.json"
+    },
+    {
+      "id": "02",
+      "name": "食習",
+      "count": 2611,
+      "file": "cat-02.json"
+    },
+    {
+      "id": "03",
+      "name": "村制",
+      "count": 1183,
+      "file": "cat-03.json"
+    },
+    {
+      "id": "04",
+      "name": "農業",
+      "count": 3943,
+      "file": "cat-04.json"
+    },
+    {
+      "id": "05",
+      "name": "山林",
+      "count": 2240,
+      "file": "cat-05.json"
+    },
+    {
+      "id": "06",
+      "name": "漁業",
+      "count": 2397,
+      "file": "cat-06.json"
+    },
+    {
+      "id": "07",
+      "name": "労働",
+      "count": 452,
+      "file": "cat-07.json"
+    },
+    {
+      "id": "08",
+      "name": "交通・交易",
+      "count": 1371,
+      "file": "cat-08.json"
+    },
+    {
+      "id": "09",
+      "name": "族制",
+      "count": 966,
+      "file": "cat-09.json"
+    },
+    {
+      "id": "10",
+      "name": "婚姻",
+      "count": 1183,
+      "file": "cat-10.json"
+    },
+    {
+      "id": "11",
+      "name": "産育",
+      "count": 843,
+      "file": "cat-11.json"
+    },
+    {
+      "id": "12",
+      "name": "葬送",
+      "count": 1440,
+      "file": "cat-12.json"
+    },
+    {
+      "id": "13",
+      "name": "年齢",
+      "count": 92,
+      "file": "cat-13.json"
+    },
+    {
+      "id": "14",
+      "name": "児童",
+      "count": 1158,
+      "file": "cat-14.json"
+    },
+    {
+      "id": "15",
+      "name": "年中行事",
+      "count": 3284,
+      "file": "cat-15.json"
+    },
+    {
+      "id": "16",
+      "name": "命名",
+      "count": 1115,
+      "file": "cat-16.json"
+    },
+    {
+      "id": "17",
+      "name": "謎",
+      "count": 3,
+      "file": "cat-17.json"
+    },
+    {
+      "id": "18",
+      "name": "諺",
+      "count": 224,
+      "file": "cat-18.json"
+    },
+    {
+      "id": "19",
+      "name": "民謡",
+      "count": 347,
+      "file": "cat-19.json"
+    },
+    {
+      "id": "20",
+      "name": "昔話",
+      "count": 251,
+      "file": "cat-20.json"
+    },
+    {
+      "id": "21",
+      "name": "伝説",
+      "count": 1137,
+      "file": "cat-21.json"
+    },
+    {
+      "id": "22",
+      "name": "信仰",
+      "count": 2514,
+      "file": "cat-22.json"
+    },
+    {
+      "id": "23",
+      "name": "霊怪",
+      "count": 523,
+      "file": "cat-23.json"
+    },
+    {
+      "id": "24",
+      "name": "芸能",
+      "count": 164,
+      "file": "cat-24.json"
+    },
+    {
+      "id": "25",
+      "name": "競技",
+      "count": 0,
+      "file": "cat-25.json"
+    },
+    {
+      "id": "26",
+      "name": "予兆",
+      "count": 77,
+      "file": "cat-26.json"
+    },
+    {
+      "id": "27",
+      "name": "夢",
+      "count": 0,
+      "file": "cat-27.json"
+    },
+    {
+      "id": "28",
+      "name": "卜占",
+      "count": 33,
+      "file": "cat-28.json"
+    },
+    {
+      "id": "29",
+      "name": "禁忌",
+      "count": 1189,
+      "file": "cat-29.json"
+    },
+    {
+      "id": "30",
+      "name": "呪術",
+      "count": 401,
+      "file": "cat-30.json"
+    },
+    {
+      "id": "31",
+      "name": "医療",
+      "count": 267,
+      "file": "cat-31.json"
+    }
+  ],
+  "prefectures": [
+    {
+      "code": "01",
+      "name": "北海道",
+      "count": 63,
+      "file": "pref-01.json"
+    },
+    {
+      "code": "02",
+      "name": "青森県",
+      "count": 857,
+      "file": "pref-02.json"
+    },
+    {
+      "code": "03",
+      "name": "岩手県",
+      "count": 1242,
+      "file": "pref-03.json"
+    },
+    {
+      "code": "04",
+      "name": "宮城県",
+      "count": 573,
+      "file": "pref-04.json"
+    },
+    {
+      "code": "05",
+      "name": "秋田県",
+      "count": 1192,
+      "file": "pref-05.json"
+    },
+    {
+      "code": "06",
+      "name": "山形県",
+      "count": 486,
+      "file": "pref-06.json"
+    },
+    {
+      "code": "07",
+      "name": "福島県",
+      "count": 700,
+      "file": "pref-07.json"
+    },
+    {
+      "code": "08",
+      "name": "茨城県",
+      "count": 388,
+      "file": "pref-08.json"
+    },
+    {
+      "code": "09",
+      "name": "栃木県",
+      "count": 233,
+      "file": "pref-09.json"
+    },
+    {
+      "code": "10",
+      "name": "群馬県",
+      "count": 386,
+      "file": "pref-10.json"
+    },
+    {
+      "code": "11",
+      "name": "埼玉県",
+      "count": 375,
+      "file": "pref-11.json"
+    },
+    {
+      "code": "12",
+      "name": "千葉県",
+      "count": 736,
+      "file": "pref-12.json"
+    },
+    {
+      "code": "13",
+      "name": "東京都",
+      "count": 230,
+      "file": "pref-13.json"
+    },
+    {
+      "code": "14",
+      "name": "神奈川県",
+      "count": 333,
+      "file": "pref-14.json"
+    },
+    {
+      "code": "15",
+      "name": "新潟県",
+      "count": 1711,
+      "file": "pref-15.json"
+    },
+    {
+      "code": "16",
+      "name": "富山県",
+      "count": 303,
+      "file": "pref-16.json"
+    },
+    {
+      "code": "17",
+      "name": "石川県",
+      "count": 398,
+      "file": "pref-17.json"
+    },
+    {
+      "code": "18",
+      "name": "福井県",
+      "count": 391,
+      "file": "pref-18.json"
+    },
+    {
+      "code": "19",
+      "name": "山梨県",
+      "count": 394,
+      "file": "pref-19.json"
+    },
+    {
+      "code": "20",
+      "name": "長野県",
+      "count": 1916,
+      "file": "pref-20.json"
+    },
+    {
+      "code": "21",
+      "name": "岐阜県",
+      "count": 560,
+      "file": "pref-21.json"
+    },
+    {
+      "code": "22",
+      "name": "静岡県",
+      "count": 815,
+      "file": "pref-22.json"
+    },
+    {
+      "code": "23",
+      "name": "愛知県",
+      "count": 853,
+      "file": "pref-23.json"
+    },
+    {
+      "code": "24",
+      "name": "三重県",
+      "count": 556,
+      "file": "pref-24.json"
+    },
+    {
+      "code": "25",
+      "name": "滋賀県",
+      "count": 277,
+      "file": "pref-25.json"
+    },
+    {
+      "code": "26",
+      "name": "京都府",
+      "count": 372,
+      "file": "pref-26.json"
+    },
+    {
+      "code": "27",
+      "name": "大阪府",
+      "count": 441,
+      "file": "pref-27.json"
+    },
+    {
+      "code": "28",
+      "name": "兵庫県",
+      "count": 661,
+      "file": "pref-28.json"
+    },
+    {
+      "code": "29",
+      "name": "奈良県",
+      "count": 661,
+      "file": "pref-29.json"
+    },
+    {
+      "code": "30",
+      "name": "和歌山県",
+      "count": 716,
+      "file": "pref-30.json"
+    },
+    {
+      "code": "31",
+      "name": "鳥取県",
+      "count": 375,
+      "file": "pref-31.json"
+    },
+    {
+      "code": "32",
+      "name": "島根県",
+      "count": 769,
+      "file": "pref-32.json"
+    },
+    {
+      "code": "33",
+      "name": "岡山県",
+      "count": 636,
+      "file": "pref-33.json"
+    },
+    {
+      "code": "34",
+      "name": "広島県",
+      "count": 575,
+      "file": "pref-34.json"
+    },
+    {
+      "code": "35",
+      "name": "山口県",
+      "count": 837,
+      "file": "pref-35.json"
+    },
+    {
+      "code": "36",
+      "name": "徳島県",
+      "count": 521,
+      "file": "pref-36.json"
+    },
+    {
+      "code": "37",
+      "name": "香川県",
+      "count": 505,
+      "file": "pref-37.json"
+    },
+    {
+      "code": "38",
+      "name": "愛媛県",
+      "count": 549,
+      "file": "pref-38.json"
+    },
+    {
+      "code": "39",
+      "name": "高知県",
+      "count": 587,
+      "file": "pref-39.json"
+    },
+    {
+      "code": "40",
+      "name": "福岡県",
+      "count": 595,
+      "file": "pref-40.json"
+    },
+    {
+      "code": "41",
+      "name": "佐賀県",
+      "count": 294,
+      "file": "pref-41.json"
+    },
+    {
+      "code": "42",
+      "name": "長崎県",
+      "count": 772,
+      "file": "pref-42.json"
+    },
+    {
+      "code": "43",
+      "name": "熊本県",
+      "count": 645,
+      "file": "pref-43.json"
+    },
+    {
+      "code": "44",
+      "name": "大分県",
+      "count": 428,
+      "file": "pref-44.json"
+    },
+    {
+      "code": "45",
+      "name": "宮崎県",
+      "count": 403,
+      "file": "pref-45.json"
+    },
+    {
+      "code": "46",
+      "name": "鹿児島県",
+      "count": 1241,
+      "file": "pref-46.json"
+    },
+    {
+      "code": "47",
+      "name": "沖縄県",
+      "count": 279,
+      "file": "pref-47.json"
+    },
+    {
+      "code": "00",
+      "name": "全国・地域未特定",
+      "count": 6432,
+      "file": "pref-00.json"
+    }
+  ]
+}

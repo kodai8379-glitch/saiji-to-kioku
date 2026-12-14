@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import type { CustomItem } from '@/types/custom';
+import type { CustomSummary } from '@/types/custom';
 import { REDLIST_CODE_META, SCOPE_LABELS } from '@/lib/labels';
 import { EndangermentBadge } from '@/components/StatusBadge';
 
@@ -14,8 +14,8 @@ function eraToPercentX(year: number): number {
   return 88 + ((y - 1989) / (2025 - 1989)) * 8;
 }
 
-export function MatrixChart({ items }: { items: CustomItem[] }) {
-  const [hovered, setHovered] = useState<CustomItem | null>(
+export function MatrixChart({ items }: { items: CustomSummary[] }) {
+  const [hovered, setHovered] = useState<CustomSummary | null>(
     () => items.find((i) => i.slug === 'inoko') ?? items[0] ?? null,
   );
 
@@ -216,7 +216,7 @@ export function MatrixChart({ items }: { items: CustomItem[] }) {
             </div>
 
             <div className="text-xs text-[#5A544B]">
-              {hovered.scoreRationale}
+              {hovered.summary}
             </div>
 
             <Link

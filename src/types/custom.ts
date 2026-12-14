@@ -305,6 +305,61 @@ export interface CustomItem {
   wikipediaUrl?: string;
   wikiPageviews: WikiPageviews | null;
   realtimePulse: RealtimePulse;
+  folkGlossaryNotes?: FolkGlossaryNote[];
+}
+
+export interface FolkGlossaryNote {
+  ti: number;
+  headword: string;
+  place: string;
+  meaning: string;
+  categories: string[];
+  sourceTitle: string;
+  sourceUrl: string;
+}
+
+export interface CustomSummary {
+  id: string;
+  slug: string;
+  tier: CustomTier;
+  name: string;
+  reading: string;
+  summary: string;
+  scope: CustomScope;
+  prefectures: string[];
+  category: CustomCategory;
+  originYear: number;
+  originEra: string;
+  season: Season;
+  typicalDate: string;
+  isImportantIntangibleFolk: boolean;
+  isUndocumentedOnWiki?: boolean;
+  isCopyrightedSourceInterpreted?: boolean;
+  declineReasons: DeclineReason[];
+  sourceCount: number;
+  media: {
+    imageUrl: string;
+    caption?: string;
+    credit?: string;
+    isAiGenerated?: boolean;
+  } | null;
+  metrics: {
+    totalScore: number;
+    practiceScore: number;
+    awarenessScore: number;
+    awarenessPracticeGap: number;
+    endangerment: EndangermentLevel;
+    wikiViews2025: number | null;
+  };
+}
+
+export interface RekihakuGlossaryStats {
+  totalCount: number;
+  harvestedAt: string;
+  mergedGlossaryCount: number;
+  enrichedCustomsCount: number;
+  categories: { id: string; name: string; count: number }[];
+  prefectures: { code: string; name: string; count: number }[];
 }
 
 export interface EnrichedEntry {

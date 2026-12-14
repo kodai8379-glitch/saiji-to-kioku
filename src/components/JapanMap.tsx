@@ -1,6 +1,6 @@
 'use client';
 
-import type { CustomItem, PrefectureInfo } from '@/types/custom';
+import type { CustomSummary, PrefectureInfo } from '@/types/custom';
 import { PREFECTURES } from '@/data/prefectures';
 import { EndangermentBadge } from '@/components/StatusBadge';
 import Link from 'next/link';
@@ -11,14 +11,16 @@ function shortPrefName(name: string): string {
 
 export function JapanMap({
   allCustoms,
+  prefectureCounts,
   selectedPrefCode,
   onSelectPref,
 }: {
-  allCustoms: CustomItem[];
+  allCustoms: CustomSummary[];
+  prefectureCounts?: Record<string, number>;
   selectedPrefCode: string;
   onSelectPref: (code: string) => void;
 }) {
-  const localCustomsByPref = new Map<string, CustomItem[]>();
+  const localCustomsByPref = new Map<string, CustomSummary[]>();
   for (const pref of PREFECTURES) {
     localCustomsByPref.set(
       pref.code,
@@ -69,6 +71,7 @@ export function JapanMap({
           >
             {PREFECTURES.map((pref) => {
               const list = localCustomsByPref.get(pref.code) ?? [];
+              const displayCount = prefectureCounts?.[pref.code] ?? list.length;
               const hasRisk = list.some(
                 (c) =>
                   c.metrics.endangerment === 'endangered' ||
@@ -85,7 +88,7 @@ export function JapanMap({
                     gridRow: pref.gridRow,
                     gridColumn: pref.gridCol,
                   }}
-                  title={`${pref.name}（郷土風習 ${list.length}件）`}
+                  title={`${pref.name}（郷土風習 ${displayCount}件）`}
                   className={`flex flex-col items-center justify-center border px-0.5 py-1 text-[10px] leading-tight transition cursor-pointer ${
                     isSelected
                       ? 'border-[#1C1A17] bg-[#1C1A17] font-bold text-[#FCFBF7]'
@@ -100,7 +103,7 @@ export function JapanMap({
                       isSelected ? 'text-[#FCFBF7]/80' : 'text-[#5A544B]'
                     }`}
                   >
-                    {list.length}
+                    {displayCount}
                   </span>
                 </button>
               );
@@ -117,7 +120,7 @@ export function JapanMap({
                 {selectedPref.regionName}
               </div>
               <h4 className="font-editorial text-xl font-bold text-[#1C1A17]">
-                {selectedPref.name}（{selectedCustoms.length}件）
+                {selectedPref.name}（{prefectureCounts?.[selectedPref.code] ?? selectedCustoms.length}件）
               </h4>
             </div>
             <Link

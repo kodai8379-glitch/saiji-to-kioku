@@ -3,11 +3,14 @@ import type {
   ClassicalExcerpt,
   CustomItem,
   CustomSeed,
+  CustomSummary,
   EditorialImportedItem,
   EnrichedCache,
+  FolkGlossaryNote,
   InterpretedPublicItem,
   NdlPdmHarvestedItem,
   PrefectureInfo,
+  RekihakuGlossaryStats,
   SourceReference,
 } from '@/types/custom';
 import {
@@ -30,6 +33,15 @@ import editorialImportedRaw from '@/data/editorial-imported.json';
 import generatedImagesRaw from '@/data/generated-images.json';
 import { pickMotifId } from '@/lib/motifs';
 import interpretedPublicRaw from '@/data/interpreted-public-customs.json';
+import folkGlossaryEnrichmentRaw from '@/data/folk-glossary-enrichment.json';
+import rekihakuGlossaryStatsRaw from '@/data/rekihaku-glossary-stats.json';
+
+const FOLK_GLOSSARY_ENRICHMENT = folkGlossaryEnrichmentRaw as unknown as Record<
+  string,
+  FolkGlossaryNote[]
+>;
+export const REKIHAKU_GLOSSARY_STATS =
+  rekihakuGlossaryStatsRaw as unknown as RekihakuGlossaryStats;
 
 const ENRICHED_CACHE = enrichedRaw as unknown as EnrichedCache;
 const CATALOG_HARVESTED = catalogRaw as unknown as CatalogHarvestedItem[];
@@ -139,13 +151,96 @@ function applyGeneratedImage(item: CustomItem): CustomItem {
   };
 }
 
+function applyEnrichmentAndImage(item: CustomItem): CustomItem {
+  const extraCitations =
+    item.tier !== 'featured' && item.tier !== 'editorial'
+      ? NDL_LAB_CITATIONS[item.slug]
+      : undefined;
+  const folkNotes = FOLK_GLOSSARY_ENRICHMENT[item.slug];
+  let updated = item;
+
+  if (extraCitations && extraCitations.length > 0) {
+    const existingUrls = new Set(updated.sources.map((s) => s.url).filter(Boolean));
+    const existingTitles = new Set(updated.sources.map((s) => s.title));
+    const toAdd = extraCitations.filter(
+      (c) => (!c.url || !existingUrls.has(c.url)) && !existingTitles.has(c.title),
+    );
+    if (toAdd.length > 0) {
+      updated = { ...updated, sources: [...updated.sources, ...toAdd] };
+    }
+  }
+
+  if (folkNotes && folkNotes.length > 0) {
+    updated = { ...updated, folkGlossaryNotes: folkNotes };
+  }
+
+  return applyGeneratedImage(updated);
+}
+
 export const ALL_CUSTOMS: CustomItem[] = [
   ...FEATURED_ITEMS,
   ...EDITORIAL_ITEMS,
   ...CATALOG_ITEMS,
   ...NDL_PDM_ITEMS,
   ...INTERPRETED_PUBLIC_ITEMS,
-].map(applyGeneratedImage);
+].map(applyEnrichmentAndImage);
+
+export function toCustomSummary(item: CustomItem): CustomSummary {
+  const truncatedSummary =
+    item.summary.length > 110 ? `${item.summary.slice(0, 108)}…` : item.summary;
+  return {
+    id: item.id,
+    slug: item.slug,
+    tier: item.tier,
+    name: item.name,
+    reading: item.reading,
+    summary: truncatedSummary,
+    scope: item.scope,
+    prefectures: item.prefectures,
+    category: item.category,
+    originYear: item.originYear,
+    originEra: item.originEra,
+    season: item.season,
+    typicalDate: item.typicalDate,
+    isImportantIntangibleFolk: item.isImportantIntangibleFolk,
+    isUndocumentedOnWiki: item.isUndocumentedOnWiki,
+    isCopyrightedSourceInterpreted: item.isCopyrightedSourceInterpreted,
+    declineReasons: item.declineReasons,
+    sourceCount: item.sources.length,
+    media: item.media
+      ? {
+          imageUrl: item.media.imageUrl,
+          caption: item.media.caption,
+          credit: item.media.credit,
+          isAiGenerated: item.media.isAiGenerated,
+        }
+      : null,
+    metrics: {
+      totalScore: item.metrics.totalScore,
+      practiceScore: item.metrics.practiceScore,
+      awarenessScore: item.metrics.awarenessScore,
+      awarenessPracticeGap: item.metrics.awarenessPracticeGap,
+      endangerment: item.metrics.endangerment,
+      wikiViews2025: item.wikiPageviews?.totalViews ?? null,
+    },
+  };
+}
+
+export function getPrefectureCustomCounts(): Record<string, number> {
+  const counts: Record<string, number> = {};
+  for (const p of PREFECTURES) {
+    counts[p.code] = 0;
+  }
+  for (const item of ALL_CUSTOMS) {
+    if (item.scope === 'national') continue;
+    for (const code of item.prefectures) {
+      if (counts[code] !== undefined) {
+        counts[code] += 1;
+      }
+    }
+  }
+  return counts;
+}
 
 const CUSTOM_BY_SLUG = new Map<string, CustomItem>(
   ALL_CUSTOMS.map((item) => [item.slug, item]),

@@ -6,9 +6,10 @@ import { useRouter } from 'next/navigation';
 import { Search } from 'lucide-react';
 import type {
   CustomCategory,
-  CustomItem,
+  CustomSummary,
   CustomTier,
   EndangermentLevel,
+  RekihakuGlossaryStats,
   Season,
 } from '@/types/custom';
 import type { ArchiveStats, ContrastStory } from '@/data';
@@ -37,17 +38,23 @@ type SortKey =
   | 'pv_desc';
 
 export function DashboardClient({
-  allCustoms,
+  initialCustoms,
+  prefectureCounts,
+  glossaryStats,
   stats,
   contrastStories,
   featuredPlate,
 }: {
-  allCustoms: CustomItem[];
+  initialCustoms: CustomSummary[];
+  prefectureCounts: Record<string, number>;
+  glossaryStats: RekihakuGlossaryStats;
   stats: ArchiveStats;
   contrastStories: ContrastStory[];
-  featuredPlate: CustomItem;
+  featuredPlate: CustomSummary;
 }) {
   const router = useRouter();
+  const [allCustoms, setAllCustoms] = useState<CustomSummary[]>(initialCustoms);
+  const [indexLoaded, setIndexLoaded] = useState(false);
   const [quickPref, setQuickPref] = useState('05');
   const [scopeTab, setScopeTab] = useState<ScopeTab>('all');
   const [tierFilter, setTierFilter] = useState<TierFilter>('featured_group');
@@ -58,6 +65,24 @@ export function DashboardClient({
 
   useEffect(() => {
     setSeasonMeta(getJapaneseSeasonHeader(new Date()));
+  }, []);
+
+  useEffect(() => {
+    let cancelled = false;
+    fetch('/data/customs-index.json')
+      .then((res) => (res.ok ? (res.json() as Promise<CustomSummary[]>) : null))
+      .then((data) => {
+        if (!cancelled && Array.isArray(data) && data.length > 0) {
+          setAllCustoms(data);
+          setIndexLoaded(true);
+        }
+      })
+      .catch(() => {
+        // Keep initialCustoms fallback
+      });
+    return () => {
+      cancelled = true;
+    };
   }, []);
 
   const [query, setQuery] = useState('');
@@ -106,7 +131,7 @@ export function DashboardClient({
         return false;
       }
       if (q) {
-        const hay = `${item.name} ${item.reading} ${item.summary} ${item.rootsSummary}`.toLowerCase();
+        const hay = `${item.name} ${item.reading} ${item.summary}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -132,7 +157,7 @@ export function DashboardClient({
         return a.originYear - b.originYear;
       }
       if (sortBy === 'pv_desc') {
-        return (b.wikiPageviews?.totalViews ?? 0) - (a.wikiPageviews?.totalViews ?? 0);
+        return (b.metrics.wikiViews2025 ?? 0) - (a.metrics.wikiViews2025 ?? 0);
       }
       return 0;
     });
@@ -160,6 +185,15 @@ export function DashboardClient({
           </span>
           <span>
             収録 {stats.totalCustoms} 件（四十七都道府県・重要無形民俗文化財 {stats.importantFolkCount} 件含む）
+            {glossaryStats.totalCount > 0 && (
+              <>
+                {' '}
+                ／{' '}
+                <Link href="/glossary" className="font-semibold text-[#275E43] hover:underline">
+                  民俗語彙辞典 {glossaryStats.totalCount.toLocaleString()}語 →
+                </Link>
+              </>
+            )}
           </span>
           <Link href="/calendar" className="font-bold text-[#B53D26] hover:underline">
             {seasonMeta.monthKanji}の歳時記暦を見る →
@@ -536,6 +570,7 @@ export function DashboardClient({
         ) : viewMode === 'map' ? (
           <JapanMap
             allCustoms={allCustoms}
+            prefectureCounts={indexLoaded ? undefined : prefectureCounts}
             selectedPrefCode={mapPrefCode}
             onSelectPref={setMapPrefCode}
           />
@@ -663,10 +698,10 @@ export function DashboardClient({
                             </div>
                           </div>
                           <div className="flex items-center justify-between pt-1 text-[10px]">
-                            <span>出典 {item.sources.length}件</span>
+                            <span>出典 {item.sourceCount}件</span>
                             <span>
-                              {item.wikiPageviews
-                                ? `${item.wikiPageviews.totalViews.toLocaleString('ja-JP')} PV/年`
+                              {item.metrics.wikiViews2025
+                                ? `${item.metrics.wikiViews2025.toLocaleString('ja-JP')} PV/年`
                                 : SCOPE_LABELS[item.scope]}
                             </span>
                           </div>
