@@ -15738,5 +15738,4050 @@
         "isAutoCollected": true
       }
     ]
+  },
+  {
+    "id": "ed-misasa-jinsho",
+    "slug": "misasa-jinsho",
+    "name": "三朝のジンショ",
+    "reading": "みささのじんしょ",
+    "summary": "鳥取県三朝町三朝に伝わる国の重要無形民俗文化財の行事。温泉地の地区で公開され、地域の娯楽・競技として継承されている。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "5月3日・4日",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 55,
+    "awarenessScore": 65,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地区の人々が集まり、決められた所作や競技を披露して祭りを盛り上げた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-izumo-hoki-kojinsai",
+    "slug": "izumo-hoki-kojinsai",
+    "name": "出雲・伯耆の荒神祭",
+    "reading": "いずも・ほうきのこうじんさい",
+    "summary": "鳥取県伯耆地方と島根県出雲地方に伝わる荒神を祀る祭り。集落の守り神への感謝と五穀豊穣を祈る冬の信仰行事。",
+    "scope": "regional",
+    "prefectures": [
+      "31",
+      "32"
+    ],
+    "category": "faith",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "11月・12月を中心",
+    "months": [
+      11
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 60,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "神主や集落の人々が荒神を迎え、神楽や供物を捧げて一年の無事を祈った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-sanin-odakoage",
+    "slug": "sanin-odakoage",
+    "name": "山陰の大凧揚げ習俗",
+    "reading": "さんいんのおおだこあげしゅうぞく",
+    "summary": "鳥取・島根の山陰地方に伝わる大きな凧を揚げる習俗。春の風物詩として地域の人々が競い合う。",
+    "scope": "regional",
+    "prefectures": [
+      "31",
+      "32"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "3月〜5月",
+    "months": [
+      4
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 65,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "竹と和紙で作った大凧に絵を描き、綱を引いて空に揚げて競った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-basara-moshiage",
+    "slug": "basara-moshiage",
+    "name": "馬佐良の申し上げ",
+    "reading": "ばさらのもうしあげ",
+    "summary": "鳥取県南部町馬佐良に伝わる神事。年の瀬に神へ願いを申し上げる地域の信仰行事。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "faith",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "12月初旬の土曜日または日曜日",
+    "months": [
+      12
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 50,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "集落の人々が神前に集まり、一年の感謝と来年の願いを申し上げた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-miyauchi-uwanariuchi",
+    "slug": "miyauchi-uwanariuchi",
+    "name": "宮内の嫐打ち神事",
+    "reading": "みやうちのうわなりうちしんじ",
+    "summary": "鳥取県大山町宮内の高杉神社で閏年に行われる神事。嫐打ちという古い習俗の名を残す珍しい行事。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "faith",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "閏年の旧暦9月15日・16日",
+    "months": [
+      9
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 55,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "閏年の秋に氏子が神社に集まり、定められた作法で神事を執り行った。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-daisen-mohitori",
+    "slug": "daisen-mohitori",
+    "name": "大山のもひとり神事",
+    "reading": "だいせんのもひとりしんじ",
+    "summary": "霊峰大山で行われる夏の神事。大山信仰に根ざし、山の神への祈りを捧げる。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "faith",
+    "originYear": 1400,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "7月14日・15日",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 65,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "参拝者が大山に集まり、神事を通じて山の恵みと安全を祈った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-suwa-hashira-matsuri",
+    "slug": "suwa-hashira-matsuri",
+    "name": "諏訪神社の柱祭り",
+    "reading": "すわじんじゃのはしらまつり",
+    "summary": "鳥取県智頭町の諏訪神社で寅年と申年に行われる柱祭り。六年に一度の周期が特徴の神事。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "寅年・申年の4月第3日曜日",
+    "months": [
+      4
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 55,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "氏子が柱を立てて神を迎え、集落の安泰を祈った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-tajiri-miya-no-meshi",
+    "slug": "tajiri-miya-no-meshi",
+    "name": "田後神社頭屋祭「宮の飯」",
+    "reading": "たじりじんじゃとうやさいみやのめし",
+    "summary": "鳥取県湯梨浜町田後の田後神社で行われる頭屋祭。宮の飯と呼ばれる供物が中心の神事。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "faith",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "旧暦11月1日",
+    "months": [
+      11
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 50,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "頭屋を務める家が神前に飯を供え、氏子が集まって祭りを執り行った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-kamiyodo-hassaku-tsunahiki",
+    "slug": "kamiyodo-hassaku-tsunahiki",
+    "name": "上淀の八朔綱引き",
+    "reading": "かみよどのはっさくつなひき",
+    "summary": "鳥取県米子市淀江町福岡で行われる八朔の綱引き。秋の収穫を前に豊作を占い祈る行事。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "9月第1日曜日",
+    "months": [
+      9
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地区を二分して大きな綱を引き合い、勝敗で豊作を占った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyuhin-tondo",
+    "slug": "kyuhin-tondo",
+    "name": "弓浜半島のトンド",
+    "reading": "きゅうひんはんとうのとんど",
+    "summary": "鳥取県弓浜半島一帯で行われる小正月の火祭り。正月飾りを燃やして無病息災を祈る。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "小正月（1月第2日曜または成人の日）",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 55,
+    "awarenessScore": 65,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "竹や藁で組んだやぐらに正月飾りを積んで燃やし、火に当たって一年の健康を祈った。",
+    "declineReasons": [
+      "urbanization_fire_rules"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-sakenotsu-tondou",
+    "slug": "sakenotsu-tondou",
+    "name": "酒津のトンドウ",
+    "reading": "さけのつのとんどう",
+    "summary": "鳥取市気高町酒津に伝わる国の重要無形民俗文化財の小正月行事。火を囲んで年神を送る。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月15日に近い土・日曜日",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 65,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "正月飾りや書き初めを燃やし、残り火で餅を焼いて食べた。",
+    "declineReasons": [
+      "urbanization_fire_rules"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-momoteno-shinji-tottori",
+    "slug": "momoteno-shinji-tottori",
+    "name": "百手の神事（姫路神社）",
+    "reading": "ももてのしんじ",
+    "summary": "鳥取市気高町八束水の姫路神社で行われる弓の神事。矢を射て厄を払い豊作を祈る。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "faith",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "4月第4日曜日",
+    "months": [
+      4
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "射手が的に向けて矢を放ち、一年の吉凶を占った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      },
+      {
+        "type": "classical_book",
+        "title": "農と祭",
+        "author": "早川孝太郎 著",
+        "publisherOrJournal": "ぐろりあ・そさえて（NDL Lab PDM）",
+        "yearOrEra": "1942年刊",
+        "url": "https://dl.ndl.go.jp/pid/1460096/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-inaba-shobu-tsunahiki",
+    "slug": "inaba-shobu-tsunahiki",
+    "name": "因幡の菖蒲綱引き",
+    "reading": "いなばのしょうぶつなひき",
+    "summary": "鳥取県因幡地方に伝わる国の重要無形民俗文化財の綱引き。菖蒲で作った綱を引き合う初夏の行事。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "6月第1または第2日曜日ほか",
+    "months": [
+      6
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 65,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "菖蒲を束ねた綱を地区同士で引き合い、豊作と無病息災を祈った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-omi-kanjo-tsuri",
+    "slug": "omi-kanjo-tsuri",
+    "name": "近江の勧請吊り習俗",
+    "reading": "おうみのかんじょうつりしゅうぞく",
+    "summary": "滋賀県内一円に伝わる勧請吊りの習俗。年神や神仏を迎える飾りを吊るして正月を祝う。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 55,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "藁や紙の飾りを軒先や神前に吊り下げ、神を迎えて豊作を祈った。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-omi-yama-no-kami",
+    "slug": "omi-yama-no-kami",
+    "name": "近江の山の神行事",
+    "reading": "おうみのやまのかみぎょうじ",
+    "summary": "滋賀県各地で行われる山の神を祀る行事。山の恵みに感謝し、一年の安全と豊作を祈る。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "annual",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 55,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "集落の人々が山の神に供物を捧げ、直会を開いて新年を祝った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-omi-ryuo-shinko",
+    "slug": "omi-ryuo-shinko",
+    "name": "近江の竜王信仰",
+    "reading": "おうみのりゅうおうしんこう",
+    "summary": "琵琶湖を擁する滋賀県に伝わる竜王への信仰。水の神に雨乞いや水難除けを祈る。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "faith",
+    "originYear": 1400,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "夏（地域により異なる）",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 55,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "湖や池のほとりで竜王に供物を捧げ、水の恵みと安全を祈った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-omi-go-matsuri",
+    "slug": "omi-go-matsuri",
+    "name": "近江の郷祭り",
+    "reading": "おうみのごうまつり",
+    "summary": "滋賀県各地の郷（集落共同体）が担う祭りの総称。宮座や頭屋の制度と結びついた地域の祭礼。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "local_folk",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "不定期",
+    "months": [
+      4
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 55,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "郷の人々が役割を分担して神輿や山車を出し、集落の結束を確かめた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-otsu-matsuri-hikiyama",
+    "slug": "otsu-matsuri-hikiyama",
+    "name": "大津祭の曳山行事",
+    "reading": "おおつまつりのひきやまぎょうじ",
+    "summary": "滋賀県大津市の天孫神社の祭礼で曳山が巡行する国の重要無形民俗文化財。からくり人形を載せた曳山が見どころ。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月第2月曜日前の土・日曜日",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "大津祭",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E5%AD%AB%E7%A5%9E%E7%A4%BE",
+    "practiceScore": 70,
+    "awarenessScore": 85,
+    "generationalScore": 65,
+    "trend": "flat",
+    "howItWasDone": "町衆が曳山を引き回し、からくりを披露して祭りを盛り上げた。",
+    "declineReasons": [
+      "commercial_replacement"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Otsu_Tenson_Shrine_Entrance.JPG/330px-Otsu_Tenson_Shrine_Entrance.JPG?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "滋賀県大津市にある神社",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E5%AD%AB%E7%A5%9E%E7%A4%BE"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 2690,
+      "monthlyViews": [
+        257,
+        137,
+        181,
+        225,
+        177,
+        143,
+        172,
+        237,
+        238,
+        438,
+        281,
+        204
+      ],
+      "peakMonth": 10,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-konan-soumo",
+    "slug": "konan-soumo",
+    "name": "湖南地域のソウモウ行事",
+    "reading": "こなんちいきのそうもうぎょうじ",
+    "summary": "滋賀県湖南地域に伝わる正月の行事。集落の若者や子どもが担う年頭の習俗。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "annual",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 50,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "若者組や子ども組が家々を回り、年頭の挨拶と祝福を行った。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-katsube-himatsuri",
+    "slug": "katsube-himatsuri",
+    "name": "勝部の火まつり",
+    "reading": "かつべのひまつり",
+    "summary": "滋賀県守山市勝部町で行われる火祭り。大きな松明の火で厄を払い豊作を祈る。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "勝部の火まつり",
+    "practiceScore": 55,
+    "awarenessScore": 70,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "氏子が松明を担いで神社に集まり、火を焚いて一年の無事を祈った。",
+    "declineReasons": [
+      "urbanization_fire_rules"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-nakayama-imokurabe",
+    "slug": "nakayama-imokurabe",
+    "name": "近江中山の芋競べ祭り",
+    "reading": "おうみなかやまのいもくらべまつり",
+    "summary": "滋賀県日野町中山の熊野神社で行われる国の重要無形民俗文化財。里芋の大きさを競う珍しい祭り。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "local_folk",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "9月1日",
+    "months": [
+      9
+    ],
+    "wikipediaTitle": "芋競べ祭り",
+    "practiceScore": 50,
+    "awarenessScore": 70,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "氏子が育てた里芋を持ち寄り、神前で大きさを競って豊作を感謝した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-hino-hoinobori",
+    "slug": "hino-hoinobori",
+    "name": "日野のホイノボリ",
+    "reading": "ひののほいのぼり",
+    "summary": "滋賀県日野町に伝わるホイノボリの行事。幟を掲げて神を迎え、集落の安泰を祈る。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "春",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 50,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "大きな幟を立てて祭りの始まりを告げ、氏子が神社に集まった。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-hino-hikiyama-matsuri",
+    "slug": "hino-hikiyama-matsuri",
+    "name": "日野曳山祭",
+    "reading": "ひのひきやままつり",
+    "summary": "滋賀県日野町の春祭りで曳山が巡行する行事。近江商人の町として栄えた日野の祭礼。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "5月",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "日野祭",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%87%8E%E7%A5%AD",
+    "practiceScore": 55,
+    "awarenessScore": 70,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "町ごとに曳山を引き回し、囃子に合わせて町を練り歩いた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/%E6%97%A5%E9%87%8E%E7%A5%AD02.jpg/330px-%E6%97%A5%E9%87%8E%E7%A5%AD02.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "日本の滋賀県蒲生郡日野町で開催される祭礼",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%87%8E%E7%A5%AD"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 2382,
+      "monthlyViews": [
+        130,
+        127,
+        191,
+        471,
+        811,
+        143,
+        80,
+        87,
+        92,
+        78,
+        97,
+        75
+      ],
+      "peakMonth": 5,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-yokaichi-odakoage",
+    "slug": "yokaichi-odakoage",
+    "name": "近江八日市の大凧揚げ習俗",
+    "reading": "おうみようかいちしのおおたこあげしゅうぞく",
+    "summary": "滋賀県東近江市八日市に伝わる大凧揚げ。巨大な凧に願いを込めて空に揚げる。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "5月第4日曜日",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "大凧揚げ",
+    "practiceScore": 55,
+    "awarenessScore": 70,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "人々が綱を引いて大凧を揚げ、豊作や家内安全を祈った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-kenketo-matsuri",
+    "slug": "kenketo-matsuri",
+    "name": "けんけと祭",
+    "reading": "けんけとまつり",
+    "summary": "滋賀県東近江市岡本・上麻生に伝わる祭り。独特の掛け声や所作で知られる地域の神事。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "local_folk",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "春",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 55,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "氏子が神輿や鉾を担いで集落を巡り、五穀豊穣を祈った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-iba-sakaoroshi",
+    "slug": "iba-sakaoroshi",
+    "name": "伊庭の坂下し",
+    "reading": "いばのさかおろし",
+    "summary": "滋賀県東近江市伊庭に伝わる坂下しの神事。神輿を坂から下ろす勇壮な所作が特徴。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "local_folk",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "春",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 50,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "若者たちが神輿を担いで坂を駆け下り、神の力を示した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-himure-sagicho",
+    "slug": "himure-sagicho",
+    "name": "日牟礼の左義長行事",
+    "reading": "ひむれのさぎちょうぎょうじ",
+    "summary": "滋賀県近江八幡市の日牟礼八幡宮で行われる左義長。山車を燃やして春の訪れと豊作を祈る火祭り。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "3月",
+    "months": [
+      3
+    ],
+    "wikipediaTitle": "左義長",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%B7%A6%E7%BE%A9%E9%95%B7",
+    "practiceScore": 60,
+    "awarenessScore": 75,
+    "generationalScore": 55,
+    "trend": "flat",
+    "howItWasDone": "町ごとに作った山車を担ぎ回し、最後に火を放って燃やした。",
+    "declineReasons": [
+      "urbanization_fire_rules"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Donto19.JPG/330px-Donto19.JPG?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "小正月に行われる火祭りの行事",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E5%B7%A6%E7%BE%A9%E9%95%B7"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 60239,
+      "monthlyViews": [
+        31973,
+        3793,
+        2837,
+        1864,
+        1827,
+        2190,
+        1622,
+        2628,
+        1592,
+        2116,
+        2543,
+        5254
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-mikami-zuiki-matsuri",
+    "slug": "mikami-zuiki-matsuri",
+    "name": "三上のずいき祭",
+    "reading": "みかみのずいきまつり",
+    "summary": "滋賀県野洲市三上の御上神社で行われる国の重要無形民俗文化財。里芋の茎（ずいき）で作った神輿が巡行する。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "local_folk",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月中旬",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "ずいき祭",
+    "practiceScore": 55,
+    "awarenessScore": 70,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "ずいきで飾った神輿を担いで集落を回り、収穫を感謝した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-kamitannyu-chawan-matsuri",
+    "slug": "kamitannyu-chawan-matsuri",
+    "name": "上丹生の曳山茶碗祭",
+    "reading": "かみにうのひきやまちゃわんまつり",
+    "summary": "滋賀県長浜市余呉町上丹生に伝わる茶碗祭。曳山に茶碗を飾る珍しい祭礼。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "春",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 55,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "曳山に茶碗を並べて引き回し、神に収穫と安全を祈った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-maji-jonenbutsu",
+    "slug": "maji-jonenbutsu",
+    "name": "馬路常念仏供養",
+    "reading": "まじじょうねんぶつくよう",
+    "summary": "徳島県三好市池田町馬路に伝わる念仏供養。先祖の霊を慰める地域の信仰行事。",
+    "scope": "local",
+    "prefectures": [
+      "36"
+    ],
+    "category": "faith",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "盆頃",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 50,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "集落の人々が集まって念仏を唱え、先祖を供養した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-kumano-ryoho-momote",
+    "slug": "kumano-ryoho-momote",
+    "name": "熊野神社・両皇神社の百手",
+    "reading": "くまのじんじゃりょうこうじんじゃのももて",
+    "summary": "徳島県三好市山城町下名で行われる弓の神事。矢を射て厄払いと豊作を祈る。",
+    "scope": "local",
+    "prefectures": [
+      "36"
+    ],
+    "category": "faith",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 50,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "射手が的に矢を放ち、一年の吉凶を占った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-awa-tsujido",
+    "slug": "awa-tsujido",
+    "name": "阿波の辻堂の習俗",
+    "reading": "あわのつじどうのしゅうぞく",
+    "summary": "徳島県各地の辻堂をめぐる習俗。道の辻に祀られた堂で旅人の安全や集落の守護を祈る。",
+    "scope": "local",
+    "prefectures": [
+      "36"
+    ],
+    "category": "faith",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 55,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "辻堂に花や供物を捧げ、通行人や集落の人々が手を合わせた。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-shichijugozenshinji",
+    "slug": "shichijugozenshinji",
+    "name": "七十五膳の神事",
+    "reading": "しちじゅうござんのしんじ",
+    "summary": "徳島県吉野川市川島町川島に伝わる神事。七十五膳の供物を神に捧げる儀礼。",
+    "scope": "local",
+    "prefectures": [
+      "36"
+    ],
+    "category": "faith",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "秋",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 50,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "氏子が多くの膳を並べて神前に供え、豊作を感謝した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-kawada-oji-momote",
+    "slug": "kawada-oji-momote",
+    "name": "川田山王子神社百手祭",
+    "reading": "かわだやまおうじじんじゃももてさい",
+    "summary": "徳島県吉野川市山川町榎谷の王子神社で行われる百手祭。弓矢で厄を払う神事。",
+    "scope": "local",
+    "prefectures": [
+      "36"
+    ],
+    "category": "faith",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 50,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "射手が的に矢を射て、一年の無事と豊作を祈った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-taura-tatarafumi",
+    "slug": "taura-tatarafumi",
+    "name": "田浦のたたら踏み",
+    "reading": "たうらのたたらふみ",
+    "summary": "徳島県小松島市田浦町に伝わるたたら踏み。製鉄の記憶を残す所作を祭りの中で伝える。",
+    "scope": "local",
+    "prefectures": [
+      "36"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "秋",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 50,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "氏子がたたらを踏む所作を披露し、神に豊穣を祈った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-tatebi-tsutsuhanabi",
+    "slug": "tatebi-tsutsuhanabi",
+    "name": "立火吹筒花火",
+    "reading": "たてびふきづつはなび",
+    "summary": "徳島県小松島市立江町青森に伝わる吹筒花火。竹筒から火花を吹き上げる手作り花火の行事。",
+    "scope": "local",
+    "prefectures": [
+      "36"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "夏",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 55,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "火薬を詰めた竹筒に火を付け、火花を噴き上げて祭りを彩った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-shimeage-shinji",
+    "slug": "shimeage-shinji",
+    "name": "しめあげ神事",
+    "reading": "しめあげしんじ",
+    "summary": "徳島県東みよし町加茂に伝わるしめあげの神事。年頭に神を迎える地域の習俗。",
+    "scope": "local",
+    "prefectures": [
+      "36"
+    ],
+    "category": "annual",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 50,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "注連縄を張り上げて神域を清め、新年の安泰を祈った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-shishikui-gion-yamahoko",
+    "slug": "shishikui-gion-yamahoko",
+    "name": "宍喰祇園祭の山鉾行事",
+    "reading": "ししくいぎおんまつりのやまほこぎょうじ",
+    "summary": "徳島県海陽町宍喰の八坂神社の祇園祭で山鉾が巡行する行事。海の町の夏祭り。",
+    "scope": "local",
+    "prefectures": [
+      "36"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "7月16日・17日",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 65,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "山鉾を引き回して町を練り歩き、疫病退散と大漁を祈った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-shamisen-mochitsuki",
+    "slug": "shamisen-mochitsuki",
+    "name": "三味線もちつき",
+    "reading": "しゃみせんもちつき",
+    "summary": "徳島県美馬市脇町に伝わる餅つきの習俗。三味線の音に合わせて餅をつく年中行事。",
+    "scope": "local",
+    "prefectures": [
+      "36"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "年末・正月頃",
+    "months": [
+      12
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 50,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "三味線の伴奏に合わせて杵を振り、正月の餅をついた。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-fukizutsu-hanabi-tokushima",
+    "slug": "fukizutsu-hanabi-tokushima",
+    "name": "吹筒花火（美波・那賀）",
+    "reading": "ふきづつはなび",
+    "summary": "徳島県美波町赤松と那賀町に伝わる吹筒花火。竹筒花火を奉納する夏の行事。",
+    "scope": "local",
+    "prefectures": [
+      "36"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "夏",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 55,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "手作りの竹筒花火に火を付け、火花を上げて神に奉納した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-nagahara-funa-danjiri",
+    "slug": "nagahara-funa-danjiri",
+    "name": "長原若宮神社の船壇尻と練り",
+    "reading": "ながはらわかみやじんじゃのふなだんじりとねり",
+    "summary": "徳島県松茂町長原の若宮神社で行われる船壇尻の行事。船形のだんじりを練り回す祭礼。",
+    "scope": "local",
+    "prefectures": [
+      "36"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "秋",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 55,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "船壇尻を担いで神社周辺を練り歩き、大漁と豊作を祈った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-sasagino-danjiri-ondo",
+    "slug": "sasagino-danjiri-ondo",
+    "name": "笹木野壇尻音頭と御輿渡御",
+    "reading": "ささぎのだんじりおんどとみこしとぎょ",
+    "summary": "徳島県松茂町笹木野の春日神社で行われる壇尻音頭と神輿渡御の行事。",
+    "scope": "local",
+    "prefectures": [
+      "36"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "11月3日",
+    "months": [
+      11
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 55,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "音頭に合わせて壇尻を曳き、神輿を担いで集落を巡った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-kure-omikoku-sai",
+    "slug": "kure-omikoku-sai",
+    "name": "久礼八幡宮の御神穀祭",
+    "reading": "くれはちまんぐうのおみこくさん",
+    "summary": "高知県中土佐町久礼の久礼八幡宮で行われる御神穀祭。神に穀物を供えて豊作を祈る。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "faith",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "旧暦7月30日〜8月16日",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 55,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "氏子が神前に穀物を供え、長期間にわたって祭祀を続けた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-tosa-yakihata",
+    "slug": "tosa-yakihata",
+    "name": "土佐の焼畑習俗",
+    "reading": "とさのやきはたしゅうぞく",
+    "summary": "高知県各地に伝わった焼畑の習俗。山を焼いて畑を作る生活文化が記録されている。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1400,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "春",
+    "months": [
+      3
+    ],
+    "wikipediaTitle": "焼畑",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E7%84%BC%E7%95%91%E8%BE%B2%E6%A5%AD",
+    "practiceScore": 30,
+    "awarenessScore": 60,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "山の斜面を焼いて灰を肥料とし、雑穀などを栽培した。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Jhum.jpg/330px-Jhum.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "森林や草地を焼いて得た土地で作物を栽培する農業方法",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E7%84%BC%E7%95%91%E8%BE%B2%E6%A5%AD"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 22242,
+      "monthlyViews": [
+        3060,
+        2563,
+        2284,
+        1479,
+        1645,
+        1608,
+        1392,
+        1281,
+        1514,
+        1705,
+        2008,
+        1703
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-tosa-chado",
+    "slug": "tosa-chado",
+    "name": "土佐の茶堂の習俗",
+    "reading": "とさのちゃどうのしゅうぞく",
+    "summary": "高知県各地の茶堂をめぐる習俗。道端の堂で旅人に茶を供し、神仏を祀る生活文化。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "faith",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 55,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "茶堂に茶や花を供え、通行人が休憩と参拝をした。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-enko-matsuri",
+    "slug": "enko-matsuri",
+    "name": "南国市後川流域のエンコウ祭",
+    "reading": "なんこくしうしろがわりゅういきのえんこうまつり",
+    "summary": "高知県南国市の後川流域で行われるエンコウ祭。水辺の神を祀る初夏の行事。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "6月第1土曜日",
+    "months": [
+      6
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 60,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "川辺に集まって神を祀り、水の恵みと安全を祈った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-daimonji-okuribi-shimanto",
+    "slug": "daimonji-okuribi-shimanto",
+    "name": "大文字の送り火（四万十）",
+    "reading": "だいもんじのおくりび",
+    "summary": "高知県四万十市間崎で盆に行われる大文字の送り火。山肌に火を灯して先祖の霊を送る。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "盆",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "送り火",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E9%80%81%E3%82%8A%E7%81%AB",
+    "practiceScore": 45,
+    "awarenessScore": 60,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "山に大の字の火を焚き、精霊をあの世へ送った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Gozanokuribi_Daimonji2.jpg/330px-Gozanokuribi_Daimonji2.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "お盆に帰ってきた死者の魂を現世からふたたびあの世へと送り出す行事",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E9%80%81%E3%82%8A%E7%81%AB"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 4590,
+      "monthlyViews": [
+        393,
+        279,
+        313,
+        250,
+        151,
+        178,
+        462,
+        2164,
+        131,
+        114,
+        83,
+        72
+      ],
+      "peakMonth": 8,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-kaji-shogatsu-saishi",
+    "slug": "kaji-shogatsu-saishi",
+    "name": "鍛冶の正月祭祀",
+    "reading": "かじのしょうがつさいし",
+    "summary": "高知県四万十町十川に伝わる鍛冶職人の正月祭祀。仕事始めに火の神を祀る。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 50,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "鍛冶場で神に供物を捧げ、一年の仕事の安全を祈った。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-tsujido-ochayaage",
+    "slug": "tsujido-ochayaage",
+    "name": "辻堂のお茶屋上げ",
+    "reading": "つじどうのおちゃやあげ",
+    "summary": "高知県四万十町河内に伝わる辻堂のお茶屋上げ。辻堂に茶を供える習俗。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "faith",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 50,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "辻堂に茶や花を上げ、旅人や集落の人々が参拝した。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-yamase-mushiokuri",
+    "slug": "yamase-mushiokuri",
+    "name": "山瀬の虫送り",
+    "reading": "やませのむしおくり",
+    "summary": "高知県四万十町古城山瀬で行われる虫送り。稲の害虫を追い払って豊作を祈る。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "夏",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "虫送り",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E8%99%AB%E9%80%81%E3%82%8A",
+    "practiceScore": 35,
+    "awarenessScore": 55,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "松明や太鼓で害虫を追い立て、田の外へ送り出した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/National_Museum_of_Ethnology%2C_Osaka_-_Spirit_figures_%28Mushiokuri-no-Ningy%C3%B4%29_-_Nanto_City%2C_Toyama_Pref._-_Made_in_1978.jpg/330px-National_Museum_of_Ethnology%2C_Osaka_-_Spirit_figures_%28Mushiokuri-no-Ningy%C3%B4%29_-_Nanto_City%2C_Toyama_Pref._-_Made_in_1978.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "日本の農村における呪術的行事",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E8%99%AB%E9%80%81%E3%82%8A"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 10123,
+      "monthlyViews": [
+        684,
+        542,
+        567,
+        596,
+        924,
+        1299,
+        1596,
+        984,
+        716,
+        942,
+        747,
+        526
+      ],
+      "peakMonth": 7,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-hyakumanben-matsuri",
+    "slug": "hyakumanben-matsuri",
+    "name": "百万遍祭り",
+    "reading": "ひゃくまんべんまつり",
+    "summary": "高知県土佐町南川に伝わる百万遍の祭り。念仏を唱えて先祖や疫病退散を祈る。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "faith",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "夏",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "百万遍",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E7%99%BE%E4%B8%87%E9%81%8D",
+    "practiceScore": 35,
+    "awarenessScore": 50,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "大きな数珠を回しながら念仏を唱え、無病息災を祈った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 4745,
+      "monthlyViews": [
+        741,
+        464,
+        504,
+        306,
+        340,
+        286,
+        319,
+        429,
+        365,
+        416,
+        327,
+        248
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-otoyo-momote",
+    "slug": "otoyo-momote",
+    "name": "大豊町の百手（庵谷・川戸・永渕・桃原）",
+    "reading": "おおとよまちのももて",
+    "summary": "高知県大豊町の各集落に伝わる百手の神事。弓矢で厄を払い豊作を祈る。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "faith",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 50,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "射手が的に矢を放ち、一年の吉凶を占った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-kiragawa-ofune-hanadai",
+    "slug": "kiragawa-ofune-hanadai",
+    "name": "吉良川御田八幡宮神祭のお舟・花台行事",
+    "reading": "きらがわおんだはちまんぐうじんさいのおふね・はなだいぎょうじ",
+    "summary": "高知県室戸市吉良川町の御田八幡宮の祭礼。お舟と花台が巡行する海の町の行事。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月第2土・日曜日",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 60,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "船形の山車や花台を担いで町を巡り、大漁と豊作を祈った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-yasai-matsuri-sukumo",
+    "slug": "yasai-matsuri-sukumo",
+    "name": "野菜祭（宿毛）",
+    "reading": "やさいまつり",
+    "summary": "高知県宿毛市平田町戸内に伝わる野菜祭。収穫した野菜を神に供える祭り。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "秋",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 50,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "野菜を神前に供えて収穫を感謝し、直会を開いた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-nomi-shiobakari",
+    "slug": "nomi-shiobakari",
+    "name": "野見のシオバカリ",
+    "reading": "のみのしおばかり",
+    "summary": "高知県須崎市野見に伝わる小正月の行事。塩の量で一年の豊凶を占う習俗。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "旧暦1月14日",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 55,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "神前に塩を盛り、その変化から一年の吉凶を占った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-karasukui-gyoji",
+    "slug": "karasukui-gyoji",
+    "name": "烏喰の行事",
+    "reading": "からすくいのぎょうじ",
+    "summary": "高知県香南市香我美町徳王子の若一王子宮で行われる烏喰の行事。烏に供物を食べさせて吉凶を占う。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "annual",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "旧暦1月1日・5月5日・9月9日",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 55,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "神前に供物を置き、烏がついばむ様子で一年を占った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-takagawa-hayameshi-kui",
+    "slug": "takagawa-hayameshi-kui",
+    "name": "高川の早飯喰い",
+    "reading": "たかがわのはやめしくい",
+    "summary": "高知県高知市土佐山高川に伝わる早飯喰い。速く飯を食べることを競う年中行事。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 50,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "若者たちが飯を早食いして競い、一年の活力を占った。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-utai-kuchiake",
+    "slug": "utai-kuchiake",
+    "name": "謡の口開け",
+    "reading": "うたいのくちあけ",
+    "summary": "高知県馬路村大字馬路に伝わる謡の口開け。新年に謡い初めをして神を迎える。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "faith",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 50,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "集落の人々が集まって謡を披露し、新年を祝った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-otomoma-gyoji",
+    "slug": "otomoma-gyoji",
+    "name": "お供馬の行事",
+    "reading": "おともうまのぎょうじ",
+    "summary": "愛媛県今治市菊間町浜に伝わるお供馬の行事。飾った馬を神社に奉納する祭礼。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "春",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "お供馬",
+    "practiceScore": 50,
+    "awarenessScore": 65,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "色鮮やかに飾った馬を引いて神社へ向かい、豊作と安全を祈った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-hitori-zumo",
+    "slug": "hitori-zumo",
+    "name": "一人相撲",
+    "reading": "ひとりずもう",
+    "summary": "愛媛県今治市大三島町宮浦に伝わる一人相撲。目に見えない神と相撲を取る珍しい神事。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "秋",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "一人相撲",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%80%E4%BA%BA%E7%9B%B8%E6%92%B2",
+    "practiceScore": 45,
+    "awarenessScore": 65,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "力士が一人で土俵に上がり、神と対峙する所作を演じた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 1275,
+      "monthlyViews": [
+        113,
+        104,
+        121,
+        83,
+        119,
+        105,
+        110,
+        101,
+        92,
+        110,
+        120,
+        97
+      ],
+      "peakMonth": 3,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      },
+      {
+        "type": "classical_book",
+        "title": "江戸府内絵本風俗往来",
+        "author": "菊池貴一郎 (芦乃葉散人) 著",
+        "publisherOrJournal": "東陽堂（NDL Lab PDM）",
+        "yearOrEra": "1905年刊",
+        "url": "https://dl.ndl.go.jp/pid/767857/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-okamurajima-yumigito",
+    "slug": "okamurajima-yumigito",
+    "name": "岡村島の弓祈祷",
+    "reading": "おかむらじまのゆみぎとう",
+    "summary": "愛媛県今治市関前岡村に伝わる弓祈祷。弓矢で厄を払い豊作・大漁を祈る。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "faith",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 55,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "射手が的に矢を放ち、一年の吉凶を占った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-sadamisaki-hatsubon",
+    "slug": "sadamisaki-hatsubon",
+    "name": "佐田岬半島の初盆行事",
+    "reading": "さだみさきはんとうのはつぼんぎょうじ",
+    "summary": "愛媛県伊方町の佐田岬半島で行われる初盆の行事。新仏の霊を迎えて供養する盆の習俗。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月13日〜16日",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 65,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "提灯や供物を用意して墓参りし、精霊を迎えて送った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-maana-zashikibina",
+    "slug": "maana-zashikibina",
+    "name": "真穴の座敷雛",
+    "reading": "まあなのざしきびな",
+    "summary": "愛媛県八幡浜市真穴に伝わる座敷雛。座敷いっぱいに雛人形を飾る桃の節句の習俗。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "3月",
+    "months": [
+      3
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 55,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "雛人形や道具を段飾りに並べ、子どもの成長を祝った。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-gotanda-hashira-matsuri",
+    "slug": "gotanda-hashira-matsuri",
+    "name": "五反田の柱祭",
+    "reading": "ごたんだのはしらまつり",
+    "summary": "愛媛県八幡浜市五反田に伝わる柱祭。柱に火を灯して神を迎える夏の行事。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "夏",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 60,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "高い柱に松明を掲げ、火の明かりで神を迎えた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-kawanazu-hashiramatsu",
+    "slug": "kawanazu-hashiramatsu",
+    "name": "川名津の柱松神事",
+    "reading": "かわなづのはしらまつしんじ",
+    "summary": "愛媛県八幡浜市川上町川名津に伝わる柱松の神事。柱の先の火を競う行事。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "faith",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "夏",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 55,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "柱松に火を付け、炎の上がり方で豊凶を占った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-nanyo-ushi-tsunotsuki",
+    "slug": "nanyo-ushi-tsunotsuki",
+    "name": "南予地方の牛の角突き習俗",
+    "reading": "なんよちほうのうしのつのつきしゅうぞく",
+    "summary": "愛媛県南予地方に伝わる闘牛の習俗。牛同士を角突き合わせて競わせる。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（闘牛場で公開）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "闘牛",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E9%97%98%E7%89%9B",
+    "practiceScore": 50,
+    "awarenessScore": 70,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "闘牛場で牛を対峙させ、力比べを見物して楽しんだ。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Matador.JPG/330px-Matador.JPG?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "闘牛士と雄牛による体力勝負",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E9%97%98%E7%89%9B"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 36306,
+      "monthlyViews": [
+        3002,
+        2653,
+        3095,
+        2556,
+        4247,
+        3065,
+        3009,
+        3328,
+        3513,
+        2905,
+        2516,
+        2417
+      ],
+      "peakMonth": 5,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-unotoki-zumo",
+    "slug": "unotoki-zumo",
+    "name": "卯之刻相撲",
+    "reading": "うのときずもう",
+    "summary": "愛媛県宇和島市吉田町立間に伝わる卯の刻の相撲。早朝に奉納相撲を行う神事。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "秋の早朝",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 50,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "夜明け前に土俵で相撲を取り、神に豊作を祈った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      },
+      {
+        "type": "academic_paper",
+        "title": "「卯之刻相撲」の構造と変化 : 神事相撲存続の一形態",
+        "publisherOrJournal": "日本体育学会大会号",
+        "yearOrEra": "1996年",
+        "url": "https://www.jstage.jst.go.jp/article/jspeconf/47/0/47_645/_article/-char/ja/",
+        "doi": "10.20693/jspeconf.47.0_645",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-todo-okuri",
+    "slug": "todo-okuri",
+    "name": "とうどおくり",
+    "reading": "とうどおくり",
+    "summary": "愛媛県新居浜市大島に伝わるとうどおくり。小正月に正月飾りを燃やして年神を送る。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "小正月頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 50,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "正月飾りを積んで燃やし、無病息災を祈った。",
+    "declineReasons": [
+      "urbanization_fire_rules"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-hyakuhakuto",
+    "slug": "hyakuhakuto",
+    "name": "百八灯",
+    "reading": "ひゃくはっとう",
+    "summary": "愛媛県東温市吉久に伝わる百八灯。多くの灯をともして先祖の霊を迎える行事。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "盆頃",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 55,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "山や墓地に灯を並べ、精霊の帰りを照らした。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-ittai-bashiri",
+    "slug": "ittai-bashiri",
+    "name": "一体走り",
+    "reading": "いったいばしり",
+    "summary": "愛媛県松山市勝岡町に伝わる一体走り。神輿や山車を担いで走る祭りの所作。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "秋",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 50,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "若者たちが一体となって駆け回り、祭りを盛り上げた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-sanemori-okuri",
+    "slug": "sanemori-okuri",
+    "name": "実盛送り",
+    "reading": "さねもりおくり",
+    "summary": "愛媛県西予市城川町に伝わる実盛送り。稲の害虫を実盛の霊に見立てて送り出す虫送り。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "夏",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 55,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "藁人形や松明を担いで田を回り、害虫を村の外へ送った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-watae-taketsuna",
+    "slug": "watae-taketsuna",
+    "name": "渡江の竹綱",
+    "reading": "わたえのたけつな",
+    "summary": "愛媛県西予市明浜町渡江に伝わる竹綱の行事。年頭に綱を張って集落を守る習俗。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 50,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "竹で作った綱を道に張り、悪霊の侵入を防いで新年を迎えた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-doi-otaue",
+    "slug": "doi-otaue",
+    "name": "土居の御田植行事",
+    "reading": "どいのおたうえぎょうじ",
+    "summary": "愛媛県西予市城川町土居に伝わる御田植行事。神田に苗を植えて豊作を祈る。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "田植えの頃",
+    "months": [
+      6
+    ],
+    "wikipediaTitle": "御田植",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E7%94%B0%E6%A4%8D%E7%A5%AD",
+    "practiceScore": 40,
+    "awarenessScore": 55,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "早乙女が神田に苗を植え、囃子に合わせて田植えを祝った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Rice-transplanting_Festival_in_Katori-jingu_1%2Ckatori-city%2Cjapan.jpg/330px-Rice-transplanting_Festival_in_Katori-jingu_1%2Ckatori-city%2Cjapan.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "寺社や皇室の領田で行われる行事",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E7%94%B0%E6%A4%8D%E7%A5%AD"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 3979,
+      "monthlyViews": [
+        325,
+        351,
+        290,
+        387,
+        667,
+        665,
+        317,
+        159,
+        186,
+        193,
+        249,
+        190
+      ],
+      "peakMonth": 5,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-nakatsu-gion",
+    "slug": "nakatsu-gion",
+    "name": "中津祇園",
+    "reading": "なかつぎおん",
+    "summary": "大分県中津市で行われる祇園祭。祇園車が町を巡行する夏祭り。",
+    "scope": "local",
+    "prefectures": [
+      "44"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "7月",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "中津祇園",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%B4%A5%E7%A5%87%E5%9C%92",
+    "practiceScore": 60,
+    "awarenessScore": 75,
+    "generationalScore": 55,
+    "trend": "flat",
+    "howItWasDone": "祇園車を引き回して疫病退散を祈り、町を練り歩いた。",
+    "declineReasons": [
+      "commercial_replacement"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/%E4%B8%AD%E6%B4%A5%E7%A5%87%E5%9C%92_%E4%BA%AC%E7%94%BA.jpg/330px-%E4%B8%AD%E6%B4%A5%E7%A5%87%E5%9C%92_%E4%BA%AC%E7%94%BA.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "中津祇園",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%B4%A5%E7%A5%87%E5%9C%92"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 1201,
+      "monthlyViews": [
+        59,
+        66,
+        66,
+        68,
+        79,
+        109,
+        387,
+        112,
+        64,
+        78,
+        74,
+        39
+      ],
+      "peakMonth": 7,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-tsuruichi-kasaboko",
+    "slug": "tsuruichi-kasaboko",
+    "name": "鶴市傘鉾神事",
+    "reading": "つるいちかさぼこしんじ",
+    "summary": "大分県中津市鶴市に伝わる傘鉾の神事。傘鉾を担いで神を迎える祭礼。",
+    "scope": "local",
+    "prefectures": [
+      "44"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "7月",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 60,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "傘鉾を担いで集落を巡り、豊作と安全を祈った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-hibaru-machi",
+    "slug": "hibaru-machi",
+    "name": "桧原マツ",
+    "reading": "ひばるまち",
+    "summary": "大分県中津市耶馬渓町中畑桧原に伝わるマツの行事。年頭に松を祀る習俗。",
+    "scope": "local",
+    "prefectures": [
+      "44"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 50,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "松飾りを立てて年神を迎え、新年の安泰を祈った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-kebesu-matsuri",
+    "slug": "kebesu-matsuri",
+    "name": "岩倉社のケベス祭",
+    "reading": "いわくらしゃのけべすさい",
+    "summary": "大分県国東市櫛来の岩倉社で行われるケベス祭。火の粉を浴びて無病息災を祈る奇祭。",
+    "scope": "local",
+    "prefectures": [
+      "44"
+    ],
+    "category": "local_folk",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月14日",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "ケベス祭",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%83%99%E3%82%B9%E7%A5%AD",
+    "practiceScore": 50,
+    "awarenessScore": 70,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "燃える松明を担いで走り回り、火の粉で厄を払った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 4616,
+      "monthlyViews": [
+        188,
+        240,
+        157,
+        142,
+        156,
+        193,
+        200,
+        182,
+        215,
+        2400,
+        345,
+        198
+      ],
+      "peakMonth": 10,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-futamegawa-momote",
+    "slug": "futamegawa-momote",
+    "name": "二目川百手祭り",
+    "reading": "ふためがわももてまつり",
+    "summary": "大分県大分市横尾二目川に伝わる百手祭り。弓矢で厄払いと豊作を祈る。",
+    "scope": "local",
+    "prefectures": [
+      "44"
+    ],
+    "category": "faith",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 50,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "射手が的に矢を放ち、一年の吉凶を占った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-nagasu-hatsubon",
+    "slug": "nagasu-hatsubon",
+    "name": "長洲の初盆行事",
+    "reading": "ながすのはつぼんぎょうじ",
+    "summary": "大分県宇佐市長洲で行われる初盆の行事。新仏を迎える盆の習俗が色濃く残る。",
+    "scope": "local",
+    "prefectures": [
+      "44"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月13日〜15日",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 65,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "提灯や供物で精霊を迎え、墓参りをして供養した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-karatomari-hadaka-mairi",
+    "slug": "karatomari-hadaka-mairi",
+    "name": "烏宿神社はだか参り",
+    "reading": "からとまりじんじゃはだかまいり",
+    "summary": "大分県日田市大山町西大山の烏宿神社で行われるはだか参り。裸で参拝して厄を払う。",
+    "scope": "local",
+    "prefectures": [
+      "44"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 55,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "ふんどし姿の男たちが神社に駆け込み、無病息災を祈った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-ohara-yone-uranai",
+    "slug": "ohara-yone-uranai",
+    "name": "大原八幡宮の米占い行事",
+    "reading": "おおはらはちまんぐうのよねうらないぎょうじ",
+    "summary": "大分県日田市田島の大原八幡宮で行われる米占い。米の様子でその年の豊凶を占う。",
+    "scope": "local",
+    "prefectures": [
+      "44"
+    ],
+    "category": "annual",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "3月15日",
+    "months": [
+      3
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 55,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "神前に供えた米の変化を見て、一年の作柄を占った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-hita-gion-hikiyama",
+    "slug": "hita-gion-hikiyama",
+    "name": "日田祗園の曳山行事",
+    "reading": "ひたぎおんのひきやまぎょうじ",
+    "summary": "大分県日田市の祇園祭で曳山が巡行する国の重要無形民俗文化財。絢爛な山鉾が見どころ。",
+    "scope": "local",
+    "prefectures": [
+      "44"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "7月20日過ぎの土・日曜日",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "日田祇園祭",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%94%B0%E7%A5%87%E5%9C%92%E7%A5%AD",
+    "practiceScore": 65,
+    "awarenessScore": 85,
+    "generationalScore": 60,
+    "trend": "flat",
+    "howItWasDone": "町ごとに曳山を引き回し、疫病退散を祈って町を練り歩いた。",
+    "declineReasons": [
+      "commercial_replacement"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Gionn_Festival_Hita_Ooita.jpg/330px-Gionn_Festival_Hita_Ooita.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "大分県日田市で行われる神事",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%94%B0%E7%A5%87%E5%9C%92%E7%A5%AD"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 2722,
+      "monthlyViews": [
+        163,
+        203,
+        206,
+        154,
+        175,
+        179,
+        674,
+        334,
+        166,
+        205,
+        171,
+        92
+      ],
+      "peakMonth": 7,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-kunisaki-toya",
+    "slug": "kunisaki-toya",
+    "name": "国東のとうや行事",
+    "reading": "くにさきのとうやぎょうじ",
+    "summary": "大分県杵築市永松・沓掛に伝わるとうや行事。頭屋が神を祀る秋の祭祀。",
+    "scope": "local",
+    "prefectures": [
+      "44"
+    ],
+    "category": "annual",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "9月25日〜11月20日（地区により異なる）",
+    "months": [
+      11
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 55,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "頭屋の家に神を迎えて祭祀を行い、集落の安泰を祈った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-usuki-gion",
+    "slug": "usuki-gion",
+    "name": "臼杵祇園まつり",
+    "reading": "うすきぎおんまつり",
+    "summary": "大分県臼杵市で行われる祇園祭。山車や神輿が町を巡る夏祭り。",
+    "scope": "local",
+    "prefectures": [
+      "44"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "7月",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "臼杵祇園まつり",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E8%87%BC%E6%9D%B5%E7%A5%87%E5%9C%92%E3%81%BE%E3%81%A4%E3%82%8A",
+    "practiceScore": 55,
+    "awarenessScore": 70,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "山車を引き回して疫病退散を祈り、町を練り歩いた。",
+    "declineReasons": [
+      "commercial_replacement"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 884,
+      "monthlyViews": [
+        56,
+        31,
+        44,
+        30,
+        67,
+        126,
+        320,
+        73,
+        47,
+        39,
+        32,
+        19
+      ],
+      "peakMonth": 7,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-bungo-suisha",
+    "slug": "bungo-suisha",
+    "name": "豊後の水車習俗",
+    "reading": "ぶんごのすいしゃしゅうぞく",
+    "summary": "大分県豊後地方に伝わった水車をめぐる習俗。灌漑や精米に使われた水車と生活文化の記録。",
+    "scope": "local",
+    "prefectures": [
+      "44"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "水車",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E8%BB%8A",
+    "practiceScore": 30,
+    "awarenessScore": 55,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "川の流れで水車を回し、田への水引きや米搗きを行った。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Hama-naura-6.JPG/330px-Hama-naura-6.JPG?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "水のエネルギーを機械的エネルギーに変える回転機械",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E8%BB%8A"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 18992,
+      "monthlyViews": [
+        1915,
+        1544,
+        1577,
+        1383,
+        1651,
+        1622,
+        1337,
+        1571,
+        1453,
+        1515,
+        1811,
+        1613
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
+  },
+  {
+    "id": "ed-morota-ondaue",
+    "slug": "morota-ondaue",
+    "name": "諸田山神社の御田植祭",
+    "reading": "もろたさんじんじゃのおんだうえまつり",
+    "summary": "大分県国東市安岐町明治の諸田山神社で行われる御田植祭。神田に苗を植えて豊作を祈る。",
+    "scope": "local",
+    "prefectures": [
+      "44"
+    ],
+    "category": "annual",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "田植えの頃",
+    "months": [
+      6
+    ],
+    "wikipediaTitle": "御田植",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E7%94%B0%E6%A4%8D%E7%A5%AD",
+    "practiceScore": 40,
+    "awarenessScore": 55,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "早乙女が神田に苗を植え、囃子とともに田植えを祝った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Rice-transplanting_Festival_in_Katori-jingu_1%2Ckatori-city%2Cjapan.jpg/330px-Rice-transplanting_Festival_in_Katori-jingu_1%2Ckatori-city%2Cjapan.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "寺社や皇室の領田で行われる行事",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E7%94%B0%E6%A4%8D%E7%A5%AD"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 3979,
+      "monthlyViews": [
+        325,
+        351,
+        290,
+        387,
+        667,
+        665,
+        317,
+        159,
+        186,
+        193,
+        249,
+        190
+      ],
+      "peakMonth": 5,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形文化遺産総合データベース",
+        "author": "東京文化財研究所 無形文化遺産部",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      }
+    ]
   }
 ]

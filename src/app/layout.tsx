@@ -1,20 +1,7 @@
 import type { Metadata } from 'next';
-import { Noto_Sans_JP, Noto_Serif_JP } from 'next/font/google';
 import './globals.css';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
-
-const notoSans = Noto_Sans_JP({
-  variable: '--font-sans-jp',
-  subsets: ['latin'],
-  weight: ['400', '500', '700'],
-});
-
-const notoSerif = Noto_Serif_JP({
-  variable: '--font-serif-jp',
-  subsets: ['latin'],
-  weight: ['400', '600', '700'],
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(
@@ -44,7 +31,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="ja" className={`${notoSans.variable} ${notoSerif.variable} h-full antialiased`}>
+    <html lang="ja" className="h-full antialiased">
+      <head>
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;600;700&display=swap"
+        />
+      </head>
       <body className="min-h-full flex flex-col">
         <Header />
         <main className="flex-1">{children}</main>

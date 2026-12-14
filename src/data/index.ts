@@ -58,6 +58,8 @@ const normCoreName = (s: string): string =>
   s
     .replace(/（.*?）|\(.*?\)/g, '')
     .replace(/[・\s　の之]/g, '')
+    .replace(/祭り$/, '祭')
+    .replace(/まつり$/, '祭')
     .trim();
 
 const IMPORTANT_FOLK_NAMES = new Set(
@@ -107,6 +109,7 @@ const NDL_PDM_ITEMS: CustomItem[] = NDL_PDM_HARVESTED.filter((i) => {
 
 const INTERPRETED_PUBLIC_ITEMS: CustomItem[] = INTERPRETED_PUBLIC.filter((i) => {
   if (SEEN_SLUGS.has(i.slug)) return false;
+  if (SEEN_CORE_NAMES.has(normCoreName(i.name))) return false;
   SEEN_SLUGS.add(i.slug);
   return true;
 }).map(buildInterpretedPublicItem);

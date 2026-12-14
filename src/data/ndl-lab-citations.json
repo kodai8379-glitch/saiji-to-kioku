@@ -741,5 +741,15 @@
       "yearOrEra": "1924年刊",
       "url": "https://dl.ndl.go.jp/pid/977129"
     }
+  ],
+  "mochigase-nagashibina": [
+    {
+      "type": "official_archive",
+      "title": "無形文化遺産総合データベース",
+      "author": "東京文化財研究所 無形文化遺産部",
+      "publisherOrJournal": "東京文化財研究所 無形文化遺産総合データベース",
+      "yearOrEra": "2026",
+      "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+    }
   ]
 }

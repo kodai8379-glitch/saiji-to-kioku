@@ -1,6 +1,8 @@
 @import "tailwindcss";
 
 :root {
+  --font-sans-jp: "Noto Sans JP";
+  --font-serif-jp: "Noto Serif JP";
   --background: #f5f1e6;
   --surface: #fcfbf7;
   --surface-muted: #ebe4d4;
