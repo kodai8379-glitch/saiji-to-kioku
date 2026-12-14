@@ -22678,5 +22678,2445 @@
         "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
       }
     ]
+  },
+  {
+    "id": "ed-itadaki-tottori",
+    "slug": "itadaki-tottori",
+    "name": "いただき",
+    "reading": "いただき",
+    "summary": "鳥取の郷土料理で、油揚げに味付けした米や野菜を詰めて炊く。もてなしや行事の食として伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "秋の収穫期・行事の際",
+    "months": [
+      9
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 45,
+    "generationalScore": 35,
+    "trend": "down",
+    "howItWasDone": "油揚げの中に具入りの米を詰め、だしで炊き上げた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/tottori.html"
+      },
+      {
+        "type": "classical_book",
+        "title": "祝祭日のお話集",
+        "author": "長尾豊 著",
+        "publisherOrJournal": "厚生閣書店（NDL Lab PDM）",
+        "yearOrEra": "1929年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453137/1/1",
+        "isAutoCollected": true
+      },
+      {
+        "type": "academic_paper",
+        "title": "「いただきます」「ごちそうさま」における感謝は誰/何に対するものなのか",
+        "publisherOrJournal": "未来の保育と教育　― 東京未来大学保育・教職センター紀要 ―",
+        "yearOrEra": "2025年",
+        "url": "https://www.jstage.jst.go.jp/article/tfumhk/12/0/12_57/_article/-char/ja/",
+        "doi": "10.24603/tfumhk.12.0_57",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-daisen-okowa",
+    "slug": "daisen-okowa",
+    "name": "大山おこわ",
+    "reading": "だいせんおこわ",
+    "summary": "大山周辺で秋の行事やもてなしに供されるおこわ。山の幸や野菜を混ぜて蒸し上げる。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "秋祭り・収穫期",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "もち米に具材を混ぜ、せいろで蒸して供した。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/tottori.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-dondoroke-meshi",
+    "slug": "dondoroke-meshi",
+    "name": "どんどろけ飯",
+    "reading": "どんどろけめし",
+    "summary": "鳥取中部に伝わる、豆腐や野菜を炒めてご飯に混ぜる素朴な混ぜご飯。冬の家庭食として親しまれた。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "冬・農閑期",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "豆腐を崩して野菜と炒め、ご飯に混ぜ込んだ。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/tottori.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-imobota",
+    "slug": "imobota",
+    "name": "いもぼた",
+    "reading": "いもぼた",
+    "summary": "さつまいもと小豆などを使う鳥取のぼた餅風の行事食。秋の収穫や彼岸の供え物として作られた。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "秋の彼岸・収穫期",
+    "months": [
+      9
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "蒸した芋をつぶし、小豆餡などを添えて丸めた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/tottori.html"
+      },
+      {
+        "type": "classical_book",
+        "title": "江戸っ子",
+        "author": "三田村鳶魚 著",
+        "publisherOrJournal": "早稲田大学出版部（NDL Lab PDM）",
+        "yearOrEra": "1933年刊",
+        "url": "https://dl.ndl.go.jp/pid/1181053/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-tochimochi-tottori",
+    "slug": "tochimochi-tottori",
+    "name": "栃餅",
+    "reading": "とちもち",
+    "summary": "栃の実を練り込んだ餅で、山村の保存食であり正月などの行事食でもあった。あく抜きに手間がかかる。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月・冬",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "栃餅",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E6%A0%83%E9%A4%85",
+    "practiceScore": 25,
+    "awarenessScore": 40,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "栃の実を長期間あく抜きし、もち米と搗き合わせた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Tochinomi-marron.JPG/330px-Tochinomi-marron.JPG?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "もち米と栃の実を使用した餅",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E6%A0%83%E9%A4%85"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 20188,
+      "monthlyViews": [
+        2349,
+        1701,
+        1892,
+        1392,
+        1850,
+        1373,
+        1225,
+        1363,
+        1888,
+        1657,
+        1957,
+        1541
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/tottori.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-oiri-tottori",
+    "slug": "oiri-tottori",
+    "name": "おいり",
+    "reading": "おいり",
+    "summary": "色とりどりのあられ状の菓子で、祝いの席や節句に供される。嫁入りなど慶事の引き出物にも使われた。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "祝いの席・節句",
+    "months": [
+      3
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 45,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "もち米のあられに色付けし、慶事に配った。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/tottori.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-funazushi",
+    "slug": "funazushi",
+    "name": "ふなずし",
+    "reading": "ふなずし",
+    "summary": "琵琶湖のニゴロブナを塩漬けし飯に漬け込んで発酵させる滋賀の代表的な発酵食。正月など祝いの席に供される。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "annual",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "冬（仕込みは夏、食べ頃は冬）",
+    "months": [
+      12
+    ],
+    "wikipediaTitle": "鮒寿司",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E9%AE%92%E5%AF%BF%E5%8F%B8",
+    "practiceScore": 45,
+    "awarenessScore": 80,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "夏に塩漬けした鮒を飯に漬け込み、数か月発酵させた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Funazushi_%E9%AE%92%E5%AF%BF%E5%8F%B8_Maibara_City_Shiga_Japan_2022-10-06.jpg/330px-Funazushi_%E9%AE%92%E5%AF%BF%E5%8F%B8_Maibara_City_Shiga_Japan_2022-10-06.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "日本のなれずしのひとつ",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E9%AE%92%E5%AF%BF%E5%8F%B8"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 35868,
+      "monthlyViews": [
+        3904,
+        3455,
+        4209,
+        2606,
+        2706,
+        2739,
+        2438,
+        2995,
+        2745,
+        2861,
+        2862,
+        2348
+      ],
+      "peakMonth": 3,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/shiga.html"
+      },
+      {
+        "type": "academic_paper",
+        "title": "ふなずしの微生物相",
+        "publisherOrJournal": "日本家政学会誌",
+        "yearOrEra": "2002年",
+        "url": "https://www.jstage.jst.go.jp/article/jhej1987/53/1/53_1_61/_article/-char/ja/",
+        "doi": "10.11428/jhej1987.53.61",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-saba-somen",
+    "slug": "saba-somen",
+    "name": "鯖そうめん",
+    "reading": "さばそうめん",
+    "summary": "焼き鯖の煮汁でそうめんを煮る湖北地方の行事食。春の祭りのもてなし料理として知られる。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "春の祭り（長浜曳山祭の頃）",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "鯖そうめん",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E7%84%BC%E9%AF%96%E3%81%9D%E3%81%86%E3%82%81%E3%82%93",
+    "practiceScore": 55,
+    "awarenessScore": 70,
+    "generationalScore": 55,
+    "trend": "flat",
+    "howItWasDone": "焼き鯖を甘辛く煮、その煮汁でそうめんをからめた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Sabasomen1.jpg/330px-Sabasomen1.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "日本の滋賀県長浜市の郷土料理",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E7%84%BC%E9%AF%96%E3%81%9D%E3%81%86%E3%82%81%E3%82%93"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 4199,
+      "monthlyViews": [
+        379,
+        257,
+        367,
+        278,
+        356,
+        354,
+        476,
+        489,
+        250,
+        504,
+        275,
+        214
+      ],
+      "peakMonth": 10,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/shiga.html"
+      },
+      {
+        "type": "classical_book",
+        "title": "中山忠能日記 : 原題・正心誠意",
+        "author": "日本史籍協会 編",
+        "publisherOrJournal": "日本史籍協会（NDL Lab PDM）",
+        "yearOrEra": "1916年刊",
+        "url": "https://dl.ndl.go.jp/pid/945330/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-aka-konnyaku-ni",
+    "slug": "aka-konnyaku-ni",
+    "name": "赤こんにゃく煮",
+    "reading": "あかこんにゃくに",
+    "summary": "鉄分で赤く染めた近江八幡の赤こんにゃくを煮たもの。祭りや行事のもてなしに欠かせない。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "春の祭り・行事の際",
+    "months": [
+      4
+    ],
+    "wikipediaTitle": "赤こんにゃく",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%B3%E3%83%8B%E3%83%A3%E3%82%AF",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "赤こんにゃくをだしと醤油で煮含めた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Amorphophallus_konjac_CBM.png/330px-Amorphophallus_konjac_CBM.png?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "サトイモ科の植物",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%B3%E3%83%8B%E3%83%A3%E3%82%AF"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 114557,
+      "monthlyViews": [
+        11609,
+        9947,
+        11781,
+        9645,
+        12075,
+        8794,
+        7004,
+        7993,
+        7208,
+        9249,
+        9696,
+        9556
+      ],
+      "peakMonth": 5,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/shiga.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-ebimame",
+    "slug": "ebimame",
+    "name": "えび豆",
+    "reading": "えびまめ",
+    "summary": "琵琶湖の小えびと大豆を甘辛く煮た滋賀の正月料理。えびは長寿、大豆は健康を願う縁起物とされる。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 65,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "小えびと大豆を醤油と砂糖で煮含めた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/shiga.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-uchimame-jiru",
+    "slug": "uchimame-jiru",
+    "name": "打ち豆汁",
+    "reading": "うちまめじる",
+    "summary": "大豆を平たく打って乾燥させた打ち豆を使う味噌汁。冬の保存食として湖東・湖北で伝えられる。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "冬",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 45,
+    "generationalScore": 35,
+    "trend": "down",
+    "howItWasDone": "打ち豆を戻して味噌汁の具にした。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/shiga.html"
+      },
+      {
+        "type": "academic_paper",
+        "title": "打ち豆の調理特性と浸漬汁の抗酸化能について",
+        "publisherOrJournal": "日本調理科学会大会研究発表要旨集",
+        "yearOrEra": "2006年",
+        "url": "https://www.jstage.jst.go.jp/article/ajscs/18/0/18_0_17/_article/-char/ja/",
+        "doi": "10.11402/ajscs.18.0.17.0",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-kofuku-mame",
+    "slug": "kofuku-mame",
+    "name": "幸福豆",
+    "reading": "こうふくまめ",
+    "summary": "大豆を甘く煮た滋賀の豆料理で、福を願う縁起の食として節分や正月に供される。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "節分・正月",
+    "months": [
+      2
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "大豆を砂糖と醤油でふっくら煮た。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/shiga.html"
+      },
+      {
+        "type": "classical_book",
+        "title": "古事記",
+        "author": "太安万侶 編",
+        "publisherOrJournal": "古典保存会（NDL Lab PDM）",
+        "yearOrEra": "1925年刊",
+        "url": "https://dl.ndl.go.jp/pid/1185374/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-oae-dango",
+    "slug": "oae-dango",
+    "name": "おあえ団子",
+    "reading": "おあえだんご",
+    "summary": "滋賀に伝わる団子で、春の行事や彼岸の供え物として作られてきた。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "春の行事・彼岸",
+    "months": [
+      3
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 25,
+    "awarenessScore": 35,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "米粉や小麦粉の団子を茹で、餡やきな粉を添えた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/shiga.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-hasu-uoda",
+    "slug": "hasu-uoda",
+    "name": "はす魚田",
+    "reading": "はすうおだ",
+    "summary": "琵琶湖のハス（魚）を味噌だれで焼く湖魚料理。夏の季節の味として湖岸の集落に伝わる。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "夏",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 25,
+    "awarenessScore": 40,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "ハスの切り身に味噌だれを塗って焼いた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/shiga.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-bouze-sugata-zushi",
+    "slug": "bouze-sugata-zushi",
+    "name": "ボウゼの姿寿司",
+    "reading": "ぼうぜのすがたずし",
+    "summary": "徳島で秋祭りの頃に作られる、ボウゼ（イボダイ）を姿のまま酢飯にのせた寿司。祭りのもてなし食である。",
+    "scope": "local",
+    "prefectures": [
+      "36"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "秋祭り",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "酢でしめたボウゼを開いて酢飯にのせた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/tokushima.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-iya-dekomawashi",
+    "slug": "iya-dekomawashi",
+    "name": "祖谷のでこまわし",
+    "reading": "いやのでこまわし",
+    "summary": "祖谷地方の、豆腐やこんにゃく、じゃがいもなどを串に刺して味噌だれで焼く料理。囲炉裏を囲む山村の食である。",
+    "scope": "local",
+    "prefectures": [
+      "36"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "冬",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 60,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "串に刺した具材を囲炉裏で回しながら焼いた。",
+    "declineReasons": [
+      "commercial_replacement"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/tokushima.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-shusse-imo",
+    "slug": "shusse-imo",
+    "name": "出世いも",
+    "reading": "しゅっせいも",
+    "summary": "徳島で祝いの席に供される里芋料理で、子孫繁栄や出世を願う縁起物とされる。",
+    "scope": "local",
+    "prefectures": [
+      "36"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月・祝いの席",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 25,
+    "awarenessScore": 35,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "里芋を煮含めて祝いの膳に供した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/tokushima.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-hangoroshi",
+    "slug": "hangoroshi",
+    "name": "半ごろし",
+    "reading": "はんごろし",
+    "summary": "もち米を半分つぶして作る徳島のぼた餅風の行事食。彼岸や節句の供え物として作られる。",
+    "scope": "local",
+    "prefectures": [
+      "36"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "彼岸・節句",
+    "months": [
+      3
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 45,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "炊いたもち米を半分ほどついて餡を添えた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/tokushima.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-kintoki-bara-zushi",
+    "slug": "kintoki-bara-zushi",
+    "name": "金時豆入りばら寿司",
+    "reading": "きんときまめいりばらずし",
+    "summary": "甘く煮た金時豆を混ぜる徳島のばら寿司。節句や行事のもてなしに作られる甘い寿司である。",
+    "scope": "local",
+    "prefectures": [
+      "36"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "節句・行事の際",
+    "months": [
+      3
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 60,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "酢飯に金時豆や具材を混ぜ込んだ。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/tokushima.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-uchigae-zoni",
+    "slug": "uchigae-zoni",
+    "name": "うちがえ雑煮",
+    "reading": "うちがえぞうに",
+    "summary": "徳島の山間部に伝わる雑煮で、正月に家族で囲む行事食。地域ごとに具材や味付けが異なる。",
+    "scope": "local",
+    "prefectures": [
+      "36"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 45,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "餅と野菜をだしで煮て正月に供した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/tokushima.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-narae-tokushima",
+    "slug": "narae-tokushima",
+    "name": "ならえ",
+    "reading": "ならえ",
+    "summary": "大根などを酢で和える徳島の正月料理。保存のきく和え物として正月の膳に供された。",
+    "scope": "local",
+    "prefectures": [
+      "36"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 25,
+    "awarenessScore": 35,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "大根を塩もみし酢で和えた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/tokushima.html"
+      },
+      {
+        "type": "academic_paper",
+        "title": "第18回ディスプレイ国際会議(Asia Display&apos;98)報告 : プラズマディスプレイ部門",
+        "publisherOrJournal": "映像情報メディア学会技術報告",
+        "yearOrEra": "1998年",
+        "url": "https://www.jstage.jst.go.jp/article/itetr/22.62/0/22.62_43/_article/-char/ja/",
+        "doi": "10.11485/itetr.22.62.0_43",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-chagome",
+    "slug": "chagome",
+    "name": "茶ごめ",
+    "reading": "ちゃごめ",
+    "summary": "番茶で炊く茶飯で、徳島の山間部などで夏の食事や行事の際に作られてきた。",
+    "scope": "local",
+    "prefectures": [
+      "36"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "夏",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 25,
+    "awarenessScore": 35,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "番茶と具材で米を炊いた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/tokushima.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-tsutsumi-meshi",
+    "slug": "tsutsumi-meshi",
+    "name": "包飯",
+    "reading": "つつみめし",
+    "summary": "葉などでご飯を包む徳島の携帯食・行事食。農作業や集まりの際に持ち寄られた。",
+    "scope": "local",
+    "prefectures": [
+      "36"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "春の行事・農作業の際",
+    "months": [
+      4
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 25,
+    "awarenessScore": 35,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "味付けご飯を葉で包んで持ち寄った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/tokushima.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-guru-ni",
+    "slug": "guru-ni",
+    "name": "ぐる煮",
+    "reading": "ぐるに",
+    "summary": "高知で野菜や豆、こんにゃくなどを一緒に煮る煮物。年末年始や行事のもてなしに大鍋で作られる。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "年末年始・行事の際",
+    "months": [
+      12
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 50,
+    "generationalScore": 35,
+    "trend": "down",
+    "howItWasDone": "具材を大鍋でまとめて煮含めた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/kochi.html"
+      },
+      {
+        "type": "classical_book",
+        "title": "土佐民間年中行事に関する調査",
+        "author": "高知県女子師範学校郷土室 編",
+        "publisherOrJournal": "高知県女子師範学校（NDL Lab PDM）",
+        "yearOrEra": "1936年刊",
+        "url": "https://dl.ndl.go.jp/pid/1463247/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-kirazu-mochi",
+    "slug": "kirazu-mochi",
+    "name": "きらずもち",
+    "reading": "きらずもち",
+    "summary": "おから（きらず）を使う高知の餅菓子。節約の知恵と行事食が結びついた郷土の味である。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月・節句",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 45,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "おからともち粉を合わせて蒸し、切って供した。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/kochi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-kure-no-nimono",
+    "slug": "kure-no-nimono",
+    "name": "暮れの煮物",
+    "reading": "くれのにもの",
+    "summary": "高知で年末に作る煮物で、正月を迎える準備として家族で囲む行事食である。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "年末",
+    "months": [
+      12
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 45,
+    "generationalScore": 35,
+    "trend": "down",
+    "howItWasDone": "根菜や豆などを年末にまとめて煮た。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/kochi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-sawachi-ryori",
+    "slug": "sawachi-ryori",
+    "name": "皿鉢料理",
+    "reading": "さわちりょうり",
+    "summary": "大きな皿に刺身や寿司、揚げ物などを盛り合わせる土佐の宴会料理。祭りや祝いの席でもてなしの中心となる。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "祭り・宴会（よさこい祭りの頃など）",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "皿鉢料理",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E7%9A%BF%E9%89%A2%E6%96%99%E7%90%86",
+    "practiceScore": 65,
+    "awarenessScore": 85,
+    "generationalScore": 60,
+    "trend": "flat",
+    "howItWasDone": "大皿に料理を盛り合わせ、皆で取り分けて食べた。",
+    "declineReasons": [
+      "commercial_replacement"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/SawachiDish_Sushi_and_Tataki01.jpg/330px-SawachiDish_Sushi_and_Tataki01.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "高知県の郷土料理",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E7%9A%BF%E9%89%A2%E6%96%99%E7%90%86"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 8957,
+      "monthlyViews": [
+        1009,
+        686,
+        753,
+        781,
+        797,
+        612,
+        645,
+        814,
+        725,
+        777,
+        633,
+        725
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/kochi.html"
+      },
+      {
+        "type": "academic_paper",
+        "title": "高知県の家庭料理　行事食の特徴",
+        "publisherOrJournal": "日本調理科学会大会研究発表要旨集",
+        "yearOrEra": "2021年",
+        "url": "https://www.jstage.jst.go.jp/article/ajscs/32/0/32_182/_article/-char/ja/",
+        "doi": "10.11402/ajscs.32.0_182",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-imobera-azuki",
+    "slug": "imobera-azuki",
+    "name": "いもべらあずき",
+    "reading": "いもべらあずき",
+    "summary": "さつまいもと小豆を煮る高知の行事食。秋の収穫や彼岸の供え物として作られた。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "秋・彼岸",
+    "months": [
+      9
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 25,
+    "awarenessScore": 35,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "芋と小豆を甘く煮合わせた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/kochi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-kokera-zushi",
+    "slug": "kokera-zushi",
+    "name": "こけらずし",
+    "reading": "こけらずし",
+    "summary": "高知の山間部で作られる押し寿司風の郷土寿司。行事や農作業の際のもてなし食である。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "春の行事・農作業の際",
+    "months": [
+      4
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 45,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "酢飯と具材を型で押して切り分けた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/kochi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-hanga-dango",
+    "slug": "hanga-dango",
+    "name": "半夏だんご",
+    "reading": "はんげだんご",
+    "summary": "半夏生の頃に食べる高知のだんごで、農作業の節目に体を休め無病息災を願う行事食である。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "半夏生（7月初旬）",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 50,
+    "generationalScore": 35,
+    "trend": "down",
+    "howItWasDone": "半夏生に合わせてだんごを作り供えた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/kochi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-inaka-zushi-kochi",
+    "slug": "inaka-zushi-kochi",
+    "name": "田舎ずし",
+    "reading": "いなかずし",
+    "summary": "山菜や野菜を具に使う高知の田舎寿司。春の行事や集まりのもてなしに作られる。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "春の行事・花見",
+    "months": [
+      4
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 65,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "酢飯に山菜や野菜の具をのせて握った。",
+    "declineReasons": [
+      "commercial_replacement"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/kochi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-tai-meshi-ehime",
+    "slug": "tai-meshi-ehime",
+    "name": "鯛めし",
+    "reading": "たいめし",
+    "summary": "鯛をのせて炊く、または鯛の刺身を卵だれで食べる愛媛の代表的な祝い食。行事のもてなしに供される。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "祝いの席・行事の際",
+    "months": [
+      4
+    ],
+    "wikipediaTitle": "鯛めし",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E9%AF%9B%E3%82%81%E3%81%97",
+    "practiceScore": 65,
+    "awarenessScore": 85,
+    "generationalScore": 60,
+    "trend": "flat",
+    "howItWasDone": "鯛と米を一緒に炊き、ほぐして分け合った。",
+    "declineReasons": [
+      "commercial_replacement"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 13457,
+      "monthlyViews": [
+        1390,
+        1144,
+        1162,
+        1103,
+        1164,
+        1255,
+        1083,
+        1139,
+        1061,
+        1017,
+        1008,
+        931
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/ehime.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-satsuma-ehime",
+    "slug": "satsuma-ehime",
+    "name": "さつま",
+    "reading": "さつま",
+    "summary": "焼き魚をほぐして味噌だしと合わせ、麦飯にかける愛媛・宇和島地方の漁師料理。夏の食として親しまれる。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "夏",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 60,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "焼き魚の身を味噌汁仕立てにして飯にかけた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/ehime.html"
+      },
+      {
+        "type": "academic_paper",
+        "title": "1958年に海上保安庁の測量船拓洋と巡視船さつまが測定した降雨と海水に関する放射能データの解析結果について",
+        "publisherOrJournal": "アイソトープ・放射線研究発表会",
+        "yearOrEra": "2025年",
+        "url": "https://www.jstage.jst.go.jp/article/happyokai/5/0/5_32/_article/-char/ja/",
+        "doi": "10.50955/happyokai.5.0_32",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-imotaki",
+    "slug": "imotaki",
+    "name": "いもたき",
+    "reading": "いもたき",
+    "summary": "里芋や鶏肉、野菜を大鍋で煮る愛媛の秋の行事食。河川敷など屋外で皆で囲む風習として知られる。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "秋（十五夜の頃）",
+    "months": [
+      9
+    ],
+    "wikipediaTitle": "芋炊き",
+    "practiceScore": 60,
+    "awarenessScore": 75,
+    "generationalScore": 55,
+    "trend": "flat",
+    "howItWasDone": "大鍋で煮たいもたきを屋外で囲んで食べた。",
+    "declineReasons": [
+      "commercial_replacement"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/ehime.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-houraku-yaki",
+    "slug": "houraku-yaki",
+    "name": "法楽焼",
+    "reading": "ほうらくやき",
+    "summary": "愛媛で秋祭りの頃に作られる焼き物菓子・行事食。祭りのもてなしや供え物として伝えられる。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "秋祭り",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 45,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "粉を焼いて祭りの席に供した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/ehime.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-tai-somen",
+    "slug": "tai-somen",
+    "name": "鯛そうめん",
+    "reading": "たいそうめん",
+    "summary": "尾頭付きの鯛とそうめんを盛り合わせる愛媛の祝い料理。長寿と繁栄を願う縁起物である。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "祝いの席",
+    "months": [
+      4
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 70,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "鯛の煮付けとそうめんを大皿に盛り合わせた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/ehime.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-fukumen",
+    "slug": "fukumen",
+    "name": "ふくめん",
+    "reading": "ふくめん",
+    "summary": "こんにゃくや野菜の細切りを色鮮やかに盛る愛媛・宇和島地方の祝い料理。正月の膳を彩る。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月・祝いの席",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 50,
+    "generationalScore": 35,
+    "trend": "down",
+    "howItWasDone": "細切りの具材を彩りよく盛り付けた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/ehime.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-matsuyama-zushi",
+    "slug": "matsuyama-zushi",
+    "name": "松山鮓",
+    "reading": "まつやまずし",
+    "summary": "松山地方のばら寿司で、節句や行事のもてなしに作られる。具材を彩りよく散らす。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "節句・行事の際",
+    "months": [
+      3
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 65,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "酢飯に具材を混ぜ、錦糸卵などを散らした。",
+    "declineReasons": [
+      "commercial_replacement"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/ehime.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-kankoro",
+    "slug": "kankoro",
+    "name": "かんころ",
+    "reading": "かんころ",
+    "summary": "さつまいもを干して作る愛媛の保存食・菓子。冬の農家の食として伝えられてきた。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "冬",
+    "months": [
+      12
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 45,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "芋を蒸して干し、保存食にした。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/ehime.html"
+      },
+      {
+        "type": "classical_book",
+        "title": "郷土食と調理法",
+        "author": "全国学農聯盟 編",
+        "publisherOrJournal": "学習社（NDL Lab PDM）",
+        "yearOrEra": "1944年刊",
+        "url": "https://dl.ndl.go.jp/pid/1460073/1/1",
+        "isAutoCollected": true
+      },
+      {
+        "type": "academic_paper",
+        "title": "長崎県における甘藷料理",
+        "publisherOrJournal": "日本調理科学会大会研究発表要旨集",
+        "yearOrEra": "2015年",
+        "url": "https://www.jstage.jst.go.jp/article/ajscs/27/0/27_102/_article/-char/ja/",
+        "doi": "10.11402/ajscs.27.0_102",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-mikan-zushi",
+    "slug": "mikan-zushi",
+    "name": "みかんずし",
+    "reading": "みかんずし",
+    "summary": "みかんの果汁や皮を使う愛媛らしい寿司で、冬の行事やもてなしに作られる。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1900,
+    "originEra": "明治時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "冬・行事の際",
+    "months": [
+      12
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 45,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "酢の代わりにみかん果汁で飯を味付けした。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/ehime.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-sorakita-mochi",
+    "slug": "sorakita-mochi",
+    "name": "そらきたもち",
+    "reading": "そらきたもち",
+    "summary": "大分に伝わる餅で、正月や祝いの席の行事食として作られてきた。",
+    "scope": "local",
+    "prefectures": [
+      "44"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月・祝いの席",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 25,
+    "awarenessScore": 35,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "餅をついて祝いの膳に供した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/oita.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-kirasu-mameshi",
+    "slug": "kirasu-mameshi",
+    "name": "きらすまめし",
+    "reading": "きらすまめし",
+    "summary": "おから（きらす）を使う大分の混ぜご飯。節約の知恵を伝える郷土食である。",
+    "scope": "local",
+    "prefectures": [
+      "44"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "冬",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 45,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "おからと具材をご飯に混ぜた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/oita.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-dango-jiru-oita",
+    "slug": "dango-jiru-oita",
+    "name": "だんご汁",
+    "reading": "だんごじる",
+    "summary": "小麦粉のだんごを野菜と煮る大分の代表的な郷土汁。冬の家庭食であり、集まりの際にも大鍋で作られる。",
+    "scope": "local",
+    "prefectures": [
+      "44"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "冬",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "だんご汁",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%A0%E3%82%93%E3%81%94%E6%B1%81",
+    "practiceScore": 60,
+    "awarenessScore": 75,
+    "generationalScore": 55,
+    "trend": "flat",
+    "howItWasDone": "手で伸ばしただんごを味噌汁仕立てで煮た。",
+    "declineReasons": [
+      "commercial_replacement"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Dango_jiru.jpg/330px-Dango_jiru.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "大分県の郷土料理",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E3%81%A0%E3%82%93%E3%81%94%E6%B1%81"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 16542,
+      "monthlyViews": [
+        2321,
+        2374,
+        1754,
+        1078,
+        1202,
+        790,
+        653,
+        825,
+        1154,
+        1360,
+        1603,
+        1428
+      ],
+      "peakMonth": 2,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/oita.html"
+      },
+      {
+        "type": "academic_paper",
+        "title": "大分県の郷土料理「だんご汁」の実態調査",
+        "publisherOrJournal": "日本調理科学会大会研究発表要旨集",
+        "yearOrEra": "2010年",
+        "url": "https://www.jstage.jst.go.jp/article/ajscs/22/0/22_0_144/_article/-char/ja/",
+        "doi": "10.11402/ajscs.22.0.144.0",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-atama-ryori",
+    "slug": "atama-ryori",
+    "name": "頭料理",
+    "reading": "あたまりょうり",
+    "summary": "魚の頭を使った大分の祝い料理で、行事のもてなしとして供されてきた。",
+    "scope": "local",
+    "prefectures": [
+      "44"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "祝いの席・行事の際",
+    "months": [
+      4
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 45,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "魚の頭を煮たり焼いたりして供した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/oita.html"
+      },
+      {
+        "type": "classical_book",
+        "title": "郷土食と調理法",
+        "author": "全国学農聯盟 編",
+        "publisherOrJournal": "学習社（NDL Lab PDM）",
+        "yearOrEra": "1944年刊",
+        "url": "https://dl.ndl.go.jp/pid/1460073/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-sakemanju-oita",
+    "slug": "sakemanju-oita",
+    "name": "酒まんじゅう",
+    "reading": "さかまんじゅう",
+    "summary": "酒種で発酵させる大分のまんじゅうで、節句や行事の供え物・もてなしに作られる。",
+    "scope": "local",
+    "prefectures": [
+      "44"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "節句・行事の際",
+    "months": [
+      3
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "酒種で生地を発酵させて蒸した。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/oita.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-ishigaki-mochi",
+    "slug": "ishigaki-mochi",
+    "name": "石垣もち",
+    "reading": "いしがきもち",
+    "summary": "さつまいもを角切りにして餅に混ぜる大分の行事食。石垣のような見た目が名の由来とされる。",
+    "scope": "local",
+    "prefectures": [
+      "44"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "年末年始",
+    "months": [
+      12
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 50,
+    "generationalScore": 35,
+    "trend": "down",
+    "howItWasDone": "芋の角切りともち粉を合わせて蒸した。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/oita.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-taimen-oita",
+    "slug": "taimen-oita",
+    "name": "鯛麺",
+    "reading": "たいめん",
+    "summary": "鯛とそうめんを盛り合わせる大分の祝い料理。長寿を願う縁起物として行事に供される。",
+    "scope": "local",
+    "prefectures": [
+      "44"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "祝いの席",
+    "months": [
+      4
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 50,
+    "generationalScore": 35,
+    "trend": "down",
+    "howItWasDone": "鯛とそうめんを大皿に盛り合わせた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/oita.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-bussho-zushi",
+    "slug": "bussho-zushi",
+    "name": "物相ずし",
+    "reading": "ぶっしょうずし",
+    "summary": "型（物相）で押して作る大分の押し寿司。春の行事や集まりのもてなし食である。",
+    "scope": "local",
+    "prefectures": [
+      "44"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "春の行事・花見",
+    "months": [
+      4
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 45,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "酢飯と具材を型で押して切り分けた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/oita.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-kibameshi",
+    "slug": "kibameshi",
+    "name": "黄飯",
+    "reading": "きばめし",
+    "summary": "クチナシで黄色く色付けした大分の祝い飯。正月や慶事の膳に供される縁起食である。",
+    "scope": "local",
+    "prefectures": [
+      "44"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月・祝いの席",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 55,
+    "generationalScore": 35,
+    "trend": "down",
+    "howItWasDone": "クチナシの実で米を黄色く炊いた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/oita.html"
+      },
+      {
+        "type": "academic_paper",
+        "title": "クチナシ果実で黄色に染めたおこわの緑変について",
+        "publisherOrJournal": "調理科学",
+        "yearOrEra": "1993年",
+        "url": "https://www.jstage.jst.go.jp/article/cookeryscience1968/26/3/26_218/_article/-char/ja/",
+        "doi": "10.11402/cookeryscience1968.26.3_218",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-yaseuma",
+    "slug": "yaseuma",
+    "name": "やせうま",
+    "reading": "やせうま",
+    "summary": "小麦粉の平麺にきな粉と砂糖をまぶす大分のおやつ。七夕など夏の行事食としても親しまれる。",
+    "scope": "local",
+    "prefectures": [
+      "44"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "七夕・夏",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "やせうま",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%82%84%E3%81%9B%E3%81%86%E3%81%BE",
+    "practiceScore": 50,
+    "awarenessScore": 70,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "平たく伸ばした麺を茹で、きな粉をまぶした。",
+    "declineReasons": [
+      "commercial_replacement"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 10169,
+      "monthlyViews": [
+        1545,
+        1136,
+        1096,
+        724,
+        822,
+        620,
+        563,
+        815,
+        788,
+        754,
+        707,
+        599
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/oita.html"
+      }
+    ]
   }
 ]
