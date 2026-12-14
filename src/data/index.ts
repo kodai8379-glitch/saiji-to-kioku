@@ -64,6 +64,10 @@ const IMPORTANT_FOLK_NAMES = new Set(
   ),
 );
 
+const NDL_PDM_BY_CORE_NAME = new Map(
+  NDL_PDM_HARVESTED.map((p) => [normCoreName(p.name), p]),
+);
+
 const SEEN_SLUGS = new Set(FEATURED_ITEMS.map((i) => i.slug));
 const SEEN_CORE_NAMES = new Set(FEATURED_ITEMS.map((i) => normCoreName(i.name)));
 
@@ -73,7 +77,12 @@ const EDITORIAL_ITEMS: CustomItem[] = EDITORIAL_IMPORTED.filter((i) => {
   SEEN_CORE_NAMES.add(normCoreName(i.name));
   return true;
 }).map((raw) => {
-  const item = buildEditorialImportedItem(raw);
+  const excerpt = NDL_PDM_BY_CORE_NAME.get(normCoreName(raw.name))?.classicalExcerpt;
+  const item = buildEditorialImportedItem(
+    raw,
+    NDL_LAB_CITATIONS[raw.slug],
+    excerpt,
+  );
   if (IMPORTANT_FOLK_NAMES.has(normCoreName(item.name))) {
     item.isImportantIntangibleFolk = true;
   }
@@ -89,6 +98,7 @@ const CATALOG_ITEMS: CustomItem[] = CATALOG_HARVESTED.filter((i) => {
 
 const NDL_PDM_ITEMS: CustomItem[] = NDL_PDM_HARVESTED.filter((i) => {
   if (SEEN_SLUGS.has(i.slug)) return false;
+  if (SEEN_CORE_NAMES.has(normCoreName(i.name))) return false;
   SEEN_SLUGS.add(i.slug);
   return true;
 }).map(buildNdlPdmCustomItem);

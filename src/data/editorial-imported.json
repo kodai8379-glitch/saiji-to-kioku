@@ -8593,5 +8593,4631 @@
         "url": "https://dl.ndl.go.jp/pid/971150"
       }
     ]
+  },
+  {
+    "id": "ed-obikake-iwai",
+    "slug": "obikake-iwai",
+    "name": "帯掛祝い",
+    "reading": "おびかけいわい",
+    "summary": "妊娠5か月頃に腹帯を巻き、安産を祈る祝い。戌の日に行うことが多い。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "lifecycle",
+    "originYear": 1200,
+    "originEra": "鎌倉時代頃",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "妊娠5か月の戌の日",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "帯祝い",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%B8%AF%E7%A5%9D%E3%81%84",
+    "practiceScore": 55,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "腹帯を神社で祈祷してもらい、家族で祝い膳を囲んだ。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Iwataobi.JPG/330px-Iwataobi.JPG?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "安産祈願の儀式",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E5%B8%AF%E7%A5%9D%E3%81%84"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 3922,
+      "monthlyViews": [
+        527,
+        348,
+        476,
+        370,
+        377,
+        324,
+        223,
+        310,
+        315,
+        241,
+        200,
+        211
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "進物案内：義理祝儀",
+        "author": "大口六兵衛",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1895",
+        "url": "https://dl.ndl.go.jp/pid/848412"
+      }
+    ]
+  },
+  {
+    "id": "ed-kamioki",
+    "slug": "kamioki",
+    "name": "髪置",
+    "reading": "かみおき",
+    "summary": "3歳の子に初めて髪を伸ばし始める儀礼で、七五三の前身の一つ。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "lifecycle",
+    "originYear": 1200,
+    "originEra": "鎌倉時代頃",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "11月15日頃（3歳）",
+    "months": [
+      11
+    ],
+    "wikipediaTitle": "七五三",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%83%E4%BA%94%E4%B8%89",
+    "practiceScore": 20,
+    "awarenessScore": 45,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "それまで剃っていた髪を伸ばし始め、白髪の綿帽子などをかぶせて祝った。",
+    "declineReasons": [
+      "simplification",
+      "westernization"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Shichigosan_at_Ikuta_Jinja_Shrine.JPG/330px-Shichigosan_at_Ikuta_Jinja_Shrine.JPG?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "日本の年中行事",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E4%B8%83%E4%BA%94%E4%B8%89"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 125311,
+      "monthlyViews": [
+        9982,
+        6297,
+        6349,
+        5845,
+        6815,
+        5690,
+        5218,
+        6905,
+        10920,
+        17649,
+        35991,
+        7650
+      ],
+      "peakMonth": 11,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "進物案内：義理祝儀",
+        "author": "大口六兵衛",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1895",
+        "url": "https://dl.ndl.go.jp/pid/848412"
+      },
+      {
+        "type": "classical_book",
+        "title": "生間流式法秘書",
+        "author": "生間正起 編",
+        "publisherOrJournal": "五車楼（NDL Lab PDM）",
+        "yearOrEra": "1901年刊",
+        "url": "https://dl.ndl.go.jp/pid/758996/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-hakamagi",
+    "slug": "hakamagi",
+    "name": "袴着",
+    "reading": "はかまぎ",
+    "summary": "5歳の男児に初めて袴をはかせる儀礼で、七五三の前身の一つ。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "lifecycle",
+    "originYear": 1200,
+    "originEra": "鎌倉時代頃",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "11月15日頃（5歳）",
+    "months": [
+      11
+    ],
+    "wikipediaTitle": "七五三",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%83%E4%BA%94%E4%B8%89",
+    "practiceScore": 20,
+    "awarenessScore": 45,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "碁盤の上に立たせて袴の紐を結ぶ作法などがあった。",
+    "declineReasons": [
+      "simplification",
+      "westernization"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Shichigosan_at_Ikuta_Jinja_Shrine.JPG/330px-Shichigosan_at_Ikuta_Jinja_Shrine.JPG?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "日本の年中行事",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E4%B8%83%E4%BA%94%E4%B8%89"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 125311,
+      "monthlyViews": [
+        9982,
+        6297,
+        6349,
+        5845,
+        6815,
+        5690,
+        5218,
+        6905,
+        10920,
+        17649,
+        35991,
+        7650
+      ],
+      "peakMonth": 11,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "進物案内：義理祝儀",
+        "author": "大口六兵衛",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1895",
+        "url": "https://dl.ndl.go.jp/pid/848412"
+      },
+      {
+        "type": "classical_book",
+        "title": "小学諸礼式",
+        "author": "近藤瓶城 編",
+        "publisherOrJournal": "中近堂（NDL Lab PDM）",
+        "yearOrEra": "1882年刊",
+        "url": "https://dl.ndl.go.jp/pid/759075/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-obitoki",
+    "slug": "obitoki",
+    "name": "帯解",
+    "reading": "おびとき",
+    "summary": "7歳の女児が付け紐を解いて帯を締めるようになる儀礼で、七五三の前身の一つ。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "lifecycle",
+    "originYear": 1200,
+    "originEra": "鎌倉時代頃",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "11月15日頃（7歳）",
+    "months": [
+      11
+    ],
+    "wikipediaTitle": "七五三",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%83%E4%BA%94%E4%B8%89",
+    "practiceScore": 20,
+    "awarenessScore": 45,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "付け紐の着物を解き、大人と同じ帯を締めて祝った。",
+    "declineReasons": [
+      "simplification",
+      "westernization"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Shichigosan_at_Ikuta_Jinja_Shrine.JPG/330px-Shichigosan_at_Ikuta_Jinja_Shrine.JPG?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "日本の年中行事",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E4%B8%83%E4%BA%94%E4%B8%89"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 125311,
+      "monthlyViews": [
+        9982,
+        6297,
+        6349,
+        5845,
+        6815,
+        5690,
+        5218,
+        6905,
+        10920,
+        17649,
+        35991,
+        7650
+      ],
+      "peakMonth": 11,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "進物案内：義理祝儀",
+        "author": "大口六兵衛",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1895",
+        "url": "https://dl.ndl.go.jp/pid/848412"
+      },
+      {
+        "type": "academic_paper",
+        "title": "バドミントンで別時期に受傷した両側Lisfranc関節損傷の長期治療成績",
+        "publisherOrJournal": "東日本整形災害外科学会雑誌",
+        "yearOrEra": "2021年",
+        "url": "https://www.jstage.jst.go.jp/article/jejot/33/1/33_54/_article/-char/ja/",
+        "doi": "10.24645/jejot.33.1_54",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-genpuku",
+    "slug": "genpuku",
+    "name": "元服",
+    "reading": "げんぷく",
+    "summary": "男子が成人する儀礼で、烏帽子をかぶり成人名を名乗った。明治以降は成人式に置き換わった。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "lifecycle",
+    "originYear": 800,
+    "originEra": "平安時代頃",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "男子12〜16歳頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "元服",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%85%83%E6%9C%8D",
+    "practiceScore": 10,
+    "awarenessScore": 70,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "烏帽子親が烏帽子をかぶせ、前髪を剃って成人の装いに改めた。",
+    "declineReasons": [
+      "westernization",
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 55544,
+      "monthlyViews": [
+        7995,
+        4825,
+        4456,
+        4000,
+        5468,
+        4168,
+        3441,
+        3921,
+        5711,
+        3902,
+        3855,
+        3802
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "進物案内：義理祝儀",
+        "author": "大口六兵衛",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1895",
+        "url": "https://dl.ndl.go.jp/pid/848412"
+      },
+      {
+        "type": "academic_paper",
+        "title": "元服会場としての寝殿,対,出居・曹司・侍所 : 平安期貴族住宅の儀式空間について(1)",
+        "publisherOrJournal": "日本建築学会計画系論文集",
+        "yearOrEra": "2001年",
+        "url": "https://www.jstage.jst.go.jp/article/aija/66/550/66_KJ00004230424/_article/-char/ja/",
+        "doi": "10.3130/aija.66.251_5",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-konrei",
+    "slug": "konrei",
+    "name": "婚礼",
+    "reading": "こんれい",
+    "summary": "結婚を披露し祝う儀式。神前式・人前式など形式は時代とともに変わってきた。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "lifecycle",
+    "originYear": 1000,
+    "originEra": "平安時代頃",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "結婚時",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "結婚式",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E7%B5%90%E5%A9%9A%E5%BC%8F",
+    "practiceScore": 80,
+    "awarenessScore": 90,
+    "generationalScore": 70,
+    "trend": "flat",
+    "howItWasDone": "嫁入り道具を運び入れ、三々九度の盃を交わして親族に披露した。",
+    "declineReasons": [
+      "simplification",
+      "westernization"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Couple_from_a_Belarus_wedding.jpg/330px-Couple_from_a_Belarus_wedding.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "婚姻を成立させる、もしくは確認するための儀式",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E7%B5%90%E5%A9%9A%E5%BC%8F"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 24337,
+      "monthlyViews": [
+        2288,
+        1892,
+        2064,
+        1983,
+        2185,
+        2120,
+        2463,
+        1954,
+        1823,
+        2095,
+        1825,
+        1645
+      ],
+      "peakMonth": 7,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "進物案内：義理祝儀",
+        "author": "大口六兵衛",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1895",
+        "url": "https://dl.ndl.go.jp/pid/848412"
+      },
+      {
+        "type": "classical_book",
+        "title": "結婚礼式一切の心得",
+        "author": "主婦之友社編輯局 編",
+        "publisherOrJournal": "主婦之友社（NDL Lab PDM）",
+        "yearOrEra": "1926年刊",
+        "url": "https://dl.ndl.go.jp/pid/924465/1/1",
+        "isAutoCollected": true
+      },
+      {
+        "type": "academic_paper",
+        "title": "雑誌『室内』にみる戦後婚礼タンスの特質と変遷",
+        "publisherOrJournal": "日本デザイン学会研究発表大会概要集",
+        "yearOrEra": "2026年",
+        "url": "https://www.jstage.jst.go.jp/article/jssd/73/0/73_408/_article/-char/ja/",
+        "doi": "10.11247/jssd.73.0_408",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-toshi-iwai",
+    "slug": "toshi-iwai",
+    "name": "年祝い（還暦・古希）",
+    "reading": "としいわい",
+    "summary": "還暦（60歳）や古希（70歳）など長寿の節目を祝う行事。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "lifecycle",
+    "originYear": 1300,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "60歳・70歳などの節目",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "還暦",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E9%82%84%E6%9A%A6",
+    "practiceScore": 65,
+    "awarenessScore": 75,
+    "generationalScore": 60,
+    "trend": "flat",
+    "howItWasDone": "赤い頭巾やちゃんちゃんこを贈り、家族で祝宴を開いた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 45229,
+      "monthlyViews": [
+        9616,
+        4518,
+        3754,
+        3214,
+        2936,
+        3129,
+        2679,
+        2523,
+        2911,
+        2697,
+        2967,
+        4285
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "進物案内：義理祝儀",
+        "author": "大口六兵衛",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1895",
+        "url": "https://dl.ndl.go.jp/pid/848412"
+      },
+      {
+        "type": "academic_paper",
+        "title": "円環型年齢システムとしての干支縁",
+        "publisherOrJournal": "現代民俗学研究",
+        "yearOrEra": "2026年",
+        "url": "https://www.jstage.jst.go.jp/article/slf/18/0/18_1/_article/-char/ja/",
+        "doi": "10.60192/slf.18.0_1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-soshiki-shinmotsu",
+    "slug": "soshiki-shinmotsu",
+    "name": "葬儀・法要の進物",
+    "reading": "そうぎほうようのしんもつ",
+    "summary": "葬儀や法要に際して香典や供物を持参し、弔意を示す贈答の習俗。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "lifecycle",
+    "originYear": 1400,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "葬儀・法要時",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 60,
+    "awarenessScore": 50,
+    "generationalScore": 55,
+    "trend": "flat",
+    "howItWasDone": "香典や線香、供花などを届け、遺族を慰めた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "進物案内：義理祝儀",
+        "author": "大口六兵衛",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1895",
+        "url": "https://dl.ndl.go.jp/pid/848412"
+      }
+    ]
+  },
+  {
+    "id": "ed-oshichiya",
+    "slug": "oshichiya",
+    "name": "お七夜（命名）",
+    "reading": "おしちや",
+    "summary": "生後7日目に子の名前を定めて披露し、祝う行事。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "lifecycle",
+    "originYear": 1000,
+    "originEra": "平安時代頃",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "生後7日目",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "お七夜",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%8A%E4%B8%83%E5%A4%9C",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "命名書を神棚に供え、親族を招いて祝い膳を出した。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Name-the-baby%26household-Shinto-altar%2Cjapan.JPG/330px-Name-the-baby%26household-Shinto-altar%2Cjapan.JPG?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "お七夜",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E3%81%8A%E4%B8%83%E5%A4%9C"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 4432,
+      "monthlyViews": [
+        663,
+        746,
+        625,
+        464,
+        346,
+        217,
+        267,
+        235,
+        218,
+        214,
+        231,
+        206
+      ],
+      "peakMonth": 2,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "鳥取郷土誌",
+        "author": "本城常雄",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1917",
+        "url": "https://dl.ndl.go.jp/pid/945116"
+      }
+    ]
+  },
+  {
+    "id": "ed-hatsu-tanjoubi",
+    "slug": "hatsu-tanjoubi",
+    "name": "初誕生日",
+    "reading": "はつたんじょうび",
+    "summary": "満1歳の誕生日を祝う行事で、一升餅を背負わせる地域もある。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "lifecycle",
+    "originYear": 1400,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "満1歳",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "初誕生",
+    "practiceScore": 60,
+    "awarenessScore": 60,
+    "generationalScore": 55,
+    "trend": "flat",
+    "howItWasDone": "一升餅を背負わせて歩かせ、選び取りで将来を占った。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "鳥取郷土誌",
+        "author": "本城常雄",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1917",
+        "url": "https://dl.ndl.go.jp/pid/945116"
+      },
+      {
+        "type": "classical_book",
+        "title": "産育習俗語彙",
+        "author": "柳田国男 著",
+        "publisherOrJournal": "恩賜財団愛育会（NDL Lab PDM）",
+        "yearOrEra": "1935年刊",
+        "url": "https://dl.ndl.go.jp/pid/1462320/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-hatsu-sekku",
+    "slug": "hatsu-sekku",
+    "name": "初節句",
+    "reading": "はつせっく",
+    "summary": "生まれて初めて迎える節句を祝う行事で、雛人形や五月人形を飾る。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "lifecycle",
+    "originYear": 1600,
+    "originEra": "江戸時代頃",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "生後初めての桃の節句・端午の節句",
+    "months": [
+      3,
+      5
+    ],
+    "wikipediaTitle": "初節句",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%88%9D%E7%AF%80%E5%8F%A5",
+    "practiceScore": 70,
+    "awarenessScore": 75,
+    "generationalScore": 65,
+    "trend": "flat",
+    "howItWasDone": "祖父母から雛人形や鯉のぼりが贈られ、家族で祝った。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Koinobori4797.jpg/330px-Koinobori4797.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "初節句",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E5%88%9D%E7%AF%80%E5%8F%A5"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 3475,
+      "monthlyViews": [
+        629,
+        1030,
+        647,
+        407,
+        392,
+        45,
+        29,
+        43,
+        42,
+        65,
+        74,
+        72
+      ],
+      "peakMonth": 2,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "鳥取郷土誌",
+        "author": "本城常雄",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1917",
+        "url": "https://dl.ndl.go.jp/pid/945116"
+      }
+    ]
+  },
+  {
+    "id": "ed-eboshigi-yoboshiya",
+    "slug": "eboshigi-yoboshiya",
+    "name": "烏帽子着（ヨボシヤ）",
+    "reading": "えぼしぎ",
+    "summary": "滋賀県朽木村で16歳以上の男子が若者仲間に入る成年の儀礼。明治20年代に絶えたとされる。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "lifecycle",
+    "originYear": 1500,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "3月6日（滋賀県朽木村）",
+    "months": [
+      3
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 5,
+    "awarenessScore": 15,
+    "generationalScore": 10,
+    "trend": "down",
+    "howItWasDone": "烏帽子親を請じ、座長から規状を受けて若者組の一員となった。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "高島郡誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1927",
+        "url": "https://dl.ndl.go.jp/pid/1175512"
+      }
+    ]
+  },
+  {
+    "id": "ed-seijihajime",
+    "slug": "seijihajime",
+    "name": "政治始",
+    "reading": "せいじはじめ",
+    "summary": "新年に政務や公務を始める儀式で、近代の官庁の仕事始めにあたる。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "modern_import",
+    "originYear": 1870,
+    "originEra": "明治時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月4日頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 25,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "宮中や官庁で新年の政務開始の儀礼が行われた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "新しき年中行事",
+        "author": "小林鶯里",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1924",
+        "url": "https://dl.ndl.go.jp/pid/977129"
+      },
+      {
+        "type": "classical_book",
+        "title": "大日本詔勅謹解",
+        "publisherOrJournal": "日本精神協会（NDL Lab PDM）",
+        "yearOrEra": "1934年刊",
+        "url": "https://dl.ndl.go.jp/pid/1243180/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-shobo-dezomeshiki",
+    "slug": "shobo-dezomeshiki",
+    "name": "消防出初式",
+    "reading": "しょうぼうでぞめしき",
+    "summary": "新年に消防団や消防署が行う仕事始めの式典で、放水やはしご乗りが披露される。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "modern_import",
+    "originYear": 1700,
+    "originEra": "江戸時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月上旬",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "出初式",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%87%BA%E5%88%9D%E5%BC%8F",
+    "practiceScore": 75,
+    "awarenessScore": 70,
+    "generationalScore": 65,
+    "trend": "flat",
+    "howItWasDone": "江戸の町火消しが梯子乗りなどを披露して一年の無火災を祈った。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Hiroshige_hikeshi.jpg/330px-Hiroshige_hikeshi.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "日本の消防関係者により1月初旬に行われる、仕事始めの行事",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E5%87%BA%E5%88%9D%E5%BC%8F"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 17014,
+      "monthlyViews": [
+        11343,
+        626,
+        414,
+        300,
+        298,
+        253,
+        283,
+        294,
+        384,
+        498,
+        666,
+        1655
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "新しき年中行事",
+        "author": "小林鶯里",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1924",
+        "url": "https://dl.ndl.go.jp/pid/977129"
+      },
+      {
+        "type": "classical_book",
+        "title": "東京風景",
+        "publisherOrJournal": "小川一真出版部（NDL Lab PDM）",
+        "yearOrEra": "1911年刊",
+        "url": "https://dl.ndl.go.jp/pid/764167/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-utakai-hajime",
+    "slug": "utakai-hajime",
+    "name": "御歌会始",
+    "reading": "うたかいはじめ",
+    "summary": "新年に宮中で和歌を詠進する行事で、一般からの詠進も受け付けられる。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "modern_import",
+    "originYear": 1874,
+    "originEra": "明治時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月中旬",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "歌会始",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E6%AD%8C%E4%BC%9A%E5%A7%8B",
+    "practiceScore": 70,
+    "awarenessScore": 65,
+    "generationalScore": 60,
+    "trend": "flat",
+    "howItWasDone": "勅題に沿って詠まれた歌が披講された。",
+    "declineReasons": [],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Ceremony_of_the_Utakai_Hajime_around_1950.jpg/330px-Ceremony_of_the_Utakai_Hajime_around_1950.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "和歌（短歌）を披露しあう「歌会」で、その年の始めに行うものを指す",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E6%AD%8C%E4%BC%9A%E5%A7%8B"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 15812,
+      "monthlyViews": [
+        6943,
+        1224,
+        761,
+        707,
+        667,
+        562,
+        611,
+        693,
+        898,
+        760,
+        861,
+        1125
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "新しき年中行事",
+        "author": "小林鶯里",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1924",
+        "url": "https://dl.ndl.go.jp/pid/977129"
+      }
+    ]
+  },
+  {
+    "id": "ed-kaisuiyoku",
+    "slug": "kaisuiyoku",
+    "name": "海水浴",
+    "reading": "かいすいよく",
+    "summary": "夏に海で泳ぎ涼む近代のレジャーで、明治期に健康法として広まった。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "modern_import",
+    "originYear": 1880,
+    "originEra": "明治時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "夏",
+    "months": [
+      7,
+      8
+    ],
+    "wikipediaTitle": "海水浴",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E6%B0%B4%E6%B5%B4",
+    "practiceScore": 85,
+    "awarenessScore": 90,
+    "generationalScore": 80,
+    "trend": "flat",
+    "howItWasDone": "海水浴場に小屋が建ち、湯治や避暑と結びついて行われた。",
+    "declineReasons": [
+      "commercial_replacement"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Suma_Beach.jpg/330px-Suma_Beach.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "海岸でレジャーのために水泳などを行うこと",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E6%B0%B4%E6%B5%B4"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 8105,
+      "monthlyViews": [
+        564,
+        478,
+        465,
+        437,
+        537,
+        606,
+        1481,
+        1732,
+        663,
+        354,
+        383,
+        405
+      ],
+      "peakMonth": 8,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "日本の風俗",
+        "author": "龍文館編輯局編",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1906",
+        "url": "https://dl.ndl.go.jp/pid/767961"
+      },
+      {
+        "type": "academic_paper",
+        "title": "013117 三重県の体育史 明治時代の海水浴と水泳 : 皇太子明宮嘉仁親王(大正天皇)の二見浦行啓と海水浴(1.体育史,一般研究)",
+        "publisherOrJournal": "日本体育学会大会号",
+        "yearOrEra": "1985年",
+        "url": "https://www.jstage.jst.go.jp/article/jspeconf/36/0/36_108/_article/-char/ja/",
+        "doi": "10.20693/jspeconf.36.0_108",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-ryogoku-kawabiraki",
+    "slug": "ryogoku-kawabiraki",
+    "name": "両国の川開",
+    "reading": "りょうごくのかわびらき",
+    "summary": "江戸・両国で夏に隅田川の船遊びが解禁される行事で、花火の起源の一つとされる。",
+    "scope": "local",
+    "prefectures": [
+      "13"
+    ],
+    "category": "modern_import",
+    "originYear": 1733,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "7月（隅田川）",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "両国川開き",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E9%9A%85%E7%94%B0%E5%B7%9D%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
+    "practiceScore": 40,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "屋形船が繰り出し、川沿いの茶屋が賑わった。",
+    "declineReasons": [
+      "urbanization_fire_rules",
+      "commercial_replacement"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/2012%E5%B9%B4%E9%9A%85%E7%94%B0%E5%B7%9D%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A.jpg/330px-2012%E5%B9%B4%E9%9A%85%E7%94%B0%E5%B7%9D%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "東京都の花火大会",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E9%9A%85%E7%94%B0%E5%B7%9D%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 22,
+      "monthlyViews": [
+        1,
+        3,
+        1,
+        2,
+        1,
+        1,
+        4,
+        3,
+        2,
+        2,
+        2,
+        0
+      ],
+      "peakMonth": 7,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "新しき年中行事",
+        "author": "小林鶯里",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1924",
+        "url": "https://dl.ndl.go.jp/pid/977129"
+      },
+      {
+        "type": "classical_book",
+        "title": "江戸雑話",
+        "author": "三田村鳶魚 著",
+        "publisherOrJournal": "春陽堂（NDL Lab PDM）",
+        "yearOrEra": "1927年刊",
+        "url": "https://dl.ndl.go.jp/pid/1187132/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-kanda-matsuri",
+    "slug": "kanda-matsuri",
+    "name": "神田祭礼",
+    "reading": "かんだまつり",
+    "summary": "東京・神田明神の祭礼で、江戸三大祭りの一つ。神輿渡御と山車が知られる。",
+    "scope": "local",
+    "prefectures": [
+      "13"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代頃",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "5月中旬（東京・神田明神）",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "神田祭",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%94%B0%E7%A5%AD",
+    "practiceScore": 80,
+    "awarenessScore": 85,
+    "generationalScore": 75,
+    "trend": "flat",
+    "howItWasDone": "将軍の上覧を許された天下祭として山車行列が行われた。",
+    "declineReasons": [
+      "urbanization_fire_rules"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Kanda_Matsuri1.jpg/330px-Kanda_Matsuri1.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "東京都千代田区の神田明神で行われる祭礼",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%94%B0%E7%A5%AD"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 40726,
+      "monthlyViews": [
+        1852,
+        1544,
+        2297,
+        3884,
+        19797,
+        1624,
+        2268,
+        1483,
+        1640,
+        1831,
+        1452,
+        1054
+      ],
+      "peakMonth": 5,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "新しき年中行事",
+        "author": "小林鶯里",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1924",
+        "url": "https://dl.ndl.go.jp/pid/977129"
+      },
+      {
+        "type": "classical_book",
+        "title": "神田祭礼 2巻",
+        "publisherOrJournal": "写（NDL Lab PDM）",
+        "yearOrEra": "近世〜近代",
+        "url": "https://dl.ndl.go.jp/pid/2548364/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-hatsutora",
+    "slug": "hatsutora",
+    "name": "初寅",
+    "reading": "はつとら",
+    "summary": "新年最初の寅の日に毘沙門天を祀る寺社へ参拝し、福を祈る行事。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "faith",
+    "originYear": 1000,
+    "originEra": "平安時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月最初の寅の日",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 35,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "寅の刻に参拝し、福笹や張り子の虎を受けた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "新しき年中行事",
+        "author": "小林鶯里",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1924",
+        "url": "https://dl.ndl.go.jp/pid/977129"
+      }
+    ]
+  },
+  {
+    "id": "ed-hatsuu",
+    "slug": "hatsuu",
+    "name": "初卯",
+    "reading": "はつう",
+    "summary": "新年最初の卯の日に大国主神などを祀る神社へ参拝する行事。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "faith",
+    "originYear": 1000,
+    "originEra": "平安時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月最初の卯の日",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 30,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "卯の日にちなむ神社へ初詣し、一年の安泰を祈った。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "新しき年中行事",
+        "author": "小林鶯里",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1924",
+        "url": "https://dl.ndl.go.jp/pid/977129"
+      }
+    ]
+  },
+  {
+    "id": "ed-hatsuushi",
+    "slug": "hatsuushi",
+    "name": "初牛",
+    "reading": "はつうし",
+    "summary": "2月最初の牛の日に稲荷神へ参拝する行事で、初午と並ぶ農耕信仰の一つ。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "faith",
+    "originYear": 1000,
+    "originEra": "平安時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "2月最初の牛の日",
+    "months": [
+      2
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 20,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "稲荷社へ参り、五穀豊穣を祈った。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "新しき年中行事",
+        "author": "小林鶯里",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1924",
+        "url": "https://dl.ndl.go.jp/pid/977129"
+      }
+    ]
+  },
+  {
+    "id": "ed-shiohigari",
+    "slug": "shiohigari",
+    "name": "潮干狩",
+    "reading": "しおひがり",
+    "summary": "春の干潮時に干潟で貝を採る行事で、行楽として定着している。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "江戸時代頃",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "春の大潮の干潮時",
+    "months": [
+      3,
+      4,
+      5
+    ],
+    "wikipediaTitle": "潮干狩り",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E6%BD%AE%E5%B9%B2%E7%8B%A9%E3%82%8A",
+    "practiceScore": 75,
+    "awarenessScore": 80,
+    "generationalScore": 70,
+    "trend": "flat",
+    "howItWasDone": "家族連れが干潟に出てアサリやハマグリを採った。",
+    "declineReasons": [
+      "commercial_replacement"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Angel_Road_Shodo_Island_Japan17bs5.jpg/330px-Angel_Road_Shodo_Island_Japan17bs5.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "遠浅の砂浜で砂中の貝などを採取すること",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E6%BD%AE%E5%B9%B2%E7%8B%A9%E3%82%8A"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 9241,
+      "monthlyViews": [
+        669,
+        712,
+        885,
+        1711,
+        2145,
+        613,
+        493,
+        508,
+        423,
+        389,
+        357,
+        336
+      ],
+      "peakMonth": 5,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "新しき年中行事",
+        "author": "小林鶯里",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1924",
+        "url": "https://dl.ndl.go.jp/pid/977129"
+      },
+      {
+        "type": "academic_paper",
+        "title": "貝毒発生時の潮干狩り場における食の安全対策とその意義 ～大阪府内での取り組みと新聞報道から～",
+        "publisherOrJournal": "沿岸域学会誌",
+        "yearOrEra": "2020年",
+        "url": "https://www.jstage.jst.go.jp/article/jaczs/33/3/33_59/_article/-char/ja/",
+        "doi": "10.57296/jaczs.33.3_59",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-hachijuhachiya",
+    "slug": "hachijuhachiya",
+    "name": "八十八夜",
+    "reading": "はちじゅうはちや",
+    "summary": "立春から数えて88日目で、農作業の節目とされる日。この日に摘んだ茶は縁起がよいとされる。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1400,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "立春から88日目（5月2日頃）",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "八十八夜",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%8D%81%E5%85%AB%E5%A4%9C",
+    "practiceScore": 45,
+    "awarenessScore": 60,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "霜の心配が去る頃として種まきや茶摘みの目安にした。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Tea_picking_01.jpg/330px-Tea_picking_01.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "雑節のひとつ",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%8D%81%E5%85%AB%E5%A4%9C"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 32741,
+      "monthlyViews": [
+        1623,
+        1619,
+        1780,
+        7479,
+        13359,
+        1879,
+        1210,
+        905,
+        824,
+        789,
+        667,
+        607
+      ],
+      "peakMonth": 5,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "新しき年中行事",
+        "author": "小林鶯里",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1924",
+        "url": "https://dl.ndl.go.jp/pid/977129"
+      }
+    ]
+  },
+  {
+    "id": "ed-koshi-saiten",
+    "slug": "koshi-saiten",
+    "name": "孔子祭典",
+    "reading": "こうしさいてん",
+    "summary": "孔子を祀る釈奠の祭典で、湯島聖堂などで行われる。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "faith",
+    "originYear": 1630,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "4月頃（湯島聖堂など）",
+    "months": [
+      4
+    ],
+    "wikipediaTitle": "釈奠",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E9%87%88%E5%A5%A0",
+    "practiceScore": 35,
+    "awarenessScore": 40,
+    "generationalScore": 35,
+    "trend": "down",
+    "howItWasDone": "儒者が集い、孔子像の前で礼楽を奏した。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 4675,
+      "monthlyViews": [
+        469,
+        371,
+        316,
+        367,
+        472,
+        344,
+        286,
+        329,
+        451,
+        434,
+        463,
+        373
+      ],
+      "peakMonth": 5,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "新しき年中行事",
+        "author": "小林鶯里",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1924",
+        "url": "https://dl.ndl.go.jp/pid/977129"
+      }
+    ]
+  },
+  {
+    "id": "ed-oharae",
+    "slug": "oharae",
+    "name": "大祓",
+    "reading": "おおはらえ",
+    "summary": "半年分の穢れを祓う神事で、茅の輪くぐりや形代流しが行われる。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "faith",
+    "originYear": 700,
+    "originEra": "奈良時代頃",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "6月30日・12月31日",
+    "months": [
+      6,
+      12
+    ],
+    "wikipediaTitle": "大祓",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%A5%93",
+    "practiceScore": 70,
+    "awarenessScore": 75,
+    "generationalScore": 65,
+    "trend": "flat",
+    "howItWasDone": "人形（ひとがた）に息を吹きかけ、川や海に流して穢れを移した。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 39723,
+      "monthlyViews": [
+        2479,
+        1374,
+        1336,
+        1412,
+        2370,
+        15795,
+        4953,
+        1947,
+        1619,
+        1345,
+        1577,
+        3516
+      ],
+      "peakMonth": 6,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "新しき年中行事",
+        "author": "小林鶯里",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1924",
+        "url": "https://dl.ndl.go.jp/pid/977129"
+      }
+    ]
+  },
+  {
+    "id": "ed-setsuburi",
+    "slug": "setsuburi",
+    "name": "節折",
+    "reading": "せちおり",
+    "summary": "宮中で行われた大祓に伴う儀礼で、陰陽師が関わったとされる。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "faith",
+    "originYear": 800,
+    "originEra": "平安時代頃",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "6月（宮中）",
+    "months": [
+      6
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 5,
+    "awarenessScore": 20,
+    "generationalScore": 10,
+    "trend": "down",
+    "howItWasDone": "天皇の御衣に穢れを移して祓う作法が行われた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "新しき年中行事",
+        "author": "小林鶯里",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1924",
+        "url": "https://dl.ndl.go.jp/pid/977129"
+      },
+      {
+        "type": "classical_book",
+        "title": "明治年中行事",
+        "author": "細川潤次郎 輯",
+        "publisherOrJournal": "西川忠亮（NDL Lab PDM）",
+        "yearOrEra": "1904年刊",
+        "url": "https://dl.ndl.go.jp/pid/992304/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-nihyakuhatsuka",
+    "slug": "nihyakuhatsuka",
+    "name": "二百二十日",
+    "reading": "にひゃくはつか",
+    "summary": "立春から220日目で、二百十日と並ぶ台風の厄日とされる農事暦の日。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1400,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "立春から220日目（9月11日頃）",
+    "months": [
+      9
+    ],
+    "wikipediaTitle": "二百二十日",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E7%99%BE%E4%BA%8C%E5%8D%81%E6%97%A5",
+    "practiceScore": 25,
+    "awarenessScore": 40,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "風除けの祈願をし、農作物の被害に備えた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 6117,
+      "monthlyViews": [
+        285,
+        269,
+        181,
+        176,
+        214,
+        285,
+        338,
+        713,
+        3233,
+        202,
+        121,
+        100
+      ],
+      "peakMonth": 9,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "新しき年中行事",
+        "author": "小林鶯里",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1924",
+        "url": "https://dl.ndl.go.jp/pid/977129"
+      }
+    ]
+  },
+  {
+    "id": "ed-robiraki",
+    "slug": "robiraki",
+    "name": "炉開",
+    "reading": "ろびらき",
+    "summary": "冬に向けて炉を開き、茶の湯では風炉から炉に替える節目の行事。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1500,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "11月初めの亥の日頃",
+    "months": [
+      11
+    ],
+    "wikipediaTitle": "炉開き",
+    "practiceScore": 35,
+    "awarenessScore": 45,
+    "generationalScore": 35,
+    "trend": "down",
+    "howItWasDone": "亥の子餅を食べ、炉に火を入れて冬支度をした。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "新しき年中行事",
+        "author": "小林鶯里",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1924",
+        "url": "https://dl.ndl.go.jp/pid/977129"
+      },
+      {
+        "type": "academic_paper",
+        "title": "ツバキ園芸品種‘炉開き’が種子親ヤブツバキ（<i>Camellia japonica</i>） ×花粉親チャ（<i>C. sinensis</i>）の種間交雑種であることのRAPDおよびSSRマーカーによる確認とチャ育種への利用の可能性",
+        "publisherOrJournal": "育種学研究",
+        "yearOrEra": "2003年",
+        "url": "https://www.jstage.jst.go.jp/article/jsbbr/5/4/5_4_149/_article/-char/ja/",
+        "doi": "10.1270/jsbbr.5.149",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-juya",
+    "slug": "juya",
+    "name": "十夜",
+    "reading": "じゅうや",
+    "summary": "浄土宗の寺院で念仏を唱える法要で、十日十夜にわたり行われた。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "faith",
+    "originYear": 1100,
+    "originEra": "平安時代頃",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月5日〜15日頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "十夜",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%97%E3%82%83%E3%82%8B%E3%82%8D%E3%81%A3%E3%81%A8",
+    "practiceScore": 35,
+    "awarenessScore": 40,
+    "generationalScore": 35,
+    "trend": "down",
+    "howItWasDone": "僧俗が集まって念仏を唱え、極楽往生を願った。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 69,
+      "monthlyViews": [
+        3,
+        10,
+        5,
+        4,
+        2,
+        1,
+        7,
+        4,
+        7,
+        9,
+        10,
+        7
+      ],
+      "peakMonth": 2,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "新しき年中行事",
+        "author": "小林鶯里",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1924",
+        "url": "https://dl.ndl.go.jp/pid/977129"
+      },
+      {
+        "type": "academic_paper",
+        "title": "真如堂における十夜法要と双盤念仏―僧侶の念仏から世俗の鉦講へ―",
+        "publisherOrJournal": "宗教と社会",
+        "yearOrEra": "2015年",
+        "url": "https://www.jstage.jst.go.jp/article/religionandsociety/21/0/21_49/_article/-char/ja/",
+        "doi": "10.20594/religionandsociety.21.0_49",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-rohatsue",
+    "slug": "rohatsue",
+    "name": "臘八会",
+    "reading": "ろうはちえ",
+    "summary": "釈迦の成道にちなみ、禅宗寺院で12月1日から8日まで坐禅に徹する行事。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "faith",
+    "originYear": 1200,
+    "originEra": "鎌倉時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "12月1日〜8日",
+    "months": [
+      12
+    ],
+    "wikipediaTitle": "臘八",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E8%87%98%E5%85%AB%E7%AF%80",
+    "practiceScore": 40,
+    "awarenessScore": 45,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "僧が不眠不休で坐禅し、成道の朝を迎えた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": {
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/%E8%85%8A%E5%85%AB%E7%B2%A5.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "caption": "臘八",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E8%87%98%E5%85%AB%E7%AF%80"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 27,
+      "monthlyViews": [
+        4,
+        4,
+        1,
+        0,
+        2,
+        1,
+        1,
+        5,
+        1,
+        1,
+        5,
+        2
+      ],
+      "peakMonth": 8,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "新しき年中行事",
+        "author": "小林鶯里",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1924",
+        "url": "https://dl.ndl.go.jp/pid/977129"
+      }
+    ]
+  },
+  {
+    "id": "ed-toshi-no-ichi",
+    "slug": "toshi-no-ichi",
+    "name": "歳の市",
+    "reading": "としのいち",
+    "summary": "年末に正月用品を売る市で、門松やしめ飾りなどが並ぶ。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "江戸時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "12月下旬",
+    "months": [
+      12
+    ],
+    "wikipediaTitle": "歳の市",
+    "practiceScore": 60,
+    "awarenessScore": 65,
+    "generationalScore": 55,
+    "trend": "flat",
+    "howItWasDone": "羽子板市などと並び、正月支度を整える場となった。",
+    "declineReasons": [
+      "commercial_replacement"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 1,
+      "monthlyViews": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "peakMonth": 2,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "新しき年中行事",
+        "author": "小林鶯里",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1924",
+        "url": "https://dl.ndl.go.jp/pid/977129"
+      },
+      {
+        "type": "classical_book",
+        "title": "本庄郷土史摘要",
+        "author": "本庄史談会 編纂",
+        "publisherOrJournal": "本庄史談会（NDL Lab PDM）",
+        "yearOrEra": "1928年刊",
+        "url": "https://dl.ndl.go.jp/pid/1091963/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-mochitsuki",
+    "slug": "mochitsuki",
+    "name": "餅搗",
+    "reading": "もちつき",
+    "summary": "年末に正月用の餅をつく行事で、鏡餅や雑煮の餅を用意する。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1000,
+    "originEra": "平安時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "12月下旬",
+    "months": [
+      12
+    ],
+    "wikipediaTitle": "餅つき",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E9%A4%85",
+    "practiceScore": 70,
+    "awarenessScore": 85,
+    "generationalScore": 65,
+    "trend": "flat",
+    "howItWasDone": "家族や近隣が集まり、臼と杵で餅をついて分け合った。",
+    "declineReasons": [
+      "simplification",
+      "commercial_replacement"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Rice_Cake.jpg/330px-Rice_Cake.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "もち米を使用した加工食品",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E9%A4%85"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 679,
+      "monthlyViews": [
+        143,
+        53,
+        31,
+        20,
+        31,
+        32,
+        28,
+        32,
+        28,
+        52,
+        56,
+        173
+      ],
+      "peakMonth": 12,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "新しき年中行事",
+        "author": "小林鶯里",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1924",
+        "url": "https://dl.ndl.go.jp/pid/977129"
+      }
+    ]
+  },
+  {
+    "id": "ed-kagamimochi",
+    "slug": "kagamimochi",
+    "name": "鏡餅",
+    "reading": "かがみもち",
+    "summary": "正月に年神へ供える丸い餅で、大小二段に重ね橙をのせる。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1300,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月",
+    "months": [
+      12,
+      1
+    ],
+    "wikipediaTitle": "鏡餅",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E9%8F%A1%E9%A4%85",
+    "practiceScore": 85,
+    "awarenessScore": 90,
+    "generationalScore": 80,
+    "trend": "flat",
+    "howItWasDone": "武家では具足餅として鎧の前に供えた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Kagami_mochi_by_tamakisono.jpg/330px-Kagami_mochi_by_tamakisono.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "餅を神仏に供える正月飾り",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E9%8F%A1%E9%A4%85"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 32234,
+      "monthlyViews": [
+        14850,
+        1410,
+        821,
+        637,
+        648,
+        555,
+        549,
+        550,
+        641,
+        801,
+        1786,
+        8986
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "諸国風俗問状答：校註",
+        "author": "中山太郎編",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1942",
+        "url": "https://dl.ndl.go.jp/pid/1460055"
+      },
+      {
+        "type": "classical_book",
+        "title": "駿国雑志",
+        "author": "阿部正信 編",
+        "publisherOrJournal": "吉見書店（NDL Lab PDM）",
+        "yearOrEra": "1912年刊",
+        "url": "https://dl.ndl.go.jp/pid/765120/1/1",
+        "isAutoCollected": true
+      },
+      {
+        "type": "academic_paper",
+        "title": "特異な形態を呈した胃粘液癌の1例",
+        "publisherOrJournal": "日本消化器内視鏡学会雑誌",
+        "yearOrEra": "2004年",
+        "url": "https://www.jstage.jst.go.jp/article/gee1973b/46/1/46_1_22/_article/-char/ja/",
+        "doi": "10.11280/gee1973b.46.22",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-zoni",
+    "slug": "zoni",
+    "name": "雑煮",
+    "reading": "ぞうに",
+    "summary": "正月に餅を入れた汁物を食べる風習で、味付けや具材に地域差が大きい。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1400,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月三が日",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "雑煮",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E9%9B%91%E7%85%AE",
+    "practiceScore": 90,
+    "awarenessScore": 92,
+    "generationalScore": 85,
+    "trend": "flat",
+    "howItWasDone": "年神に供えた餅を下げ、家族で分け合って食べた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Japanese_zoni_and_osechi.jpg/330px-Japanese_zoni_and_osechi.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "醤油や味噌などで味付けしたつゆに餅およびその他の具を入れた日本の料理",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E9%9B%91%E7%85%AE"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 34245,
+      "monthlyViews": [
+        17584,
+        1343,
+        1008,
+        810,
+        843,
+        734,
+        637,
+        720,
+        872,
+        1102,
+        1644,
+        6948
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "諸国風俗問状答：校註",
+        "author": "中山太郎編",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1942",
+        "url": "https://dl.ndl.go.jp/pid/1460055"
+      },
+      {
+        "type": "academic_paper",
+        "title": "地域の伝統的雑煮の摂食状況とその伝承法の検討",
+        "publisherOrJournal": "一般社団法人日本家政学会研究発表要旨集",
+        "yearOrEra": "2017年",
+        "url": "https://www.jstage.jst.go.jp/article/kasei/69/0/69_171/_article/-char/ja/",
+        "doi": "10.11428/kasei.69.0_171",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-toshitokujin",
+    "slug": "toshitokujin",
+    "name": "年徳神",
+    "reading": "としとくじん",
+    "summary": "その年の福を司る神で、恵方の方向にいるとされ、正月に祀られる。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "faith",
+    "originYear": 1000,
+    "originEra": "平安時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "年徳神",
+    "practiceScore": 40,
+    "awarenessScore": 45,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "恵方に向かって棚を設け、鏡餅などを供えた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "諸国風俗問状答：校註",
+        "author": "中山太郎編",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1942",
+        "url": "https://dl.ndl.go.jp/pid/1460055"
+      }
+    ]
+  },
+  {
+    "id": "ed-hamayumi",
+    "slug": "hamayumi",
+    "name": "破魔弓",
+    "reading": "はまゆみ",
+    "summary": "魔除けの弓矢で、正月飾りや男児の初節句の祝い品として用いられる。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1200,
+    "originEra": "鎌倉時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月・初宮参り",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "破魔弓",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E7%A0%B4%E9%AD%94%E7%9F%A2",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "正月に弓矢を射て邪気を祓う作法があった。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Hamaya.jpg/330px-Hamaya.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "正月の縁起物や神具として神社・寺院で授与される矢",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E7%A0%B4%E9%AD%94%E7%9F%A2"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 461,
+      "monthlyViews": [
+        63,
+        38,
+        34,
+        29,
+        34,
+        29,
+        34,
+        40,
+        38,
+        37,
+        41,
+        44
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "諸国風俗問状答：校註",
+        "author": "中山太郎編",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1942",
+        "url": "https://dl.ndl.go.jp/pid/1460055"
+      },
+      {
+        "type": "classical_book",
+        "title": "故実建築地祭釿始上棟式諸礼式",
+        "author": "帝国建築協会 編",
+        "publisherOrJournal": "帝国建築協会（NDL Lab PDM）",
+        "yearOrEra": "1925年刊",
+        "url": "https://dl.ndl.go.jp/pid/1017906/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-hagoita",
+    "slug": "hagoita",
+    "name": "羽子板",
+    "reading": "はごいた",
+    "summary": "正月に羽根つきで使う板で、装飾羽子板は女児への贈り物にもなる。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1400,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "羽子板",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E7%BE%BD%E5%AD%90%E6%9D%BF",
+    "practiceScore": 50,
+    "awarenessScore": 75,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "羽根をつき合って一年の無病息災を願った。",
+    "declineReasons": [
+      "simplification",
+      "commercial_replacement"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Battledore_decoration%2Chagoita%2Ckatori-city%2Cjapan.JPG/330px-Battledore_decoration%2Chagoita%2Ckatori-city%2Cjapan.JPG?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "長方形で柄のある板",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E7%BE%BD%E5%AD%90%E6%9D%BF"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 6007,
+      "monthlyViews": [
+        1500,
+        531,
+        440,
+        369,
+        377,
+        330,
+        350,
+        244,
+        280,
+        343,
+        428,
+        815
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "諸国風俗問状答：校註",
+        "author": "中山太郎編",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1942",
+        "url": "https://dl.ndl.go.jp/pid/1460055"
+      }
+    ]
+  },
+  {
+    "id": "ed-choga",
+    "slug": "choga",
+    "name": "朝賀",
+    "reading": "ちょうが",
+    "summary": "元日に天皇が群臣の賀を受ける宮中儀礼で、古代の正月行事の中心だった。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 700,
+    "originEra": "奈良時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "元日（宮中）",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "朝賀",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E6%9C%9D%E8%B3%80",
+    "practiceScore": 10,
+    "awarenessScore": 35,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "百官が朝堂に列し、新年の賀詞を奏上した。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 1737,
+      "monthlyViews": [
+        178,
+        152,
+        84,
+        119,
+        160,
+        158,
+        133,
+        132,
+        186,
+        125,
+        137,
+        173
+      ],
+      "peakMonth": 9,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "古事類苑 歳時部",
+        "author": "神宮司庁古事類苑出版事務所編",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1908",
+        "url": "https://dl.ndl.go.jp/pid/897571"
+      },
+      {
+        "type": "classical_book",
+        "title": "歳時行事",
+        "author": "城井寿章 (悔庵) 著",
+        "publisherOrJournal": "城井寿章（NDL Lab PDM）",
+        "yearOrEra": "1878年刊",
+        "url": "https://dl.ndl.go.jp/pid/767894/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-togaku-sechie",
+    "slug": "togaku-sechie",
+    "name": "踏歌節会",
+    "reading": "とうかせちえ",
+    "summary": "正月に宮中で歌舞を踏む節会で、中国由来の踏歌を取り入れたもの。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 700,
+    "originEra": "奈良時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月16日頃（宮中）",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "踏歌",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E8%B8%8F%E6%AD%8C",
+    "practiceScore": 5,
+    "awarenessScore": 30,
+    "generationalScore": 10,
+    "trend": "down",
+    "howItWasDone": "男女が列を作って歌いながら足を踏み鳴らした。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 1089,
+      "monthlyViews": [
+        116,
+        119,
+        97,
+        97,
+        76,
+        73,
+        88,
+        103,
+        80,
+        86,
+        91,
+        63
+      ],
+      "peakMonth": 2,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "古事類苑 歳時部",
+        "author": "神宮司庁古事類苑出版事務所編",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1908",
+        "url": "https://dl.ndl.go.jp/pid/897571"
+      },
+      {
+        "type": "classical_book",
+        "title": "江家次第",
+        "author": "大江匡房 著||御橋恵言 校註",
+        "publisherOrJournal": "日本古典全集刊行会（NDL Lab PDM）",
+        "yearOrEra": "1931年刊",
+        "url": "https://dl.ndl.go.jp/pid/1183996/1/1",
+        "isAutoCollected": true
+      },
+      {
+        "type": "academic_paper",
+        "title": "煬帝の百戯と日本の正月中旬饗宴儀礼",
+        "publisherOrJournal": "東洋音楽研究",
+        "yearOrEra": "2006年",
+        "url": "https://www.jstage.jst.go.jp/article/toyoongakukenkyu1936/2006/71/2006_71_39/_article/-char/ja/",
+        "doi": "10.11446/toyoongakukenkyu1936.2006.39",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-naien",
+    "slug": "naien",
+    "name": "内宴",
+    "reading": "ないえん",
+    "summary": "正月に宮中で開かれた私的な宴で、詩歌や舞楽が披露された。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 800,
+    "originEra": "平安時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月下旬（宮中）",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 5,
+    "awarenessScore": 25,
+    "generationalScore": 10,
+    "trend": "down",
+    "howItWasDone": "天皇が近臣を招き、詩歌を詠み合った。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "古事類苑 歳時部",
+        "author": "神宮司庁古事類苑出版事務所編",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1908",
+        "url": "https://dl.ndl.go.jp/pid/897571"
+      },
+      {
+        "type": "classical_book",
+        "title": "年中行事絵巻考",
+        "author": "田中有美 編",
+        "publisherOrJournal": "田中有美（NDL Lab PDM）",
+        "yearOrEra": "1915年刊",
+        "url": "https://dl.ndl.go.jp/pid/966653/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-kacho",
+    "slug": "kacho",
+    "name": "嘉祥",
+    "reading": "かしょう",
+    "summary": "6月16日に菓子を食べて厄除けをする行事で、嘉祥の改元に由来するとされる。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 848,
+    "originEra": "平安時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "6月16日",
+    "months": [
+      6
+    ],
+    "wikipediaTitle": "嘉祥",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%98%89%E7%A5%A5",
+    "practiceScore": 15,
+    "awarenessScore": 30,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "16個の菓子や餅を食べて疫病を除けるとされた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 4507,
+      "monthlyViews": [
+        382,
+        282,
+        307,
+        298,
+        383,
+        904,
+        296,
+        297,
+        351,
+        379,
+        290,
+        338
+      ],
+      "peakMonth": 6,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "古事類苑 歳時部",
+        "author": "神宮司庁古事類苑出版事務所編",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1908",
+        "url": "https://dl.ndl.go.jp/pid/897571"
+      },
+      {
+        "type": "classical_book",
+        "title": "六国史",
+        "author": "佐伯有義 編",
+        "publisherOrJournal": "朝日新聞社（NDL Lab PDM）",
+        "yearOrEra": "1930年刊",
+        "url": "https://dl.ndl.go.jp/pid/1919055/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-noryo",
+    "slug": "noryo",
+    "name": "納涼",
+    "reading": "のうりょう",
+    "summary": "夏の夕方に涼を求める風習で、川床や縁側での夕涼みが行われた。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1000,
+    "originEra": "平安時代頃",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "夏の夕方",
+    "months": [
+      7,
+      8
+    ],
+    "wikipediaTitle": "納涼",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E7%B4%8D%E6%B6%BC",
+    "practiceScore": 70,
+    "awarenessScore": 80,
+    "generationalScore": 65,
+    "trend": "flat",
+    "howItWasDone": "川辺に床几を出し、瓜や麦湯で涼んだ。",
+    "declineReasons": [
+      "commercial_replacement"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 3157,
+      "monthlyViews": [
+        108,
+        85,
+        103,
+        137,
+        167,
+        363,
+        831,
+        829,
+        254,
+        121,
+        97,
+        62
+      ],
+      "peakMonth": 7,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "古事類苑 歳時部",
+        "author": "神宮司庁古事類苑出版事務所編",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1908",
+        "url": "https://dl.ndl.go.jp/pid/897571"
+      },
+      {
+        "type": "classical_book",
+        "title": "納涼に関する江戸の風俗",
+        "author": "江戸時代納涼会 編",
+        "publisherOrJournal": "芸艸堂（NDL Lab PDM）",
+        "yearOrEra": "1925年刊",
+        "url": "https://dl.ndl.go.jp/pid/1183405/1/1",
+        "isAutoCollected": true
+      },
+      {
+        "type": "academic_paper",
+        "title": "明恵の『菩提心論』理解 : 『納涼坊談義記』を中心に",
+        "publisherOrJournal": "智山学報",
+        "yearOrEra": "2013年",
+        "url": "https://www.jstage.jst.go.jp/article/chisangakuho/62/0/62_KJ00009011845/_article/-char/ja/",
+        "doi": "10.18963/chisangakuho.62.0_185",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-bonbana",
+    "slug": "bonbana",
+    "name": "盆花",
+    "reading": "ぼんばな",
+    "summary": "お盆に仏壇や墓へ供える花で、地域ごとに決まった花が用いられる。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "faith",
+    "originYear": 1400,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "お盆の頃",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 45,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "野山で花を摘み、盆棚や墓前に供えた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "民俗採訪",
+        "author": "橋浦泰雄",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1943",
+        "url": "https://dl.ndl.go.jp/pid/1460007"
+      },
+      {
+        "type": "classical_book",
+        "title": "歳時習俗語彙",
+        "author": "柳田国男 著",
+        "publisherOrJournal": "民間伝承の会（NDL Lab PDM）",
+        "yearOrEra": "1939年刊",
+        "url": "https://dl.ndl.go.jp/pid/1440930/1/1",
+        "isAutoCollected": true
+      },
+      {
+        "type": "academic_paper",
+        "title": "盆行事からみた昭和30年以降の長野県における里山利用の変化",
+        "publisherOrJournal": "人文地理学会大会　研究発表要旨",
+        "yearOrEra": "2016年",
+        "url": "https://www.jstage.jst.go.jp/article/hgeog/2016/0/2016_166/_article/-char/ja/",
+        "doi": "10.11518/hgeog.2016.0_166",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-monoimi",
+    "slug": "monoimi",
+    "name": "物忌み",
+    "reading": "ものいみ",
+    "summary": "凶日や穢れを避けて家に籠もり、言動を慎む習俗。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "faith",
+    "originYear": 900,
+    "originEra": "平安時代頃",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "節目や凶日",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "物忌み",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E7%89%A9%E5%BF%8C%E3%81%BF",
+    "practiceScore": 20,
+    "awarenessScore": 40,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "方角や日柄を避け、外出や来客を控えた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 8904,
+      "monthlyViews": [
+        869,
+        652,
+        623,
+        596,
+        1188,
+        743,
+        703,
+        671,
+        718,
+        772,
+        684,
+        685
+      ],
+      "peakMonth": 5,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "民間信仰の話",
+        "author": "広瀬南雄",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1926",
+        "url": "https://dl.ndl.go.jp/pid/919209"
+      },
+      {
+        "type": "classical_book",
+        "title": "古代研究",
+        "author": "折口信夫 著",
+        "publisherOrJournal": "大岡山書店（NDL Lab PDM）",
+        "yearOrEra": "1930年刊",
+        "url": "https://dl.ndl.go.jp/pid/1449498/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-himachi",
+    "slug": "himachi",
+    "name": "日待",
+    "reading": "ひまち",
+    "summary": "特定の日の夜に集まって神仏を祀り、日の出を待つ信仰行事。庚申待や甲子待が代表例。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "faith",
+    "originYear": 1200,
+    "originEra": "鎌倉時代頃",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "庚申・甲子などの日",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "日待",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%BA%9A%E7%94%B3%E5%BE%85",
+    "practiceScore": 25,
+    "awarenessScore": 35,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "夜通し起きて祈り、朝日を拝んで解散した。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 49,
+      "monthlyViews": [
+        2,
+        5,
+        12,
+        2,
+        3,
+        3,
+        5,
+        3,
+        1,
+        7,
+        3,
+        3
+      ],
+      "peakMonth": 3,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "民間信仰の話",
+        "author": "広瀬南雄",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1926",
+        "url": "https://dl.ndl.go.jp/pid/919209"
+      }
+    ]
+  },
+  {
+    "id": "ed-nijurokuya-machi",
+    "slug": "nijurokuya-machi",
+    "name": "二十六夜待",
+    "reading": "にじゅうろくやまち",
+    "summary": "旧暦7月26日の夜に月の出を待って拝む行事で、阿弥陀如来の出現を待つ信仰と結びついた。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "faith",
+    "originYear": 1400,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "旧暦7月26日夜",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "二十六夜待ち",
+    "practiceScore": 20,
+    "awarenessScore": 30,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "高台に集まり、月の出を待って念仏を唱えた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "新しき年中行事",
+        "author": "小林鶯里",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1924",
+        "url": "https://dl.ndl.go.jp/pid/977129"
+      },
+      {
+        "type": "classical_book",
+        "title": "日本民俗学",
+        "author": "中山太郎 著",
+        "publisherOrJournal": "大岡山書店（NDL Lab PDM）",
+        "yearOrEra": "1931年刊",
+        "url": "https://dl.ndl.go.jp/pid/1449499/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-kasa-odori-inaba",
+    "slug": "kasa-odori-inaba",
+    "name": "傘踊り（因幡）",
+    "reading": "かさおどり",
+    "summary": "鳥取県因幡地方の盆踊りで、傘を用いて踊る農村娯楽として伝えられる。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代頃",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "お盆の頃（鳥取県因幡地方）",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 40,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "傘を回しながら輪になって踊り、盆の夜を過ごした。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "因伯人情と風俗",
+        "author": "因伯史話会編",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1926",
+        "url": "https://dl.ndl.go.jp/pid/981580"
+      }
+    ]
+  },
+  {
+    "id": "ed-ayame-nawa",
+    "slug": "ayame-nawa",
+    "name": "菖蒲縄（あんかけ）",
+    "reading": "しょうぶなわ",
+    "summary": "鳥取県因幡地方で端午の夜に菖蒲の縄を引く奇習で、「あんかけ」とも呼ばれた。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代頃",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "5月5日夜（鳥取県因幡地方）",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 15,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "菖蒲で編んだ縄を皆で引いて力比べをした。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "因伯人情と風俗",
+        "author": "因伯史話会編",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1926",
+        "url": "https://dl.ndl.go.jp/pid/981580"
+      }
+    ]
+  },
+  {
+    "id": "ed-yokabuki",
+    "slug": "yokabuki",
+    "name": "八日吹",
+    "reading": "ようかぶき",
+    "summary": "旧暦12月8日は天候が荒れるとする鳥取地方の俗信で、漁や農作業を控えた。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "local_folk",
+    "originYear": 1500,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "旧暦12月8日（鳥取県）",
+    "months": [
+      12
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 20,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "この日は風が吹くとして外出を避けた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "因伯人情と風俗",
+        "author": "因伯史話会編",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1926",
+        "url": "https://dl.ndl.go.jp/pid/981580"
+      }
+    ]
+  },
+  {
+    "id": "ed-amamizu-mukae",
+    "slug": "amamizu-mukae",
+    "name": "天水迎え",
+    "reading": "あまみずむかえ",
+    "summary": "徳島県阿波地方で正月に天水を迎えて神前に供える習俗。",
+    "scope": "local",
+    "prefectures": [
+      "36"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月（徳島県阿波地方）",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 15,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "元日の朝に水を汲み、歳神に供えて一年の清めとした。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "阿波郡誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1924",
+        "url": "https://dl.ndl.go.jp/pid/978720"
+      }
+    ]
+  },
+  {
+    "id": "ed-kamishogatsu",
+    "slug": "kamishogatsu",
+    "name": "上正月",
+    "reading": "かみしょうがつ",
+    "summary": "徳島県阿波地方で1月15日を上正月として祝う小正月の習俗。",
+    "scope": "local",
+    "prefectures": [
+      "36"
+    ],
+    "category": "local_folk",
+    "originYear": 1500,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月15日（徳島県阿波地方）",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 25,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "小豆粥を食べ、正月飾りを片付けた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "阿波郡誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1924",
+        "url": "https://dl.ndl.go.jp/pid/978720"
+      }
+    ]
+  },
+  {
+    "id": "ed-kayutsuri",
+    "slug": "kayutsuri",
+    "name": "粥釣り",
+    "reading": "かいづり",
+    "summary": "高知県土佐地方で正月14日に仮装して家々を回る小正月の習俗。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月14日（高知県土佐地方）",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 15,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "仮装した若者が粥を釣る真似をして家々を訪れた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "土佐風俗と伝説",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1925",
+        "url": "https://dl.ndl.go.jp/pid/1904759"
+      },
+      {
+        "type": "classical_book",
+        "title": "歳時習俗語彙",
+        "author": "柳田国男 著",
+        "publisherOrJournal": "民間伝承の会（NDL Lab PDM）",
+        "yearOrEra": "1939年刊",
+        "url": "https://dl.ndl.go.jp/pid/1440930/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-mizukake-tosa",
+    "slug": "mizukake-tosa",
+    "name": "水掛（土佐の婚姻）",
+    "reading": "みずかけ",
+    "summary": "高知県土佐地方の婚姻に伴う習俗で、花婿や嫁に水を掛けて祝った。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代頃",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "婚姻時（高知県土佐地方）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 10,
+    "awarenessScore": 15,
+    "generationalScore": 10,
+    "trend": "down",
+    "howItWasDone": "婚礼の場で水を掛け合い、清めと祝意を示した。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "土佐風俗と伝説",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1925",
+        "url": "https://dl.ndl.go.jp/pid/1904759"
+      },
+      {
+        "type": "academic_paper",
+        "title": "ため池地域における防災意識の形成と阪神・淡路大震災への対応",
+        "publisherOrJournal": "農業土木学会誌",
+        "yearOrEra": "2005年",
+        "url": "https://www.jstage.jst.go.jp/article/jjsidre1965/73/2/73_2_115/_article/-char/ja/",
+        "doi": "10.11408/jjsidre1965.73.2_115",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-sakezuri",
+    "slug": "sakezuri",
+    "name": "酒釣り",
+    "reading": "さけづり",
+    "summary": "高知県高岡郡の婚姻習俗で、酒を釣る所作を通じて祝いを交わした。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代頃",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "婚姻時（高知県高岡郡）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 10,
+    "awarenessScore": 10,
+    "generationalScore": 10,
+    "trend": "down",
+    "howItWasDone": "婚礼の席で酒樽などを釣り上げる真似をして祝った。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "土佐風俗と伝説",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1925",
+        "url": "https://dl.ndl.go.jp/pid/1904759"
+      },
+      {
+        "type": "classical_book",
+        "title": "日本風俗志",
+        "author": "加藤咄堂 著",
+        "publisherOrJournal": "大鐙閣（NDL Lab PDM）",
+        "yearOrEra": "1919年刊",
+        "url": "https://dl.ndl.go.jp/pid/954613/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-togyu-tosa",
+    "slug": "togyu-tosa",
+    "name": "闘犬（土佐）",
+    "reading": "とうけん",
+    "summary": "高知県で盛んだった土佐犬同士を戦わせる行事で、節句の頃に開かれた。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代頃",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "5月15日・7月4日頃（高知県）",
+    "months": [
+      5,
+      7
+    ],
+    "wikipediaTitle": "闘犬",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E9%97%98%E7%8A%AC",
+    "practiceScore": 30,
+    "awarenessScore": 55,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "土俵状の場で犬を競わせ、観衆が声援を送った。",
+    "declineReasons": [
+      "urbanization_fire_rules"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Paul_Sandby_-_Group_of_Figures-_A_Dogfight_-_Google_Art_Project.jpg/330px-Paul_Sandby_-_Group_of_Figures-_A_Dogfight_-_Google_Art_Project.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "闘犬",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E9%97%98%E7%8A%AC"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 19448,
+      "monthlyViews": [
+        1521,
+        1352,
+        1371,
+        1467,
+        2702,
+        2313,
+        1671,
+        1562,
+        1263,
+        1476,
+        1484,
+        1266
+      ],
+      "peakMonth": 5,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "土佐風俗と伝説",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1925",
+        "url": "https://dl.ndl.go.jp/pid/1904759"
+      },
+      {
+        "type": "academic_paper",
+        "title": "日本における犬の<I>Babesia gibsoni</I>感染症の発生状況",
+        "publisherOrJournal": "日本獣医師会雑誌",
+        "yearOrEra": "1994年",
+        "url": "https://www.jstage.jst.go.jp/article/jvma1951/47/1/47_1_23/_article/-char/ja/",
+        "doi": "10.12935/jvma1951.47.23",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-taiko-odori-kuma",
+    "slug": "taiko-odori-kuma",
+    "name": "太鼓踊（球磨）",
+    "reading": "たいこおどり",
+    "summary": "熊本県球磨地方の郷土芸能で、太鼓を打ちながら踊る盆踊り・祭礼踊り。",
+    "scope": "local",
+    "prefectures": [
+      "43"
+    ],
+    "category": "local_folk",
+    "originYear": 1500,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "秋祭りの頃（熊本県球磨地方）",
+    "months": [
+      9,
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 30,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "太鼓を背負い、音頭に合わせて輪踊りをした。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "球磨郡郷土誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1916",
+        "url": "https://dl.ndl.go.jp/pid/944993"
+      },
+      {
+        "type": "academic_paper",
+        "title": "研究ノート：揖斐川町の太鼓踊の音楽研究",
+        "publisherOrJournal": "東洋音楽研究",
+        "yearOrEra": "2019年",
+        "url": "https://www.jstage.jst.go.jp/article/toyoongakukenkyu/2019/84/2019_109/_article/-char/ja/",
+        "doi": "10.11446/toyoongakukenkyu.2019.84_109",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-bo-odori-kuma",
+    "slug": "bo-odori-kuma",
+    "name": "棒踊（球磨）",
+    "reading": "ぼうおどり",
+    "summary": "熊本県球磨地方の郷土芸能で、棒を打ち合わせて踊る武術的な踊り。",
+    "scope": "local",
+    "prefectures": [
+      "43"
+    ],
+    "category": "local_folk",
+    "originYear": 1500,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "秋祭りの頃（熊本県球磨地方）",
+    "months": [
+      9,
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 30,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "棒を組み合わせて打ち合い、隊列を変えながら踊った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "球磨郡郷土誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1916",
+        "url": "https://dl.ndl.go.jp/pid/944993"
+      },
+      {
+        "type": "classical_book",
+        "title": "郷土舞踊と民謡",
+        "publisherOrJournal": "日本青年館（NDL Lab PDM）",
+        "yearOrEra": "1934年刊",
+        "url": "https://dl.ndl.go.jp/pid/1456729/1/1",
+        "isAutoCollected": true
+      },
+      {
+        "type": "academic_paper",
+        "title": "【研究ノート】宮崎県の棒踊りの特色について　―　調査報告①　―",
+        "publisherOrJournal": "宮崎県総合博物館研究紀要",
+        "yearOrEra": "2026年",
+        "url": "https://www.jstage.jst.go.jp/article/mpmnh/46/0/46_27/_article/-char/ja/",
+        "doi": "10.60322/mpmnh.46.0_27",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-bonbune-amakusa",
+    "slug": "bonbune-amakusa",
+    "name": "盆船（天草）",
+    "reading": "ぼんぶね",
+    "summary": "熊本県天草地方でお盆に紙の帆をかけた船を作り、灯籠をともして海に流す習俗。",
+    "scope": "local",
+    "prefectures": [
+      "43"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代頃",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "お盆（熊本県天草地方）",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 25,
+    "awarenessScore": 25,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "盆の供物を船に載せ、祖霊を送り出した。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "諸国風俗問状答：校註",
+        "author": "中山太郎編",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1942",
+        "url": "https://dl.ndl.go.jp/pid/1460055"
+      }
+    ]
+  },
+  {
+    "id": "ed-nagare-kanjo",
+    "slug": "nagare-kanjo",
+    "name": "流れ灌頂",
+    "reading": "ながれかんじょう",
+    "summary": "病気平癒などを願って川の流れに塔婆を流す供養の習俗。",
+    "scope": "local",
+    "prefectures": [
+      "43"
+    ],
+    "category": "faith",
+    "originYear": 1400,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "病気の時など（熊本県天草地方）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "流れ灌頂",
+    "practiceScore": 15,
+    "awarenessScore": 20,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "経文を書いた塔婆を川に流し、功徳を回向した。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "諸国風俗問状答：校註",
+        "author": "中山太郎編",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1942",
+        "url": "https://dl.ndl.go.jp/pid/1460055"
+      }
+    ]
+  },
+  {
+    "id": "ed-kenka-amakusa",
+    "slug": "kenka-amakusa",
+    "name": "健花",
+    "reading": "けんか",
+    "summary": "熊本県天草地方の正月飾りで、枝に餅をつけて歳徳神を祀った。",
+    "scope": "local",
+    "prefectures": [
+      "43"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月（熊本県天草地方）",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 10,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "枝餅を神棚や門口に飾り、豊作を祈った。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "諸国風俗問状答：校註",
+        "author": "中山太郎編",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1942",
+        "url": "https://dl.ndl.go.jp/pid/1460055"
+      }
+    ]
+  },
+  {
+    "id": "ed-shihajime-sukihajime",
+    "slug": "shihajime-sukihajime",
+    "name": "仕初・鋤初",
+    "reading": "しはじめすきはじめ",
+    "summary": "愛媛県新居地方で正月11日に農作業を始める儀礼で、歳神に神酒や雑煮を供えた。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "local_folk",
+    "originYear": 1500,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月11日（愛媛県新居地方）",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 25,
+    "awarenessScore": 20,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "鋤を入れる真似をして一年の農作業の開始を祝った。",
+    "declineReasons": [
+      "simplification",
+      "depopulation_aging"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "愛媛県新居郡誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1923",
+        "url": "https://dl.ndl.go.jp/pid/978687"
+      }
+    ]
+  },
+  {
+    "id": "ed-shogatsu-jurokunichi-ehime",
+    "slug": "shogatsu-jurokunichi-ehime",
+    "name": "正月十六日の墓参",
+    "reading": "しょうがつじゅうろくにちのはかまいり",
+    "summary": "愛媛県新居地方で正月16日に親戚同士で仏前を拝み墓参りし、寺へ金銭を包んで贈る習俗。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "local_folk",
+    "originYear": 1500,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月16日（愛媛県新居地方）",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 20,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "藪入りの日に墓参りをし、寺や庵へ布施を届けた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "愛媛県新居郡誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1923",
+        "url": "https://dl.ndl.go.jp/pid/978687"
+      }
+    ]
+  },
+  {
+    "id": "ed-miyaza",
+    "slug": "miyaza",
+    "name": "宮座",
+    "reading": "みやざ",
+    "summary": "氏子の中の特定の家々が交代で神社の祭祀を担う組織とその行事。奈良県高取地方では初講と結びついた。",
+    "scope": "local",
+    "prefectures": [
+      "29"
+    ],
+    "category": "faith",
+    "originYear": 1200,
+    "originEra": "鎌倉時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月三日初講など（奈良県高取地方）",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "宮座",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%BA%A7",
+    "practiceScore": 35,
+    "awarenessScore": 40,
+    "generationalScore": 35,
+    "trend": "down",
+    "howItWasDone": "座の成員が集まって神事と直会を行い、役を交代した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 2832,
+      "monthlyViews": [
+        398,
+        279,
+        203,
+        164,
+        208,
+        234,
+        180,
+        189,
+        227,
+        270,
+        264,
+        216
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "諸国風俗問状答：校註",
+        "author": "中山太郎編",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1942",
+        "url": "https://dl.ndl.go.jp/pid/1460055"
+      },
+      {
+        "type": "classical_book",
+        "title": "日本民俗学",
+        "author": "中山太郎 著",
+        "publisherOrJournal": "大岡山書店（NDL Lab PDM）",
+        "yearOrEra": "1931年刊",
+        "url": "https://dl.ndl.go.jp/pid/1466404/1/1",
+        "isAutoCollected": true
+      },
+      {
+        "type": "academic_paper",
+        "title": "「宮座」とは何か",
+        "publisherOrJournal": "頸城野郷土資料室学術研究部研究紀要",
+        "yearOrEra": "2016年",
+        "url": "https://www.jstage.jst.go.jp/article/kfa/1/3/1_1/_article/-char/ja/",
+        "doi": "10.32257/kfa.1.3_1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-gomadaki-takatori",
+    "slug": "gomadaki-takatori",
+    "name": "護摩焚き（高取）",
+    "reading": "ごまたき",
+    "summary": "奈良県高取地方で正月に阿闍梨が護摩を焚き、五穀豊穣を祈る行事。",
+    "scope": "local",
+    "prefectures": [
+      "29"
+    ],
+    "category": "faith",
+    "originYear": 1300,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月（奈良県高取地方）",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 35,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "升に米・小豆・稲穂を盛って供え、護摩の火で祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "諸国風俗問状答：校註",
+        "author": "中山太郎編",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1942",
+        "url": "https://dl.ndl.go.jp/pid/1460055"
+      }
+    ]
+  },
+  {
+    "id": "ed-hoonko",
+    "slug": "hoonko",
+    "name": "報恩講",
+    "reading": "ほうおんこう",
+    "summary": "浄土真宗で宗祖親鸞の命日に合わせて行われる法要で、門徒が集まって報謝の念仏を唱える。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "faith",
+    "originYear": 1300,
+    "originEra": "鎌倉時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "11月〜12月（親鸞の命日頃）",
+    "months": [
+      11,
+      12
+    ],
+    "wikipediaTitle": "報恩講",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A0%B1%E6%81%A9%E8%AC%9B",
+    "practiceScore": 55,
+    "awarenessScore": 50,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "各家庭や寺に集まり、御伝鈔の拝読や説教を聞いた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 12643,
+      "monthlyViews": [
+        1459,
+        814,
+        797,
+        650,
+        653,
+        521,
+        573,
+        833,
+        980,
+        1973,
+        2222,
+        1168
+      ],
+      "peakMonth": 11,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "高島郡誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1927",
+        "url": "https://dl.ndl.go.jp/pid/1175512"
+      },
+      {
+        "type": "academic_paper",
+        "title": "信州上田獨股山前山寺所蔵聖教調査報告",
+        "publisherOrJournal": "智山学報",
+        "yearOrEra": "2022年",
+        "url": "https://www.jstage.jst.go.jp/article/chisangakuho/71/0/71_125/_article/-char/ja/",
+        "doi": "10.18963/chisangakuho.71.0_125",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-koko-shiga",
+    "slug": "koko-shiga",
+    "name": "子講",
+    "reading": "ここう",
+    "summary": "滋賀県高島地方で子供たちが神社に参拝し、甲子待などを行う子供の講。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "faith",
+    "originYear": 1500,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "甲子の日など（滋賀県高島地方）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 15,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "子供同士で集まって参拝し、供物を分け合った。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "高島郡誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1927",
+        "url": "https://dl.ndl.go.jp/pid/1175512"
+      },
+      {
+        "type": "academic_paper",
+        "title": "幼児を対象とした環境教育のプログラムとその展開",
+        "publisherOrJournal": "環境カウンセラーESD学会誌 ―環境カウンセラーESD研究―",
+        "yearOrEra": "2023年",
+        "url": "https://www.jstage.jst.go.jp/article/esdbyecreport/3/0/3_26/_article/-char/ja/",
+        "doi": "10.82621/esdbyecreport.3.0_26",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-yamahajime",
+    "slug": "yamahajime",
+    "name": "山初め",
+    "reading": "やまはじめ",
+    "summary": "群馬県赤城山麓で新年に初めて山へ入る農家の行事で、山の神に挨拶した。",
+    "scope": "local",
+    "prefectures": [
+      "10"
+    ],
+    "category": "local_folk",
+    "originYear": 1500,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月（群馬県赤城山麓）",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 15,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "山へ入って木を伐る真似をし、一年の山仕事の安全を祈った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "習俗歳時記：赤城山西南麓農家の年中行事",
+        "author": "今井善一郎",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1941",
+        "url": "https://dl.ndl.go.jp/pid/1453095"
+      }
+    ]
+  },
+  {
+    "id": "ed-hibuse-no-majinai",
+    "slug": "hibuse-no-majinai",
+    "name": "火伏せの呪い",
+    "reading": "ひぶせのまじない",
+    "summary": "群馬県赤城山麓の農家で火災を防ぐために行われたまじない。",
+    "scope": "local",
+    "prefectures": [
+      "10"
+    ],
+    "category": "faith",
+    "originYear": 1400,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "年末年始（群馬県赤城山麓）",
+    "months": [
+      12,
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 15,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "火の神に供物をし、火の用心を唱えた。",
+    "declineReasons": [
+      "urbanization_fire_rules",
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "習俗歳時記：赤城山西南麓農家の年中行事",
+        "author": "今井善一郎",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1941",
+        "url": "https://dl.ndl.go.jp/pid/1453095"
+      }
+    ]
+  },
+  {
+    "id": "ed-dongoya",
+    "slug": "dongoya",
+    "name": "どん小舎",
+    "reading": "どんごや",
+    "summary": "群馬県赤城山麓で小正月に作る小屋で、どんど焼きと結びついた子供の行事。",
+    "scope": "local",
+    "prefectures": [
+      "10"
+    ],
+    "category": "local_folk",
+    "originYear": 1500,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "小正月頃（群馬県赤城山麓）",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 10,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "藁や竹で小屋を作り、中で餅を焼いて食べた。",
+    "declineReasons": [
+      "depopulation_aging",
+      "urbanization_fire_rules"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "習俗歳時記：赤城山西南麓農家の年中行事",
+        "author": "今井善一郎",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1941",
+        "url": "https://dl.ndl.go.jp/pid/1453095"
+      }
+    ]
+  },
+  {
+    "id": "ed-okoto-yoka",
+    "slug": "okoto-yoka",
+    "name": "お事八日",
+    "reading": "おことようか",
+    "summary": "2月8日と12月8日に疫神を送る行事で、針供養や事八日と結びつく地域が多い。",
+    "scope": "local",
+    "prefectures": [
+      "10"
+    ],
+    "category": "faith",
+    "originYear": 1400,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "2月8日・12月8日（群馬県赤城山麓）",
+    "months": [
+      2,
+      12
+    ],
+    "wikipediaTitle": "事八日",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BA%8B%E5%85%AB%E6%97%A5",
+    "practiceScore": 25,
+    "awarenessScore": 25,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "目籠を軒先に掛け、疫神の来訪を防いだ。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Eitaku_Kotoosame.jpg/330px-Eitaku_Kotoosame.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "事八日",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E4%BA%8B%E5%85%AB%E6%97%A5"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 4633,
+      "monthlyViews": [
+        587,
+        1093,
+        329,
+        109,
+        147,
+        116,
+        130,
+        148,
+        176,
+        271,
+        375,
+        1152
+      ],
+      "peakMonth": 12,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "習俗歳時記：赤城山西南麓農家の年中行事",
+        "author": "今井善一郎",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1941",
+        "url": "https://dl.ndl.go.jp/pid/1453095"
+      }
+    ]
+  },
+  {
+    "id": "ed-tenjinmachi",
+    "slug": "tenjinmachi",
+    "name": "天神待",
+    "reading": "てんじんまち",
+    "summary": "菅原道真を祀る天神講の行事で、学問成就や子供の成長を祈った。",
+    "scope": "local",
+    "prefectures": [
+      "10"
+    ],
+    "category": "faith",
+    "originYear": 1400,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月25日頃（群馬県赤城山麓）",
+    "months": [
+      1,
+      2
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 25,
+    "awarenessScore": 25,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "天神像を祀って集まり、供物を分け合った。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "習俗歳時記：赤城山西南麓農家の年中行事",
+        "author": "今井善一郎",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1941",
+        "url": "https://dl.ndl.go.jp/pid/1453095"
+      }
+    ]
+  },
+  {
+    "id": "ed-idogae-ikegae",
+    "slug": "idogae-ikegae",
+    "name": "井戸がえ・池がえ",
+    "reading": "いどがえいけがえ",
+    "summary": "群馬県赤城山麓で春に井戸や池を掃除し、水神に感謝する行事。",
+    "scope": "local",
+    "prefectures": [
+      "10"
+    ],
+    "category": "local_folk",
+    "originYear": 1500,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "春（群馬県赤城山麓）",
+    "months": [
+      3,
+      4
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 15,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "井戸替えをして水を清め、神酒を供えた。",
+    "declineReasons": [
+      "simplification",
+      "depopulation_aging"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "習俗歳時記：赤城山西南麓農家の年中行事",
+        "author": "今井善一郎",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1941",
+        "url": "https://dl.ndl.go.jp/pid/1453095"
+      }
+    ]
+  },
+  {
+    "id": "ed-mushiyoke",
+    "slug": "mushiyoke",
+    "name": "虫除け",
+    "reading": "むしよけ",
+    "summary": "稲の害虫を追い払う農耕儀礼で、松明を掲げて田を回る地域もある。",
+    "scope": "local",
+    "prefectures": [
+      "10"
+    ],
+    "category": "faith",
+    "originYear": 1400,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "夏（群馬県赤城山麓）",
+    "months": [
+      6,
+      7
+    ],
+    "wikipediaTitle": "虫送り",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E8%99%AB%E9%80%81%E3%82%8A",
+    "practiceScore": 25,
+    "awarenessScore": 25,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "虫送りの火を掲げ、太鼓を打って田畑を回った。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/National_Museum_of_Ethnology%2C_Osaka_-_Spirit_figures_%28Mushiokuri-no-Ningy%C3%B4%29_-_Nanto_City%2C_Toyama_Pref._-_Made_in_1978.jpg/330px-National_Museum_of_Ethnology%2C_Osaka_-_Spirit_figures_%28Mushiokuri-no-Ningy%C3%B4%29_-_Nanto_City%2C_Toyama_Pref._-_Made_in_1978.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "日本の農村における呪術的行事",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E8%99%AB%E9%80%81%E3%82%8A"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 10123,
+      "monthlyViews": [
+        684,
+        542,
+        567,
+        596,
+        924,
+        1299,
+        1596,
+        984,
+        716,
+        942,
+        747,
+        526
+      ],
+      "peakMonth": 7,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "習俗歳時記：赤城山西南麓農家の年中行事",
+        "author": "今井善一郎",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1941",
+        "url": "https://dl.ndl.go.jp/pid/1453095"
+      }
+    ]
+  },
+  {
+    "id": "ed-sanae-no-iwai",
+    "slug": "sanae-no-iwai",
+    "name": "早苗の祝",
+    "reading": "さなえのいわい",
+    "summary": "群馬県赤城山麓で田植えを終えた後に早苗の成長を祝う行事。",
+    "scope": "local",
+    "prefectures": [
+      "10"
+    ],
+    "category": "local_folk",
+    "originYear": 1500,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "田植え後（群馬県赤城山麓）",
+    "months": [
+      6
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 15,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "田の神に供物をし、田植えの労をねぎらった。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "習俗歳時記：赤城山西南麓農家の年中行事",
+        "author": "今井善一郎",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1941",
+        "url": "https://dl.ndl.go.jp/pid/1453095"
+      }
+    ]
+  },
+  {
+    "id": "ed-hokake",
+    "slug": "hokake",
+    "name": "穂かけ",
+    "reading": "ほかけ",
+    "summary": "初穂を氏神や神棚、仏前に供える収穫感謝の習俗。",
+    "scope": "local",
+    "prefectures": [
+      "10"
+    ],
+    "category": "local_folk",
+    "originYear": 1500,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "稲刈り頃（群馬県赤城山麓）",
+    "months": [
+      9,
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 15,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "刈り取った初穂を束ねて神棚に掛けた。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "習俗歳時記：赤城山西南麓農家の年中行事",
+        "author": "今井善一郎",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1941",
+        "url": "https://dl.ndl.go.jp/pid/1453095"
+      }
+    ]
+  },
+  {
+    "id": "ed-kannazuki",
+    "slug": "kannazuki",
+    "name": "神無月",
+    "reading": "かんなづき",
+    "summary": "旧暦10月は全国の神々が出雲に集まり、各地の神が留守になるという俗信。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "faith",
+    "originYear": 1000,
+    "originEra": "平安時代頃",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "旧暦10月",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "神無月",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%84%A1%E6%9C%88",
+    "practiceScore": 45,
+    "awarenessScore": 70,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "留守神を祀り、神事を控える地域もあった。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 48926,
+      "monthlyViews": [
+        3810,
+        2732,
+        2297,
+        2178,
+        2598,
+        2931,
+        2545,
+        3013,
+        6054,
+        11604,
+        5988,
+        3176
+      ],
+      "peakMonth": 10,
+      "fetchedAt": "2026-12-13"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "習俗歳時記：赤城山西南麓農家の年中行事",
+        "author": "今井善一郎",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1941",
+        "url": "https://dl.ndl.go.jp/pid/1453095"
+      }
+    ]
+  },
+  {
+    "id": "ed-yamashimai",
+    "slug": "yamashimai",
+    "name": "山仕舞い",
+    "reading": "やまじまい",
+    "summary": "群馬県赤城山麓で年末に山仕事を終え、山の神に感謝する行事。",
+    "scope": "local",
+    "prefectures": [
+      "10"
+    ],
+    "category": "local_folk",
+    "originYear": 1500,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "年末（群馬県赤城山麓）",
+    "months": [
+      12
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 10,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "山へ入って神酒を供え、一年の仕事を締めた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "習俗歳時記：赤城山西南麓農家の年中行事",
+        "author": "今井善一郎",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1941",
+        "url": "https://dl.ndl.go.jp/pid/1453095"
+      }
+    ]
+  },
+  {
+    "id": "ed-shimotsuki-matsuri",
+    "slug": "shimotsuki-matsuri",
+    "name": "霜月祭",
+    "reading": "しもつきまつり",
+    "summary": "11月に行われる神迎えや収穫感謝の祭りで、湯立神楽を伴う地域もある。",
+    "scope": "local",
+    "prefectures": [
+      "10"
+    ],
+    "category": "faith",
+    "originYear": 1400,
+    "originEra": "室町時代頃",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "11月（群馬県赤城山麓）",
+    "months": [
+      11
+    ],
+    "wikipediaTitle": "霜月祭",
+    "practiceScore": 25,
+    "awarenessScore": 25,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "神を迎えて湯を立て、神楽を奉納した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年も概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "習俗歳時記：赤城山西南麓農家の年中行事",
+        "author": "今井善一郎",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1941",
+        "url": "https://dl.ndl.go.jp/pid/1453095"
+      },
+      {
+        "type": "classical_book",
+        "title": "歳時習俗語彙",
+        "author": "柳田国男 編",
+        "publisherOrJournal": "民間伝承の会（NDL Lab PDM）",
+        "yearOrEra": "1939年刊",
+        "url": "https://dl.ndl.go.jp/pid/1875573/1/1",
+        "isAutoCollected": true
+      },
+      {
+        "type": "academic_paper",
+        "title": "仮面からみた遠山霜月祭について",
+        "publisherOrJournal": "飯田市美術博物館　研究紀要",
+        "yearOrEra": "1992年",
+        "url": "https://www.jstage.jst.go.jp/article/icmrb/3/0/3_KJ00006998781/_article/-char/ja/",
+        "doi": "10.20807/icmrb.3.0_43",
+        "isAutoCollected": true
+      }
+    ]
   }
 ]

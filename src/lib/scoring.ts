@@ -318,7 +318,11 @@ export function buildNdlPdmCustomItem(raw: NdlPdmHarvestedItem): CustomItem {
   };
 }
 
-export function buildEditorialImportedItem(raw: EditorialImportedItem): CustomItem {
+export function buildEditorialImportedItem(
+  raw: EditorialImportedItem,
+  extraCitations?: SourceReference[],
+  classicalExcerpt?: ClassicalExcerpt,
+): CustomItem {
   const wikiPV = raw.wikiPageviews ?? null;
   const measuredAwarenessScore =
     wikiPV && wikiPV.totalViews > 0
@@ -353,6 +357,8 @@ export function buildEditorialImportedItem(raw: EditorialImportedItem): CustomIt
     typicalDate: raw.typicalDate,
     months: raw.months?.length ? raw.months : [10],
     isImportantIntangibleFolk: false,
+    ndlFrameUrl: classicalExcerpt?.frameUrl,
+    classicalExcerpt,
     wikipediaTitle: raw.wikipediaTitle,
     ndlQuery: raw.name,
     jstageQuery: raw.name,
@@ -381,7 +387,7 @@ export function buildEditorialImportedItem(raw: EditorialImportedItem): CustomIt
         description: raw.scoreRationale,
       },
     ],
-    sources: raw.sources,
+    sources: dedupeSources([...raw.sources, ...(extraCitations ?? [])]),
     media: raw.media,
     wikipediaUrl: raw.wikipediaUrl,
     wikiPageviews: wikiPV,

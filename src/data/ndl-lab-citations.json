@@ -77,6 +77,14 @@
       "excerpt": "該当抜粋：「245-同同七日十一日七草と称し七草がゆを食す。鍬入りと称し畑田に入始め休業す。般に休業。大賽日と称す。休業す。惠比壽講と称す。休業す。天神講と称し天神様を祭る。」",
       "url": "https://dl.ndl.go.jp/pid/1877642/1/1",
       "isAutoCollected": true
+    },
+    {
+      "type": "classical_book",
+      "title": "諸国風俗問状答：校註",
+      "author": "中山太郎編",
+      "publisherOrJournal": "国立国会図書館デジタルコレクション",
+      "yearOrEra": "1942年刊",
+      "url": "https://dl.ndl.go.jp/pid/1460055"
     }
   ],
   "doyo-no-ushi": [
@@ -722,6 +730,16 @@
       "publisherOrJournal": "通叢書",
       "yearOrEra": "1930年刊",
       "url": "https://dl.ndl.go.jp/pid/1444228"
+    }
+  ],
+  "honmonji-eshiki": [
+    {
+      "type": "classical_book",
+      "title": "新しき年中行事",
+      "author": "小林鶯里",
+      "publisherOrJournal": "国立国会図書館デジタルコレクション",
+      "yearOrEra": "1924年刊",
+      "url": "https://dl.ndl.go.jp/pid/977129"
     }
   ]
 }
