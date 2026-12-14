@@ -38,6 +38,7 @@ yarn-error.log*
 secrets.*
 service-account*.json
 .secrets/
+editorial-inbox/swarm-*.json
 
 # vercel
 .vercel
