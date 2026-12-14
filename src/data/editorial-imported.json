@@ -447186,5 +447186,257 @@
         "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/00001052"
       }
     ]
+  },
+  {
+    "id": "ed-juyo19-ettyu-fukuoka-sugegasa",
+    "slug": "juyo19-ettyu-fukuoka-sugegasa",
+    "name": "越中福岡の菅笠製作技術",
+    "reading": "えっちゅうふくおかのすげがさせいさくぎじゅつ",
+    "summary": "富山県高岡市福岡地域に伝わる菅笠の製作技術。国の重要無形民俗文化財に指定されている民俗技術。",
+    "scope": "local",
+    "prefectures": [
+      "16"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "菅を編んで笠を作り、農作業や行事に用いてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（重要無形民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/bsys/index"
+      }
+    ]
+  },
+  {
+    "id": "ed-juyo19-enako-bandori",
+    "slug": "juyo19-enako-bandori",
+    "name": "江名子バンドリの製作技術",
+    "reading": "えなこばんどりのせいさくぎじゅつ",
+    "summary": "岐阜県高山市江名子町に伝わる、藁などで作る蓑の一種バンドリの製作技術。国の重要無形民俗文化財に指定されている民俗技術。",
+    "scope": "local",
+    "prefectures": [
+      "21"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 45,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "藁を編んで雨具・防寒具として身に着けた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（重要無形民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/bsys/index"
+      }
+    ]
+  },
+  {
+    "id": "ed-juyo19-numata-osaka-yudate",
+    "slug": "juyo19-numata-osaka-yudate",
+    "name": "沼田・大坂の湯立神楽",
+    "reading": "ぬまた・おおさかのゆだてかぐら",
+    "summary": "静岡県御殿場市の沼田・大坂両地区に伝わる湯立神楽。国の重要無形民俗文化財。",
+    "scope": "local",
+    "prefectures": [
+      "22"
+    ],
+    "category": "faith",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "秋",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "釜で湯を沸かし、笹で湯を振りまいて神楽を奉納し、無病息災を祈った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（重要無形民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/bsys/index"
+      }
+    ]
+  },
+  {
+    "id": "ed-juyo19-wakidenomiya-miyaza",
+    "slug": "juyo19-wakidenomiya-miyaza",
+    "name": "涌出宮の宮座行事",
+    "reading": "わきでのみやのみやざぎょうじ",
+    "summary": "京都府木津川市涌出宮に伝わる宮座行事。国の重要無形民俗文化財。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "宮座の座衆が神事と饗応を担い、村の祭祀を継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（重要無形民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/bsys/index"
+      }
+    ]
+  },
+  {
+    "id": "ed-juyo19-yoshida-matsuri-oneri",
+    "slug": "juyo19-yoshida-matsuri-oneri",
+    "name": "吉田祭のお練り行事",
+    "reading": "よしだまつりのおねりぎょうじ",
+    "summary": "愛媛県宇和島市吉田町の秋祭りのお練り行事。2025年に国の重要無形民俗文化財に指定された。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "11月",
+    "months": [
+      11
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 60,
+    "awarenessScore": 60,
+    "generationalScore": 55,
+    "trend": "flat",
+    "howItWasDone": "神輿や牛鬼、鹿の子などが町を練り歩き、豊作を祝った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（重要無形民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/bsys/index"
+      }
+    ]
+  },
+  {
+    "id": "ed-juyo19-yoron-bashofu",
+    "slug": "juyo19-yoron-bashofu",
+    "name": "与論島の芭蕉布製造技術",
+    "reading": "よろんじまのばしょうふせいぞうぎじゅつ",
+    "summary": "鹿児島県与論町に伝わる芭蕉布の製造技術。国の重要無形民俗文化財に指定されている民俗技術。",
+    "scope": "local",
+    "prefectures": [
+      "46"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "糸芭蕉の繊維を取り、糸にして織り上げて衣料とした。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（重要無形民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/bsys/index"
+      }
+    ]
   }
 ]

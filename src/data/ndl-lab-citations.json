@@ -821,6 +821,15 @@
       "publisherOrJournal": "東京文化財研究所 無形文化遺産総合データベース",
       "yearOrEra": "2026年刊",
       "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+    },
+    {
+      "type": "official_archive",
+      "title": "国指定文化財等データベース（重要無形民俗文化財）",
+      "author": "文化庁",
+      "publisherOrJournal": "文化庁",
+      "yearOrEra": "2026",
+      "url": "https://kunishitei.bunka.go.jp/bsys/index",
+      "isAutoCollected": true
     }
   ],
   "gujo-odori": [
@@ -831,6 +840,15 @@
       "publisherOrJournal": "東京文化財研究所 無形文化遺産総合データベース",
       "yearOrEra": "2026年刊",
       "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+    },
+    {
+      "type": "official_archive",
+      "title": "国指定文化財等データベース（重要無形民俗文化財）",
+      "author": "文化庁",
+      "publisherOrJournal": "文化庁",
+      "yearOrEra": "2026",
+      "url": "https://kunishitei.bunka.go.jp/bsys/index",
+      "isAutoCollected": true
     }
   ],
   "mizumi-dengaku": [
@@ -851,6 +869,15 @@
       "publisherOrJournal": "東京文化財研究所 無形文化遺産総合データベース",
       "yearOrEra": "2026年刊",
       "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+    },
+    {
+      "type": "official_archive",
+      "title": "国指定文化財等データベース（重要無形民俗文化財）",
+      "author": "文化庁",
+      "publisherOrJournal": "文化庁",
+      "yearOrEra": "2026",
+      "url": "https://kunishitei.bunka.go.jp/bsys/index",
+      "isAutoCollected": true
     }
   ],
   "tobunken12-27-6": [
@@ -981,6 +1008,17 @@
       "isAutoCollected": true,
       "author": "文化庁",
       "yearOrEra": "2026"
+    }
+  ],
+  "tobunken12-23-57": [
+    {
+      "type": "official_archive",
+      "title": "国指定文化財等データベース（重要無形民俗文化財）",
+      "author": "文化庁",
+      "publisherOrJournal": "文化庁",
+      "yearOrEra": "2026",
+      "url": "https://kunishitei.bunka.go.jp/bsys/index",
+      "isAutoCollected": true
     }
   ]
 }
