@@ -1467,5 +1467,44 @@
       "sourceTitle": "石川県「石川県文化財一覧（県指定）」",
       "sourceUrl": "https://www.pref.ishikawa.lg.jp/kyoiku/bunkazai/ichiran/kenichiran.html"
     }
+  ],
+  "tobunken9-24-314-2": [
+    {
+      "ti": -2102891188,
+      "headword": "唐人踊 附 大幟1流",
+      "place": "24",
+      "meaning": "三重県津市に伝わる「唐人踊 附 大幟1流」。三重県指定無形民俗文化財に指定されている。",
+      "categories": [
+        "府県指定無形民俗文化財"
+      ],
+      "sourceTitle": "三重県指定文化財一覧（補助）／三重県教育委員会告示等",
+      "sourceUrl": "https://ja.wikipedia.org/wiki/%E4%B8%89%E9%87%8C%E7%9C%8C%E6%8C%87%E5%AE%9A%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7"
+    }
+  ],
+  "tobunken12-27-78": [
+    {
+      "ti": -1688131104,
+      "headword": "貝塚の東盆踊り",
+      "place": "27",
+      "meaning": "大阪府貝塚市に伝わる「貝塚の東盆踊り」。大阪府指定無形民俗文化財に指定されている。",
+      "categories": [
+        "府県指定無形民俗文化財"
+      ],
+      "sourceTitle": "大阪府「府指定の文化財一覧 民俗文化財（無形民俗文化財）」",
+      "sourceUrl": "https://www.pref.osaka.lg.jp/o180150/bunkazaihogo/bunkazai/mukei.html"
+    }
+  ],
+  "tobunken9-29-47": [
+    {
+      "ti": -476280794,
+      "headword": "田原の祭文・祭文音頭・おかげ踊り",
+      "place": "29",
+      "meaning": "奈良県奈良市（田原地区）に伝わる「田原の祭文・祭文音頭・おかげ踊り」。奈良県指定無形民俗文化財に指定されている。",
+      "categories": [
+        "府県指定無形民俗文化財"
+      ],
+      "sourceTitle": "奈良県「県指定文化財一覧」（令和8年4月1日現在）",
+      "sourceUrl": "https://www.pref.nara.lg.jp/documents/6863/kenshiteiichiran20260401.pdf"
+    }
   ]
 }

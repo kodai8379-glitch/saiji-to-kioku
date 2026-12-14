@@ -2173,5 +2173,38 @@
       "url": "https://www.pref.ishikawa.lg.jp/kyoiku/bunkazai/ichiran/kenichiran.html",
       "isAutoCollected": true
     }
+  ],
+  "tobunken9-24-314-2": [
+    {
+      "type": "official_archive",
+      "title": "三重県指定文化財一覧（補助）／三重県教育委員会告示等",
+      "author": "三重県教育委員会ほか",
+      "publisherOrJournal": "三重県教育委員会ほか",
+      "yearOrEra": "2026",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E9%87%8C%E7%9C%8C%E6%8C%87%E5%AE%9A%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7",
+      "isAutoCollected": true
+    }
+  ],
+  "tobunken12-27-78": [
+    {
+      "type": "official_archive",
+      "title": "大阪府「府指定の文化財一覧 民俗文化財（無形民俗文化財）」",
+      "author": "大阪府教育庁文化財保護課",
+      "publisherOrJournal": "大阪府教育庁文化財保護課",
+      "yearOrEra": "2026",
+      "url": "https://www.pref.osaka.lg.jp/o180150/bunkazaihogo/bunkazai/mukei.html",
+      "isAutoCollected": true
+    }
+  ],
+  "tobunken9-29-47": [
+    {
+      "type": "official_archive",
+      "title": "奈良県「県指定文化財一覧」（令和8年4月1日現在）",
+      "author": "奈良県",
+      "publisherOrJournal": "奈良県",
+      "yearOrEra": "2026",
+      "url": "https://www.pref.nara.lg.jp/documents/6863/kenshiteiichiran20260401.pdf",
+      "isAutoCollected": true
+    }
   ]
 }
