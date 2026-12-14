@@ -1506,5 +1506,31 @@
       "sourceTitle": "奈良県「県指定文化財一覧」（令和8年4月1日現在）",
       "sourceUrl": "https://www.pref.nara.lg.jp/documents/6863/kenshiteiichiran20260401.pdf"
     }
+  ],
+  "nomonobonodori": [
+    {
+      "ti": -1593031821,
+      "headword": "野母盆踊、野母の盆踊",
+      "place": "42",
+      "meaning": "長崎県野母崎地区に伝わる「野母盆踊、野母の盆踊」。長崎県指定無形民俗文化財に指定されている。",
+      "categories": [
+        "県指定無形民俗文化財"
+      ],
+      "sourceTitle": "長崎県文化財データベース 県指定無形民俗文化財",
+      "sourceUrl": "https://www.pref.nagasaki.jp/bunkadb/index.php/view/31"
+    }
+  ],
+  "jyaodori": [
+    {
+      "ti": -1472471080,
+      "headword": "龍踊",
+      "place": "42",
+      "meaning": "長崎県長崎市諏訪町に伝わる「龍踊」。長崎県指定無形民俗文化財に指定されている。",
+      "categories": [
+        "県指定無形民俗文化財"
+      ],
+      "sourceTitle": "長崎県文化財データベース 県指定無形民俗文化財",
+      "sourceUrl": "https://www.pref.nagasaki.jp/bunkadb/index.php/view/117"
+    }
   ]
 }

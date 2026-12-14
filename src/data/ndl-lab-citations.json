@@ -2206,5 +2206,27 @@
       "url": "https://www.pref.nara.lg.jp/documents/6863/kenshiteiichiran20260401.pdf",
       "isAutoCollected": true
     }
+  ],
+  "nomonobonodori": [
+    {
+      "type": "official_archive",
+      "title": "長崎県文化財データベース 県指定無形民俗文化財",
+      "author": "長崎県",
+      "publisherOrJournal": "長崎県",
+      "yearOrEra": "2026",
+      "url": "https://www.pref.nagasaki.jp/bunkadb/index.php/view/31",
+      "isAutoCollected": true
+    }
+  ],
+  "jyaodori": [
+    {
+      "type": "official_archive",
+      "title": "長崎県文化財データベース 県指定無形民俗文化財",
+      "author": "長崎県",
+      "publisherOrJournal": "長崎県",
+      "yearOrEra": "2026",
+      "url": "https://www.pref.nagasaki.jp/bunkadb/index.php/view/117",
+      "isAutoCollected": true
+    }
   ]
 }
