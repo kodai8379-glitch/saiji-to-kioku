@@ -751,5 +751,15 @@
       "yearOrEra": "2026",
       "url": "https://www.tobunken.go.jp/ich/mukei_database/"
     }
+  ],
+  "hatsuka-shogatsu": [
+    {
+      "type": "official_archive",
+      "title": "愛媛県史 民俗 下",
+      "author": "愛媛県",
+      "publisherOrJournal": "えひめの記憶（愛媛県史 民俗 下）",
+      "yearOrEra": "1984年刊",
+      "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+    }
   ]
 }

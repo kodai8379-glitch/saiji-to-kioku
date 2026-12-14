@@ -19783,5 +19783,2900 @@
         "url": "https://www.tobunken.go.jp/ich/mukei_database/"
       }
     ]
+  },
+  {
+    "id": "ed-kotosubo",
+    "slug": "kotosubo",
+    "name": "コトスボ",
+    "reading": "ことすぼ",
+    "summary": "愛媛で事八日の頃に行われた、事の神を祀る行事の地方名。農作業の節目に神を迎え、一年の仕事始めを祝った。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "2月8日前後（事八日）",
+    "months": [
+      2
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 25,
+    "awarenessScore": 30,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "箕や供物を供えて事の神を祀り、仕事を休んで祝った。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-hina-arashi",
+    "slug": "hina-arashi",
+    "name": "雛あらし",
+    "reading": "ひなあらし",
+    "summary": "愛媛で雛節句の頃に女の子たちが集まって遊び祝う行事。雛人形を囲み、持ち寄った食べ物を分け合った。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "旧暦3月3日頃",
+    "months": [
+      4
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 35,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "近所の女児が集まり、雛飾りの前で飲食して遊んだ。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-kon-yama",
+    "slug": "kon-yama",
+    "name": "こんやま",
+    "reading": "こんやま",
+    "summary": "愛媛の農山村で伝えられた、山の神や農作業にまつわる春の行事の地方名。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "春（農繁期前）",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 25,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "集落で集まって飲食し、農作業の無事を祈った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-goryo-zekku",
+    "slug": "goryo-zekku",
+    "name": "御霊節供",
+    "reading": "ごりょうぜっく",
+    "summary": "端午の節供を御霊信仰と結びつけて呼ぶ愛媛の呼称。厄除けと子どもの成長を祈った。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "旧暦5月5日頃",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 25,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "菖蒲や蓬を用い、餅などを供えて祝った。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-ushi-no-sekku",
+    "slug": "ushi-no-sekku",
+    "name": "牛の節供",
+    "reading": "うしのせっく",
+    "summary": "農耕に欠かせない牛をねぎらい休ませる節供行事。牛の健康と豊作を祈った。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "旧暦5月頃",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 25,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "牛にごちそうを与え、農作業を休ませた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      },
+      {
+        "type": "classical_book",
+        "title": "土佐民間年中行事に関する調査",
+        "author": "高知県女子師範学校郷土室 編",
+        "publisherOrJournal": "高知県女子師範学校（NDL Lab PDM）",
+        "yearOrEra": "1936年刊",
+        "url": "https://dl.ndl.go.jp/pid/1463247/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-mugi-urashi",
+    "slug": "mugi-urashi",
+    "name": "麦うらし",
+    "reading": "むぎうらし",
+    "summary": "麦の収穫を祝う愛媛の農事行事。麦作の労をねぎらい、収穫に感謝した。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "麦の収穫期",
+    "months": [
+      6
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 20,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "麦で作った食べ物を供え、家族で祝った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-yakimochi-zekku",
+    "slug": "yakimochi-zekku",
+    "name": "焼餅節供",
+    "reading": "やきもちぜっく",
+    "summary": "焼き餅を作って祝う節供の地方名。季節の節目に餅を供え、家族の無事を祈った。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "旧暦5月頃",
+    "months": [
+      6
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 25,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "餅を焼いて神仏に供え、皆で分け合った。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      },
+      {
+        "type": "classical_book",
+        "title": "食物と心臓",
+        "author": "柳田国男 著",
+        "publisherOrJournal": "創元社（NDL Lab PDM）",
+        "yearOrEra": "1941年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453789/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-kakaa-no-ri-age",
+    "slug": "kakaa-no-ri-age",
+    "name": "嬶の利上げ",
+    "reading": "かかあのりあげ",
+    "summary": "田植えを終えた頃、主婦をねぎらって祝う愛媛の行事。女性の労苦への感謝を表した。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "田植え終了頃",
+    "months": [
+      6
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 25,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "主婦を休ませ、ごちそうでもてなした。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-hayari-shogatsu",
+    "slug": "hayari-shogatsu",
+    "name": "ハヤリ正月",
+    "reading": "はやりしょうがつ",
+    "summary": "夏に行われる正月めいた祝いの地方名。農作業の節目に餅などを供えて祝った。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "旧暦6月頃",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 20,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "餅をついて供え、家族で祝った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      },
+      {
+        "type": "classical_book",
+        "title": "歳時習俗語彙",
+        "author": "柳田国男 著",
+        "publisherOrJournal": "民間伝承の会（NDL Lab PDM）",
+        "yearOrEra": "1939年刊",
+        "url": "https://dl.ndl.go.jp/pid/1440930/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-owaiko",
+    "slug": "owaiko",
+    "name": "おおわいこ",
+    "reading": "おおわいこ",
+    "summary": "愛媛で盆の頃に行われた行事の地方名。祖先の霊を迎え、集落で祝った。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "盆の頃",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 20,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "供物を整え、皆で集まって飲食した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-toboshi-zome",
+    "slug": "toboshi-zome",
+    "name": "とぼしぞめ",
+    "reading": "とぼしぞめ",
+    "summary": "盆に灯をともして祖先の霊を迎える愛媛の行事。迎え火にあたる習俗。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "盆の頃",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 25,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "家の前や墓で火を焚き、霊を迎えた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      },
+      {
+        "type": "classical_book",
+        "title": "歳時習俗語彙",
+        "author": "柳田国男 著",
+        "publisherOrJournal": "民間伝承の会（NDL Lab PDM）",
+        "yearOrEra": "1939年刊",
+        "url": "https://dl.ndl.go.jp/pid/1440930/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-bon-saba",
+    "slug": "bon-saba",
+    "name": "盆さば",
+    "reading": "ぼんさば",
+    "summary": "盆の食膳に鯖を用いる愛媛の食習俗。盆のごちそうとして鯖料理が供された。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "盆の頃",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 25,
+    "awarenessScore": 30,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "鯖を調理して仏壇に供え、家族で食べた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-tanomo-san",
+    "slug": "tanomo-san",
+    "name": "たのもさん",
+    "reading": "たのもさん",
+    "summary": "八朔の頃に田の神へ豊作を祈り感謝する愛媛の行事。「頼母」の名で田の実りを祈った。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "旧暦8月1日頃",
+    "months": [
+      9
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "田に供物を供え、収穫の無事を祈った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-hassaku-zumo",
+    "slug": "hassaku-zumo",
+    "name": "八朔相撲",
+    "reading": "はっさくずもう",
+    "summary": "八朔に行われる奉納相撲。豊作祈願と集落の娯楽を兼ねた。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "旧暦8月1日頃",
+    "months": [
+      9
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 25,
+    "awarenessScore": 30,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "神社の境内で相撲を取り、勝敗を競った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-kuri-zekku",
+    "slug": "kuri-zekku",
+    "name": "栗節供",
+    "reading": "くりぜっく",
+    "summary": "重陽の節供に栗を用いる愛媛の呼称。栗ご飯などを供えて長寿を祈った。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "旧暦9月9日頃",
+    "months": [
+      9
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 25,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "栗を供え、家族で食べて祝った。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      },
+      {
+        "type": "classical_book",
+        "title": "歳時習俗語彙",
+        "author": "柳田国男 著",
+        "publisherOrJournal": "民間伝承の会（NDL Lab PDM）",
+        "yearOrEra": "1939年刊",
+        "url": "https://dl.ndl.go.jp/pid/1440930/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-mame-meigetsu",
+    "slug": "mame-meigetsu",
+    "name": "豆名月",
+    "reading": "まめめいげつ",
+    "summary": "十三夜の月見に豆を供える愛媛の呼称。収穫への感謝を込めて月を眺めた。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "旧暦9月13日頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 25,
+    "awarenessScore": 30,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "枝豆や栗を供えて月見をした。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-niwa-age",
+    "slug": "niwa-age",
+    "name": "庭あげ",
+    "reading": "にわあげ",
+    "summary": "稲の収穫・脱穀を終えた祝いの地方名。農作業の完了を家族で祝った。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "収穫終了頃",
+    "months": [
+      11
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 20,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "ごちそうを用意し、労をねぎらった。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-watagi",
+    "slug": "watagi",
+    "name": "綿着",
+    "reading": "わたぎ",
+    "summary": "冬に綿入りの着物を着始める節目の習俗。衣替えの儀礼として祝われた。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "冬の初め",
+    "months": [
+      12
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 20,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "綿入れを着て、季節の移り変わりを祝った。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-daishi-gayu",
+    "slug": "daishi-gayu",
+    "name": "大師粥",
+    "reading": "だいしがゆ",
+    "summary": "弘法大師にちなんで粥を供え食べる行事。お大師講の集まりと結びついた。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "12月頃",
+    "months": [
+      12
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 25,
+    "awarenessScore": 30,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "粥を炊いて供え、講の人々で分け合った。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-yoka-buki",
+    "slug": "yoka-buki",
+    "name": "八日吹き",
+    "reading": "ようかぶき",
+    "summary": "12月8日頃の風や天候にまつわる愛媛の言い伝え・行事。農事の目安とされた。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "12月8日頃",
+    "months": [
+      12
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 20,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "その日の天候を見て翌年の作柄を占った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      },
+      {
+        "type": "classical_book",
+        "title": "歳時習俗語彙",
+        "author": "柳田国男 著",
+        "publisherOrJournal": "民間伝承の会（NDL Lab PDM）",
+        "yearOrEra": "1939年刊",
+        "url": "https://dl.ndl.go.jp/pid/1440930/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-junigatsu-juninichi-mizu",
+    "slug": "junigatsu-juninichi-mizu",
+    "name": "十二月十二日水",
+    "reading": "じゅうにがつじゅうににちみず",
+    "summary": "12月12日に汲む水に霊験があるとする習俗。正月の若水に通じる水の信仰。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "12月12日",
+    "months": [
+      12
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 20,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "その日に水を汲んで保存し、正月に用いた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-mi-shogatsu",
+    "slug": "mi-shogatsu",
+    "name": "巳正月",
+    "reading": "みしょうがつ",
+    "summary": "巳の日に行う正月めいた祝いの地方名。蛇神信仰と結びついて伝えられた。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "旧暦12月頃",
+    "months": [
+      12
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 25,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "供物を整え、家族で祝った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      },
+      {
+        "type": "classical_book",
+        "title": "昨夢紀事",
+        "author": "中根雪江 著",
+        "publisherOrJournal": "日本史籍協会（NDL Lab PDM）",
+        "yearOrEra": "1922年刊",
+        "url": "https://dl.ndl.go.jp/pid/941487/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-hate-no-hatsuka",
+    "slug": "hate-no-hatsuka",
+    "name": "果ての二十日",
+    "reading": "はてのはつか",
+    "summary": "旧暦12月20日を年の果てとして祝う行事。正月準備の節目とされた。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "旧暦12月20日",
+    "months": [
+      12
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 30,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "餅などを供え、年越しの準備を始めた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-saiki-mukae",
+    "slug": "saiki-mukae",
+    "name": "幸木迎え",
+    "reading": "さいきむかえ",
+    "summary": "正月に山から幸木（さいき）を迎える行事。年神を迎えるための木を運んだ。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月準備期",
+    "months": [
+      12
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 25,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "山に入って木を切り、家に運んで飾った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-hashi-kezuri",
+    "slug": "hashi-kezuri",
+    "name": "箸けずり",
+    "reading": "はしけずり",
+    "summary": "正月用に箸を削って作る習俗。新しい箸で年神を迎える準備とした。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月準備期",
+    "months": [
+      12
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 25,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "家族分の箸を削り、正月の膳に用いた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-itadaki-san",
+    "slug": "itadaki-san",
+    "name": "いただきさん",
+    "reading": "いただきさん",
+    "summary": "正月に年神や歳徳神をいただく意の愛媛の呼称・行事。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 25,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "供物を高く供え、年神を迎えて祝った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-mochinashi-shogatsu",
+    "slug": "mochinashi-shogatsu",
+    "name": "餅なし正月",
+    "reading": "もちなししょうがつ",
+    "summary": "餅をつかずに迎える正月の習俗。地域の禁忌や生業と結びついて伝えられた。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 35,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "餅の代わりに別の食べ物で正月を祝った。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-shizome",
+    "slug": "shizome",
+    "name": "しぞめ",
+    "reading": "しぞめ",
+    "summary": "新春の仕事始めの儀礼。道具に感謝し、一年の仕事の無事を祈った。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月（仕事始め）",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 25,
+    "awarenessScore": 30,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "仕事道具を清め、形ばかりの作業をして祝った。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-naizome",
+    "slug": "naizome",
+    "name": "ないぞめ",
+    "reading": "ないぞめ",
+    "summary": "正月の仕事始めにまつわる愛媛の地方名の行事。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 20,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "道具を整え、初仕事の真似事をして祝った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      },
+      {
+        "type": "classical_book",
+        "title": "木曽民謡集",
+        "author": "信濃教育会木曽部会 編",
+        "publisherOrJournal": "信濃教育会木曽部会（NDL Lab PDM）",
+        "yearOrEra": "1936年刊",
+        "url": "https://dl.ndl.go.jp/pid/1451803/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-cho-iwai",
+    "slug": "cho-iwai",
+    "name": "帳祝い",
+    "reading": "ちょういわい",
+    "summary": "正月に帳面を新しくして祝う商家の習俗。商売繁盛を祈った。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 20,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "新しい帳面を開き、神仏に供えて祝った。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      },
+      {
+        "type": "classical_book",
+        "title": "若者制度の研究 : 若者条目を通じて見たる若者制度",
+        "author": "大日本聯合青年団 編",
+        "publisherOrJournal": "大日本聯合青年団（NDL Lab PDM）",
+        "yearOrEra": "1936年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453474/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-odama-iwai",
+    "slug": "odama-iwai",
+    "name": "大玉祝い",
+    "reading": "おおだまいわい",
+    "summary": "正月に大きな餅玉を用いて祝う愛媛の行事。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 20,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "大玉の餅を供え、家族で分け合った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-yama-no-kuchi-ake",
+    "slug": "yama-no-kuchi-ake",
+    "name": "山の口明け",
+    "reading": "やまのくちあけ",
+    "summary": "正月明けに山仕事を始める節目の行事。山の神に安全を祈った。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月明け",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 25,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "山の神に供物を供え、初入山した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      },
+      {
+        "type": "classical_book",
+        "title": "山村語彙",
+        "author": "柳田国男 編",
+        "publisherOrJournal": "大日本山林会（NDL Lab PDM）",
+        "yearOrEra": "1935年刊",
+        "url": "https://dl.ndl.go.jp/pid/1233492/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-fuku-wakashi",
+    "slug": "fuku-wakashi",
+    "name": "福わかし",
+    "reading": "ふくわかし",
+    "summary": "小正月の頃に福を招く意で行う愛媛の行事。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "小正月頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 20,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "粥や餅を供え、家族の無事を祈った。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-muika-doshi",
+    "slug": "muika-doshi",
+    "name": "六日歳",
+    "reading": "むいかどし",
+    "summary": "正月6日を年の節目として祝う行事。七草の前日にあたる。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月6日",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 25,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "供物を整え、家族で祝った。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-ekusashi",
+    "slug": "ekusashi",
+    "name": "えくさし",
+    "reading": "えくさし",
+    "summary": "小正月の頃に行われた愛媛の地方名の行事。豊作や無病を祈った。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "小正月頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 20,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "供物を用意し、集落で祝った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-gokutageshi",
+    "slug": "gokutageshi",
+    "name": "ごくたげし",
+    "reading": "ごくたげし",
+    "summary": "小正月の頃の愛媛の地方名行事。粥や餅にまつわる祝いとされる。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "小正月頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 20,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "粥を炊いて供え、皆で食べた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-namako-hiki",
+    "slug": "namako-hiki",
+    "name": "なまこひき",
+    "reading": "なまこひき",
+    "summary": "小正月の頃に行われた愛媛の地方名行事。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "小正月頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 20,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "集落で集まり、祝いの飲食をした。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-kaitsuri",
+    "slug": "kaitsuri",
+    "name": "かいつり",
+    "reading": "かいつり",
+    "summary": "小正月の頃の愛媛の地方名行事。豊作祈願と結びついた。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "小正月頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 20,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "供物を整え、家族や集落で祝った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      },
+      {
+        "type": "classical_book",
+        "title": "土佐民間年中行事に関する調査",
+        "author": "高知県女子師範学校郷土室 編",
+        "publisherOrJournal": "高知県女子師範学校（NDL Lab PDM）",
+        "yearOrEra": "1936年刊",
+        "url": "https://dl.ndl.go.jp/pid/1463247/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-oni-no-kongo",
+    "slug": "oni-no-kongo",
+    "name": "鬼の金剛",
+    "reading": "おにのこんごう",
+    "summary": "節分の頃に鬼を追い払う愛媛の行事・呼称。厄除けの意味を持つ。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "節分頃",
+    "months": [
+      2
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 25,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "豆まきや唱えごとで鬼を追った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      },
+      {
+        "type": "classical_book",
+        "title": "土佐民間年中行事に関する調査",
+        "author": "高知県女子師範学校郷土室 編",
+        "publisherOrJournal": "高知県女子師範学校（NDL Lab PDM）",
+        "yearOrEra": "1936年刊",
+        "url": "https://dl.ndl.go.jp/pid/1463247/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-masunuke",
+    "slug": "masunuke",
+    "name": "マスヌケ",
+    "reading": "ますぬけ",
+    "summary": "節分の頃に行われた愛媛の地方名行事。厄を抜け出す意とされる。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "節分頃",
+    "months": [
+      2
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 20,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "厄除けの所作をして祝った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-futsuka-kyu",
+    "slug": "futsuka-kyu",
+    "name": "二日灸",
+    "reading": "ふつかきゅう",
+    "summary": "旧暦2月2日頃に灸を据えると効くとする習俗。無病息災を祈った。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "旧暦2月2日頃",
+    "months": [
+      2
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 25,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "家族で灸を据え合い、健康を祈った。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      },
+      {
+        "type": "classical_book",
+        "title": "歳時習俗語彙",
+        "author": "柳田国男 編",
+        "publisherOrJournal": "民間伝承の会（NDL Lab PDM）",
+        "yearOrEra": "1939年刊",
+        "url": "https://dl.ndl.go.jp/pid/1875573/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-higan-yashinai",
+    "slug": "higan-yashinai",
+    "name": "彼岸養い",
+    "reading": "ひがんやしない",
+    "summary": "彼岸の頃に仏を供養し、ごちそうで養う意の行事。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "春の彼岸",
+    "months": [
+      3
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 25,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "仏壇に供物を供え、家族で食べた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-hassha-mairi",
+    "slug": "hassha-mairi",
+    "name": "八社参り",
+    "reading": "はっしゃまいり",
+    "summary": "正月に八つの神社を参拝する習俗。家内安全や豊作を祈って巡った。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 25,
+    "awarenessScore": 30,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "近隣の神社を順に巡って参拝した。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-mushi-kito",
+    "slug": "mushi-kito",
+    "name": "虫祈祷",
+    "reading": "むしきとう",
+    "summary": "稲の害虫除けを祈る行事。松明や鉦太鼓で虫を送り出した。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "夏（稲の生育期）",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 25,
+    "awarenessScore": 35,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "集落で列を組み、虫送りの祈祷を行った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      },
+      {
+        "type": "classical_book",
+        "title": "紀州史備要",
+        "author": "伊藤只人 著",
+        "publisherOrJournal": "撰書堂（NDL Lab PDM）",
+        "yearOrEra": "1931年刊",
+        "url": "https://dl.ndl.go.jp/pid/1918585/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-usu-naoshi",
+    "slug": "usu-naoshi",
+    "name": "臼直し",
+    "reading": "うすなおし",
+    "summary": "正月の餅つきに備えて臼を直す習俗。年越し準備の一つ。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "12月頃",
+    "months": [
+      12
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 20,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "臼を修理・清掃し、餅つきに備えた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-hatsu-inoko",
+    "slug": "hatsu-inoko",
+    "name": "初亥の子",
+    "reading": "はついのこ",
+    "summary": "生まれた子が初めて迎える亥の子を祝う人生儀礼。子の成長を祈った。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "lifecycle",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "旧暦10月の亥の日",
+    "months": [
+      11
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 25,
+    "awarenessScore": 30,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "亥の子餅などを供え、子を祝った。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      },
+      {
+        "type": "classical_book",
+        "title": "農と民俗学",
+        "author": "倉田一郎 著",
+        "publisherOrJournal": "六人社（NDL Lab PDM）",
+        "yearOrEra": "1944年刊",
+        "url": "https://dl.ndl.go.jp/pid/1460082/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-hiroi-oya",
+    "slug": "hiroi-oya",
+    "name": "拾い親",
+    "reading": "ひろいおや",
+    "summary": "子をいったん捨てて拾う形をとり、拾い親に育ててもらう習俗。厄除けの意味を持つ。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "lifecycle",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "出産時",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 25,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "子を拾う所作をして、仮の親子関係を結んだ。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-yakugo",
+    "slug": "yakugo",
+    "name": "厄子",
+    "reading": "やくご",
+    "summary": "親の厄年に生まれた子にまつわる習俗。厄を避けるための名付けや養子縁組が行われた。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "lifecycle",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "出産時",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 20,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "仮の親を立てたり名前に工夫をして厄を避けた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-himo-otoshi",
+    "slug": "himo-otoshi",
+    "name": "ヒモオトシ",
+    "reading": "ひもおとし",
+    "summary": "子どもの紐付き着物から大人用の帯に替える成人儀礼。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "lifecycle",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "数え15歳頃",
+    "months": [
+      4
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 30,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "紐を落として帯を締め、神社に参拝した。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      },
+      {
+        "type": "classical_book",
+        "title": "産育習俗語彙",
+        "author": "柳田国男 著",
+        "publisherOrJournal": "恩賜財団愛育会（NDL Lab PDM）",
+        "yearOrEra": "1935年刊",
+        "url": "https://dl.ndl.go.jp/pid/1462320/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-ubuge-oroshi",
+    "slug": "ubuge-oroshi",
+    "name": "産毛おろし",
+    "reading": "うぶげおろし",
+    "summary": "赤ん坊の産毛を剃り落とす儀礼。健やかな成長を祈った。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "lifecycle",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "生後間もなく",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 20,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "産毛を剃り、神仏に供えた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-saka-byobu",
+    "slug": "saka-byobu",
+    "name": "逆屏風",
+    "reading": "さかびょうぶ",
+    "summary": "死者の枕元に屏風を逆さに立てる葬送習俗。あの世との境を示した。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "lifecycle",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "葬送時",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 30,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "屏風を逆さに立て、死者を安置した。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-makura-meshi",
+    "slug": "makura-meshi",
+    "name": "枕飯",
+    "reading": "まくらめし",
+    "summary": "死者の枕元に供える飯。あの世への旅立ちの食事とされた。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "lifecycle",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "葬送時",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "茶碗に高く飯を盛り、箸を立てて供えた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      },
+      {
+        "type": "classical_book",
+        "title": "葬送習俗語彙",
+        "author": "柳田国男 著",
+        "publisherOrJournal": "民間伝承の会（NDL Lab PDM）",
+        "yearOrEra": "1937年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453622/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-wakare-meshi",
+    "slug": "wakare-meshi",
+    "name": "別れ飯",
+    "reading": "わかれめし",
+    "summary": "死者との別れに家族で食べる食事。最後の共食として供された。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "lifecycle",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "葬送時",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 25,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "死者の膳と並べて家族で食事した。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      },
+      {
+        "type": "classical_book",
+        "title": "葬送習俗語彙",
+        "author": "柳田国男 著",
+        "publisherOrJournal": "民間伝承の会（NDL Lab PDM）",
+        "yearOrEra": "1937年刊",
+        "url": "https://dl.ndl.go.jp/pid/1462883/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-tama-yobi",
+    "slug": "tama-yobi",
+    "name": "魂呼び",
+    "reading": "たまよび",
+    "summary": "死にゆく人の魂を呼び戻そうとする習俗。名を呼んで蘇生を願った。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "lifecycle",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "臨終時",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 35,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "屋根や井戸に向かって名を呼んだ。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-toya-no-matsuri",
+    "slug": "toya-no-matsuri",
+    "name": "トウヤの祭り",
+    "reading": "とうやのまつり",
+    "summary": "愛媛の神社の頭屋（当屋）制度による祭り。氏子が交替で祭りの世話役を務めた。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "faith",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "秋祭りの頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 40,
+    "generationalScore": 35,
+    "trend": "down",
+    "howItWasDone": "当屋の家が神饌や接待を担い、祭りを運営した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 上",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1983",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-warei-shinko",
+    "slug": "warei-shinko",
+    "name": "和霊信仰",
+    "reading": "われいしんこう",
+    "summary": "宇和島を中心に広まった和霊神への信仰。祟りを鎮め、安寧を祈る御霊信仰の一形態。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "faith",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "7月頃（和霊大祭）",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "和霊神社",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%92%8C%E9%9C%8A%E7%A5%9E%E7%A4%BE",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "和霊神社に参拝し、大祭で神輿が渡御した。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Warei_Jinja_Haiden.jpg/330px-Warei_Jinja_Haiden.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "愛媛県宇和島市和霊町に鎮座する神社",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E5%92%8C%E9%9C%8A%E7%A5%9E%E7%A4%BE"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 5203,
+      "monthlyViews": [
+        681,
+        416,
+        357,
+        351,
+        356,
+        305,
+        526,
+        508,
+        424,
+        393,
+        445,
+        441
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 上",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1983",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-osettai",
+    "slug": "osettai",
+    "name": "お接待",
+    "reading": "おせったい",
+    "summary": "四国遍路の巡礼者に地元住民が飲食や金品を施す習俗。功徳を積む行為とされた。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "faith",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "遍路シーズン",
+    "months": [
+      4
+    ],
+    "wikipediaTitle": "お接待",
+    "practiceScore": 55,
+    "awarenessScore": 65,
+    "generationalScore": 55,
+    "trend": "flat",
+    "howItWasDone": "遍路に茶や食べ物、宿を無償で提供した。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      },
+      {
+        "type": "academic_paper",
+        "title": "四国遍路道の善根宿における住空間構成と利用実態に関する研究",
+        "publisherOrJournal": "日本インテリア学会 論文報告集",
+        "yearOrEra": "2018年",
+        "url": "https://www.jstage.jst.go.jp/article/jasis/28/0/28_15/_article/-char/ja/",
+        "doi": "10.50981/jasis.28.0_15",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-mini-shikoku-reijo",
+    "slug": "mini-shikoku-reijo",
+    "name": "ミニ四国霊場",
+    "reading": "みにしこくれいじょう",
+    "summary": "四国八十八ヶ所を縮小して写した霊場を巡る習俗。地元で遍路の功徳を得た。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "通年",
+    "months": [
+      4
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "小さな札所を順に巡って参拝した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-nanakasho-mairi",
+    "slug": "nanakasho-mairi",
+    "name": "七か所参り",
+    "reading": "ななかしょまいり",
+    "summary": "近隣の七つの霊場を巡拝する習俗。遍路信仰の地域的形態。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "通年",
+    "months": [
+      4
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 45,
+    "generationalScore": 35,
+    "trend": "down",
+    "howItWasDone": "七か所の寺社を巡って参拝した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-saka-mukae",
+    "slug": "saka-mukae",
+    "name": "坂迎え",
+    "reading": "さかむかえ",
+    "summary": "石鎚山への登拝者を坂の下で迎える習俗。山岳信仰と結びついた。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "石鎚山お山開き頃",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "登拝者を出迎え、接待した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-oyama-odori",
+    "slug": "oyama-odori",
+    "name": "お山踊り",
+    "reading": "おやまおどり",
+    "summary": "石鎚信仰にまつわる踊り。登拝の無事や豊作を祈って踊られた。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "石鎚山お山開き頃",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 25,
+    "awarenessScore": 35,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "集落で集まって踊りを奉納した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-zenkon-yado",
+    "slug": "zenkon-yado",
+    "name": "善根宿",
+    "reading": "ぜんこんやど",
+    "summary": "遍路を無償で泊める宿の習俗。お接待の一形態として功徳とされた。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "faith",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "遍路シーズン",
+    "months": [
+      4
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 45,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "巡礼者に寝床と食事を無償で提供した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      },
+      {
+        "type": "academic_paper",
+        "title": "四国遍路道の善根宿における住空間構成と利用実態に関する研究",
+        "publisherOrJournal": "日本インテリア学会 論文報告集",
+        "yearOrEra": "2018年",
+        "url": "https://www.jstage.jst.go.jp/article/jasis/28/0/28_15/_article/-char/ja/",
+        "doi": "10.50981/jasis.28.0_15",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-osuna-fumi",
+    "slug": "osuna-fumi",
+    "name": "お砂踏み",
+    "reading": "おすなふみ",
+    "summary": "霊場の砂を踏んで巡拝の功徳を得る習俗。遠方の霊場を写して行われた。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "通年",
+    "months": [
+      4
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "各札所の砂を並べ、踏んで参拝した。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
+  },
+  {
+    "id": "ed-ishizuchi-ko",
+    "slug": "ishizuchi-ko",
+    "name": "石鎚講",
+    "reading": "いしづちこう",
+    "summary": "石鎚山を信仰する講集団。代参や登拝を行い、信仰を維持した。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "石鎚山お山開き頃",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "講員が集まり、代表が登拝して札を持ち帰った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県史 民俗 下",
+        "author": "愛媛県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1984",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
+      }
+    ]
   }
 ]
