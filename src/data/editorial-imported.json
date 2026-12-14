@@ -461827,5 +461827,569 @@
         "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=250"
       }
     ]
+  },
+  {
+    "id": "ed-prefdes22-01-9c1ce6e3df",
+    "slug": "prefdes22-01-9c1ce6e3df",
+    "name": "江差沖揚音頭",
+    "reading": "えさしおきあげおんど",
+    "summary": "北海道江差町に伝わる「江差沖揚音頭」。道指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "01"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "北海道指定の文化財一覧",
+        "author": "北海道教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "http://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/bun-hogo-do-sitei.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes22-01-8a4c6dfb23",
+    "slug": "prefdes22-01-8a4c6dfb23",
+    "name": "松前祇園ばやし",
+    "reading": "まつまえぎおんばやし",
+    "summary": "北海道松前町に伝わる「松前祇園ばやし」。道指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "01"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "北海道指定の文化財一覧",
+        "author": "北海道教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "http://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/bun-hogo-do-sitei.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes22-01-223dfd1f7b",
+    "slug": "prefdes22-01-223dfd1f7b",
+    "name": "江差追分",
+    "reading": "えさしおいわけ",
+    "summary": "北海道江差町に伝わる「江差追分」。道指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "01"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "北海道指定の文化財一覧",
+        "author": "北海道教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "http://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/bun-hogo-do-sitei.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes22-01-228fdc291a",
+    "slug": "prefdes22-01-228fdc291a",
+    "name": "江差三下り",
+    "reading": "えさしさんさがり",
+    "summary": "北海道江差町に伝わる「江差三下り」。道指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "01"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "北海道指定の文化財一覧",
+        "author": "北海道教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "http://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/bun-hogo-do-sitei.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes22-01-b8fb306e0a",
+    "slug": "prefdes22-01-b8fb306e0a",
+    "name": "江差餅つき囃子",
+    "reading": "えさしもちつきばやし",
+    "summary": "北海道江差町に伝わる「江差餅つき囃子」。道指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "01"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "北海道指定の文化財一覧",
+        "author": "北海道教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "http://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/bun-hogo-do-sitei.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes22-01-eaa8cb134f",
+    "slug": "prefdes22-01-eaa8cb134f",
+    "name": "佐女川神社寒中みそぎ神事",
+    "reading": "さめがわじんじゃかんちゅうみそぎしんじ",
+    "summary": "北海道木古内町に伝わる「佐女川神社寒中みそぎ神事」。道指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "01"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "北海道指定の文化財一覧",
+        "author": "北海道教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "http://www.dokyoi.pref.hokkaido.lg.jp/hk/bnh/bun-hogo-do-sitei.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes22-03-f4aeb376ce",
+    "slug": "prefdes22-03-f4aeb376ce",
+    "name": "鹿踊り（岩手県）",
+    "reading": "ししおどり",
+    "summary": "岩手県奥州市に伝わる「鹿踊り」。県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "03"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "岩手県文化財保存活用大綱（添付資料）県指定文化財一覧",
+        "author": "岩手県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/094/535/02kaigisiryo.pdf"
+      },
+      {
+        "type": "classical_book",
+        "title": "気仙沼地方童謡・民謡集",
+        "author": "気仙沼郷土文化研究会 編",
+        "publisherOrJournal": "気仙沼郷土文化研究会（NDL Lab PDM）",
+        "yearOrEra": "1936年刊",
+        "url": "https://dl.ndl.go.jp/pid/1462016/1/1",
+        "isAutoCollected": true
+      },
+      {
+        "type": "academic_paper",
+        "title": "123高C01 八つ鹿踊りの鹿面に関する一考察 : 愛媛県城川町の八つ鹿踊りを事例として",
+        "publisherOrJournal": "日本体育学会大会号",
+        "yearOrEra": "1993年",
+        "url": "https://www.jstage.jst.go.jp/article/jspeconf/44B/0/44B_863/_article/-char/ja/",
+        "doi": "10.20693/jspeconf.44B.0_863",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes22-03-1eb1f93872",
+    "slug": "prefdes22-03-1eb1f93872",
+    "name": "南日詰大神楽",
+    "reading": "みなみひづめおおかぐら",
+    "summary": "岩手県紫波町に伝わる「南日詰大神楽」。県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "03"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "岩手県文化財保存活用大綱（添付資料）県指定文化財一覧",
+        "author": "岩手県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/094/535/02kaigisiryo.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes22-03-12de62f428",
+    "slug": "prefdes22-03-12de62f428",
+    "name": "盛町五年祭",
+    "reading": "さかりちょうごねんさい",
+    "summary": "岩手県大船渡市に伝わる「盛町五年祭」。県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "03"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "岩手県文化財保存活用大綱（添付資料）県指定文化財一覧",
+        "author": "岩手県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/094/535/02kaigisiryo.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes22-03-ff42a2cb98",
+    "slug": "prefdes22-03-ff42a2cb98",
+    "name": "日高火防祭",
+    "reading": "ひたかひぶせまつり",
+    "summary": "岩手県奥州市に伝わる「日高火防祭」。県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "03"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "岩手県文化財保存活用大綱（添付資料）県指定文化財一覧",
+        "author": "岩手県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/094/535/02kaigisiryo.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes22-03-96a1df3945",
+    "slug": "prefdes22-03-96a1df3945",
+    "name": "盛岡八幡宮祭りの山車行事",
+    "reading": "もりおかはちまんぐうまつりのだしぎょうじ",
+    "summary": "岩手県盛岡市に伝わる「盛岡八幡宮祭りの山車行事」。県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "03"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "岩手県文化財保存活用大綱（添付資料）県指定文化財一覧",
+        "author": "岩手県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/094/535/02kaigisiryo.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes22-03-6ddc70520f",
+    "slug": "prefdes22-03-6ddc70520f",
+    "name": "山田の神幸行事",
+    "reading": "やまだのしんこうぎょうじ",
+    "summary": "岩手県山田町に伝わる「山田の神幸行事」。県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "03"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "岩手県文化財保存活用大綱（添付資料）県指定文化財一覧",
+        "author": "岩手県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/094/535/02kaigisiryo.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes22-03-4f88a215d9",
+    "slug": "prefdes22-03-4f88a215d9",
+    "name": "大迫あんどんまつり",
+    "reading": "おおはさまあんどんまつり",
+    "summary": "岩手県花巻市に伝わる「大迫あんどんまつり」。県指定無形民俗文化財への指定答申・指定報道を確認したが、指定告示は公式ページで未確認。",
+    "scope": "local",
+    "prefectures": [
+      "03"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "岩手県文化財保存活用大綱（添付資料）県指定文化財一覧",
+        "author": "岩手県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/094/535/02kaigisiryo.pdf"
+      }
+    ]
   }
 ]
