@@ -458836,5 +458836,2996 @@
         "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/kagoshima.html"
       }
     ]
+  },
+  {
+    "id": "ed-kyotopref21-1",
+    "slug": "kyotopref21-1",
+    "name": "棚倉の居籠祭",
+    "reading": "棚倉の居籠祭",
+    "summary": "京都府木津川市に伝わる京都府指定無形民俗文化財「棚倉の居籠祭」（昭和58年4月15日付け府指定）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和58年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=304"
+      },
+      {
+        "type": "classical_book",
+        "title": "日本民俗学辞典",
+        "author": "中山太郎 編",
+        "publisherOrJournal": "昭和書房（NDL Lab PDM）",
+        "yearOrEra": "1935年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453354/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-6",
+    "slug": "kyotopref21-6",
+    "name": "樫原の田楽",
+    "reading": "樫原の田楽",
+    "summary": "京都府南丹市に伝わる京都府登録無形民俗文化財「樫原の田楽」（昭和58年4月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和58年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=304"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-7",
+    "slug": "kyotopref21-7",
+    "name": "犬甘野の御田",
+    "reading": "犬甘野の御田",
+    "summary": "京都府亀岡市に伝わる京都府登録無形民俗文化財「犬甘野の御田」（昭和58年4月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和58年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=304"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-8",
+    "slug": "kyotopref21-8",
+    "name": "天座の田楽",
+    "reading": "天座の田楽",
+    "summary": "京都府福知山市に伝わる京都府登録無形民俗文化財「天座の田楽」（昭和58年4月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和58年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=304"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-9",
+    "slug": "kyotopref21-9",
+    "name": "野条の紫宸殿田楽",
+    "reading": "野条の紫宸殿田楽",
+    "summary": "京都府福知山市に伝わる京都府登録無形民俗文化財「野条の紫宸殿田楽」（昭和58年4月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和58年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=304"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-10",
+    "slug": "kyotopref21-10",
+    "name": "大身のヤンゴ踊",
+    "reading": "大身のヤンゴ踊",
+    "summary": "京都府福知山市に伝わる京都府登録無形民俗文化財「大身のヤンゴ踊」（昭和58年4月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和58年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=304"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-11",
+    "slug": "kyotopref21-11",
+    "name": "市野々の菖蒲田植",
+    "reading": "市野々の菖蒲田植",
+    "summary": "京都府京丹後市に伝わる京都府登録無形民俗文化財「市野々の菖蒲田植」（昭和58年4月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和58年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=304"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-12",
+    "slug": "kyotopref21-12",
+    "name": "相楽の御田と正月行事",
+    "reading": "相楽の御田と正月行事",
+    "summary": "京都府木津川市に伝わる京都府指定無形民俗文化財「相楽の御田と正月行事」（昭和59年4月14日付け府指定）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和59年4月14日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=302"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-13",
+    "slug": "kyotopref21-13",
+    "name": "祝園の居籠祭",
+    "reading": "祝園の居籠祭",
+    "summary": "京都府精華町に伝わる京都府指定無形民俗文化財「祝園の居籠祭」（昭和59年4月14日付け府指定）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和59年4月14日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=302"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-14",
+    "slug": "kyotopref21-14",
+    "name": "田山花踊",
+    "reading": "田山花踊",
+    "summary": "京都府南山城村に伝わる京都府指定無形民俗文化財「田山花踊」（昭和59年4月14日付け府指定）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和59年4月14日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=302"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-18",
+    "slug": "kyotopref21-18",
+    "name": "岩船のおかげ踊",
+    "reading": "岩船のおかげ踊",
+    "summary": "京都府木津川市に伝わる京都府登録無形民俗文化財「岩船のおかげ踊」（昭和59年4月14日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和59年4月14日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=302"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-20",
+    "slug": "kyotopref21-20",
+    "name": "於与岐八幡宮の祭礼芸能",
+    "reading": "於与岐八幡宮の祭礼芸能",
+    "summary": "京都府綾部市に伝わる京都府登録無形民俗文化財「於与岐八幡宮の祭礼芸能」（昭和59年4月14日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和59年4月14日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=302"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-21",
+    "slug": "kyotopref21-21",
+    "name": "河辺八幡神社の祭礼芸能",
+    "reading": "河辺八幡神社の祭礼芸能",
+    "summary": "京都府舞鶴市に伝わる京都府登録無形民俗文化財「河辺八幡神社の祭礼芸能」（昭和59年4月14日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和59年4月14日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=302"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-23",
+    "slug": "kyotopref21-23",
+    "name": "鶏冠井題目踊",
+    "reading": "鶏冠井題目踊",
+    "summary": "京都府向日市に伝わる京都府指定無形民俗文化財「鶏冠井題目踊」（昭和60年5月15日付け府指定）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和60年5月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=300"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-24",
+    "slug": "kyotopref21-24",
+    "name": "西光寺六斎念仏",
+    "reading": "西光寺六斎念仏",
+    "summary": "京都府南丹市に伝わる京都府指定無形民俗文化財「西光寺六斎念仏」（昭和60年5月15日付け府指定）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和60年5月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=300"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-26",
+    "slug": "kyotopref21-26",
+    "name": "籠神社の祭礼芸能",
+    "reading": "籠神社の祭礼芸能",
+    "summary": "京都府宮津市に伝わる京都府指定無形民俗文化財「籠神社の祭礼芸能」（昭和60年5月15日付け府指定）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和60年5月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=300"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-27",
+    "slug": "kyotopref21-27",
+    "name": "宇良神社祭礼芸能",
+    "reading": "宇良神社祭礼芸能",
+    "summary": "京都府伊根町に伝わる京都府指定無形民俗文化財「宇良神社祭礼芸能」（昭和60年5月15日付け府指定）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和60年5月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=300"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-28",
+    "slug": "kyotopref21-28",
+    "name": "菅野の神楽",
+    "reading": "菅野の神楽",
+    "summary": "京都府伊根町に伝わる京都府指定無形民俗文化財「菅野の神楽」（昭和60年5月15日付け府指定）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和60年5月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=300"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-29",
+    "slug": "kyotopref21-29",
+    "name": "上狛の精霊踊",
+    "reading": "上狛の精霊踊",
+    "summary": "京都府木津川市に伝わる京都府登録無形民俗文化財「上狛の精霊踊」（昭和60年5月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和60年5月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=300"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-30",
+    "slug": "kyotopref21-30",
+    "name": "西教寺六斎念仏",
+    "reading": "西教寺六斎念仏",
+    "summary": "京都府木津川市に伝わる京都府登録無形民俗文化財「西教寺六斎念仏」（昭和60年5月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和60年5月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=300"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-31",
+    "slug": "kyotopref21-31",
+    "name": "仏生寺六斎念仏",
+    "reading": "仏生寺六斎念仏",
+    "summary": "京都府木津川市に伝わる京都府登録無形民俗文化財「仏生寺六斎念仏」（昭和60年5月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和60年5月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=300"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-32",
+    "slug": "kyotopref21-32",
+    "name": "島万神社の太刀振・太鼓踊",
+    "reading": "島万神社の太刀振・太鼓踊",
+    "summary": "京都府綾部市に伝わる京都府登録無形民俗文化財「島万神社の太刀振・太鼓踊」（昭和60年5月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和60年5月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=300"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-34",
+    "slug": "kyotopref21-34",
+    "name": "八坂神社祭礼船屋台行事",
+    "reading": "八坂神社祭礼船屋台行事",
+    "summary": "京都府伊根町に伝わる京都府登録無形民俗文化財「八坂神社祭礼船屋台行事」（昭和61年4月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和61年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=298"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-35",
+    "slug": "kyotopref21-35",
+    "name": "牧の練込太鼓",
+    "reading": "牧の練込太鼓",
+    "summary": "京都府福知山市に伝わる京都府登録無形民俗文化財「牧の練込太鼓」（昭和61年4月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和61年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=298"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-36",
+    "slug": "kyotopref21-36",
+    "name": "五箇の三番叟",
+    "reading": "五箇の三番叟",
+    "summary": "京都府京丹後市に伝わる京都府登録無形民俗文化財「五箇の三番叟」（昭和61年4月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和61年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=298"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-37",
+    "slug": "kyotopref21-37",
+    "name": "周枳の三番叟、笹ばやし、神楽",
+    "reading": "周枳の三番叟、笹ばやし、神楽",
+    "summary": "京都府京丹後市に伝わる京都府登録無形民俗文化財「周枳の三番叟、笹ばやし、神楽」（昭和61年4月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和61年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=298"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-38",
+    "slug": "kyotopref21-38",
+    "name": "甲坂の三番叟",
+    "reading": "甲坂の三番叟",
+    "summary": "京都府京丹後市に伝わる京都府登録無形民俗文化財「甲坂の三番叟」（昭和61年4月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和61年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=298"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-39",
+    "slug": "kyotopref21-39",
+    "name": "栃谷の三番叟",
+    "reading": "栃谷の三番叟",
+    "summary": "京都府京丹後市に伝わる京都府登録無形民俗文化財「栃谷の三番叟」（昭和61年4月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和61年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=298"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-41",
+    "slug": "kyotopref21-41",
+    "name": "質美の曳山行事",
+    "reading": "質美の曳山行事",
+    "summary": "京都府京丹波町に伝わる京都府登録無形民俗文化財「質美の曳山行事」（昭和62年4月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和62年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=296"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-42",
+    "slug": "kyotopref21-42",
+    "name": "城屋の揚松明",
+    "reading": "城屋の揚松明",
+    "summary": "京都府舞鶴市に伝わる京都府登録無形民俗文化財「城屋の揚松明」（昭和62年4月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和62年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=296"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-43",
+    "slug": "kyotopref21-43",
+    "name": "小橋の精霊船行事",
+    "reading": "小橋の精霊船行事",
+    "summary": "京都府舞鶴市に伝わる京都府登録無形民俗文化財「小橋の精霊船行事」（昭和62年4月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和62年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=296"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-44",
+    "slug": "kyotopref21-44",
+    "name": "後野の屋台行事",
+    "reading": "後野の屋台行事",
+    "summary": "京都府与謝野町に伝わる京都府登録無形民俗文化財「後野の屋台行事」（昭和62年4月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和62年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=296"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-45",
+    "slug": "kyotopref21-45",
+    "name": "三河内の曳山行事",
+    "reading": "三河内の曳山行事",
+    "summary": "京都府与謝野町に伝わる京都府登録無形民俗文化財「三河内の曳山行事」（昭和62年4月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和62年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=296"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-46",
+    "slug": "kyotopref21-46",
+    "name": "銭司の獅子舞・田楽・相撲",
+    "reading": "銭司の獅子舞・田楽・相撲",
+    "summary": "京都府木津川市に伝わる京都府登録無形民俗文化財「銭司の獅子舞・田楽・相撲」（昭和62年4月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和62年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=296"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-47",
+    "slug": "kyotopref21-47",
+    "name": "阿須々岐神社の祭礼芸能",
+    "reading": "阿須々岐神社の祭礼芸能",
+    "summary": "京都府綾部市に伝わる京都府登録無形民俗文化財「阿須々岐神社の祭礼芸能」（昭和62年4月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和62年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=296"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-48",
+    "slug": "kyotopref21-48",
+    "name": "神崎の扇踊",
+    "reading": "神崎の扇踊",
+    "summary": "京都府舞鶴市に伝わる京都府登録無形民俗文化財「神崎の扇踊」（昭和62年4月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和62年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=296"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-49",
+    "slug": "kyotopref21-49",
+    "name": "宇治田原三社祭の舞物",
+    "reading": "宇治田原三社祭の舞物",
+    "summary": "京都府宇治田原町に伝わる京都府登録無形民俗文化財「宇治田原三社祭の舞物」（昭和63年4月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和63年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=294"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-50",
+    "slug": "kyotopref21-50",
+    "name": "盛郷の上げ松",
+    "reading": "盛郷の上げ松",
+    "summary": "京都府南丹市に伝わる京都府登録無形民俗文化財「盛郷の上げ松」（昭和63年4月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和63年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=294"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-51",
+    "slug": "kyotopref21-51",
+    "name": "殿の上げ松",
+    "reading": "殿の上げ松",
+    "summary": "京都府南丹市に伝わる京都府登録無形民俗文化財「殿の上げ松」（昭和63年4月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和63年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=294"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-52",
+    "slug": "kyotopref21-52",
+    "name": "川合の上げ松",
+    "reading": "川合の上げ松",
+    "summary": "京都府南丹市に伝わる京都府登録無形民俗文化財「川合の上げ松」（昭和63年4月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和63年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=294"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-53",
+    "slug": "kyotopref21-53",
+    "name": "亀島の精霊船行事",
+    "reading": "亀島の精霊船行事",
+    "summary": "京都府伊根町に伝わる京都府登録無形民俗文化財「亀島の精霊船行事」（昭和63年4月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和63年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=294"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-54",
+    "slug": "kyotopref21-54",
+    "name": "宇良神社延年祭",
+    "reading": "宇良神社延年祭",
+    "summary": "京都府伊根町に伝わる京都府登録無形民俗文化財「宇良神社延年祭」（昭和63年4月15日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（昭和63年4月15日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=294"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-55",
+    "slug": "kyotopref21-55",
+    "name": "東吉原の振物",
+    "reading": "東吉原の振物",
+    "summary": "京都府舞鶴市に伝わる京都府登録無形民俗文化財「東吉原の振物」（平成元年4月14日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成元年4月14日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=292"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-56",
+    "slug": "kyotopref21-56",
+    "name": "芦生の松上げ",
+    "reading": "芦生の松上げ",
+    "summary": "京都府南丹市に伝わる京都府登録無形民俗文化財「芦生の松上げ」（平成元年4月14日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成元年4月14日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=292"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-57",
+    "slug": "kyotopref21-57",
+    "name": "吉原の万灯籠",
+    "reading": "吉原の万灯籠",
+    "summary": "京都府舞鶴市に伝わる京都府登録無形民俗文化財「吉原の万灯籠」（平成元年4月14日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成元年4月14日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=292"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-58",
+    "slug": "kyotopref21-58",
+    "name": "蒲入の精霊船行事",
+    "reading": "蒲入の精霊船行事",
+    "summary": "京都府伊根町に伝わる京都府登録無形民俗文化財「蒲入の精霊船行事」（平成元年4月14日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成元年4月14日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=292"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-59",
+    "slug": "kyotopref21-59",
+    "name": "河梨の十二灯",
+    "reading": "河梨の十二灯",
+    "summary": "京都府京丹後市に伝わる京都府登録無形民俗文化財「河梨の十二灯」（平成元年4月14日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成元年4月14日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=292"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-62",
+    "slug": "kyotopref21-62",
+    "name": "和束のおかげ踊",
+    "reading": "和束のおかげ踊",
+    "summary": "京都府和束町に伝わる京都府登録無形民俗文化財「和束のおかげ踊」（平成2年4月17日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成2年4月17日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=290"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-63",
+    "slug": "kyotopref21-63",
+    "name": "平八幡神社祭の振物・神楽・三番叟",
+    "reading": "平八幡神社祭の振物・神楽・三番叟",
+    "summary": "京都府舞鶴市に伝わる京都府登録無形民俗文化財「平八幡神社祭の振物・神楽・三番叟」（平成2年4月17日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成2年4月17日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=290"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-64",
+    "slug": "kyotopref21-64",
+    "name": "木積神社祭の神楽・太刀振・笹ばやし",
+    "reading": "木積神社祭の神楽・太刀振・笹ばやし",
+    "summary": "京都府与謝野町に伝わる京都府登録無形民俗文化財「木積神社祭の神楽・太刀振・笹ばやし」（平成2年4月17日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成2年4月17日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=290"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-67",
+    "slug": "kyotopref21-67",
+    "name": "丹後の藤織り",
+    "reading": "丹後の藤織り",
+    "summary": "京都府与謝野町に伝わる京都府指定無形民俗文化財「丹後の藤織り」（平成3年4月19日付け府指定）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成3年4月19日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=288"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-68",
+    "slug": "kyotopref21-68",
+    "name": "田歌の神楽",
+    "reading": "田歌の神楽",
+    "summary": "京都府南丹市に伝わる京都府登録無形民俗文化財「田歌の神楽」（平成3年4月19日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成3年4月19日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=288"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-69",
+    "slug": "kyotopref21-69",
+    "name": "諏訪神社の祭礼芸能",
+    "reading": "諏訪神社の祭礼芸能",
+    "summary": "京都府南丹市に伝わる京都府登録無形民俗文化財「諏訪神社の祭礼芸能」（平成3年4月19日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成3年4月19日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=288"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-70",
+    "slug": "kyotopref21-70",
+    "name": "河辺八幡神社祭の振物・神楽・三番叟",
+    "reading": "河辺八幡神社祭の振物・神楽・三番叟",
+    "summary": "京都府舞鶴市に伝わる京都府登録無形民俗文化財「河辺八幡神社祭の振物・神楽・三番叟」（平成3年4月19日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成3年4月19日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=288"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-71",
+    "slug": "kyotopref21-71",
+    "name": "上宮津祭の神楽・太刀振・奴",
+    "reading": "上宮津祭の神楽・太刀振・奴",
+    "summary": "京都府宮津市に伝わる京都府登録無形民俗文化財「上宮津祭の神楽・太刀振・奴」（平成4年4月14日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成4年4月14日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=286"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-72",
+    "slug": "kyotopref21-72",
+    "name": "竹野のテンキテンキ",
+    "reading": "竹野のテンキテンキ",
+    "summary": "京都府京丹後市に伝わる京都府登録無形民俗文化財「竹野のテンキテンキ」（平成4年4月14日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成4年4月14日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=286"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-73",
+    "slug": "kyotopref21-73",
+    "name": "蒲江の振物・踊り太鼓",
+    "reading": "蒲江の振物・踊り太鼓",
+    "summary": "京都府舞鶴市に伝わる京都府登録無形民俗文化財「蒲江の振物・踊り太鼓」（平成5年4月9日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成5年4月9日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=284"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-74",
+    "slug": "kyotopref21-74",
+    "name": "大島の神楽・太刀振・踊",
+    "reading": "大島の神楽・太刀振・踊",
+    "summary": "京都府宮津市に伝わる京都府登録無形民俗文化財「大島の神楽・太刀振・踊」（平成5年4月9日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成5年4月9日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=284"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-75",
+    "slug": "kyotopref21-75",
+    "name": "新井の太刀振・花踊",
+    "reading": "新井の太刀振・花踊",
+    "summary": "京都府伊根町に伝わる京都府登録無形民俗文化財「新井の太刀振・花踊」（平成6年2月18日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成6年2月18日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=282"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-76",
+    "slug": "kyotopref21-76",
+    "name": "遠下のちいらい踊",
+    "reading": "遠下のちいらい踊",
+    "summary": "京都府京丹後市に伝わる京都府登録無形民俗文化財「遠下のちいらい踊」（平成6年2月18日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成6年2月18日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=282"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-77",
+    "slug": "kyotopref21-77",
+    "name": "大山の刀踊",
+    "reading": "大山の刀踊",
+    "summary": "京都府京丹後市に伝わる京都府登録無形民俗文化財「大山の刀踊」（平成7年3月14日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成7年3月14日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=280"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-79",
+    "slug": "kyotopref21-79",
+    "name": "小倉のお松行事",
+    "reading": "小倉のお松行事",
+    "summary": "京都府舞鶴市に伝わる京都府登録無形民俗文化財「小倉のお松行事」（平成9年3月14日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成9年3月14日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=276"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-80",
+    "slug": "kyotopref21-80",
+    "name": "田中の三番叟、姫三社、徳若万歳",
+    "reading": "田中の三番叟、姫三社、徳若万歳",
+    "summary": "京都府舞鶴市に伝わる京都府登録無形民俗文化財「田中の三番叟、姫三社、徳若万歳」（平成9年3月14日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成9年3月14日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=276"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-81",
+    "slug": "kyotopref21-81",
+    "name": "飛鳥路の勧請縄行事",
+    "reading": "飛鳥路の勧請縄行事",
+    "summary": "京都府笠置町に伝わる京都府登録無形民俗文化財「飛鳥路の勧請縄行事」（平成10年3月13日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成10年3月13日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=274"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-82",
+    "slug": "kyotopref21-82",
+    "name": "上乙見の田楽",
+    "reading": "上乙見の田楽",
+    "summary": "京都府京丹波町に伝わる京都府登録無形民俗文化財「上乙見の田楽」（平成10年3月13日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成10年3月13日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=274"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-83",
+    "slug": "kyotopref21-83",
+    "name": "奥榎原の練込",
+    "reading": "奥榎原の練込",
+    "summary": "京都府福知山市に伝わる京都府登録無形民俗文化財「奥榎原の練込」（平成10年3月13日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成10年3月13日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=274"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-84",
+    "slug": "kyotopref21-84",
+    "name": "道相神楽",
+    "reading": "道相神楽",
+    "summary": "京都府南丹市に伝わる京都府登録無形民俗文化財「道相神楽」（平成11年3月19日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成11年3月19日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=272"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-85",
+    "slug": "kyotopref21-85",
+    "name": "布袋野の三番叟",
+    "reading": "布袋野の三番叟",
+    "summary": "京都府京丹後市に伝わる京都府登録無形民俗文化財「布袋野の三番叟」（平成12年3月17日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成12年3月17日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=270"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-86",
+    "slug": "kyotopref21-86",
+    "name": "小畑万歳",
+    "reading": "小畑万歳",
+    "summary": "京都府京丹波町に伝わる京都府登録無形民俗文化財「小畑万歳」（平成13年3月23日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成13年3月23日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=268"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-90",
+    "slug": "kyotopref21-90",
+    "name": "御園神社のずいき御輿・天狗・獅子",
+    "reading": "御園神社のずいき御輿・天狗・獅子",
+    "summary": "京都府八幡市に伝わる京都府登録無形民俗文化財「御園神社のずいき御輿・天狗・獅子」（平成19年3月16日付け府登録）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成19年3月16日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=252"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyotopref21-91",
+    "slug": "kyotopref21-91",
+    "name": "宇治茶手もみ製茶技術",
+    "reading": "宇治茶手もみ製茶技術",
+    "summary": "京都府宇治市に伝わる京都府指定無形民俗文化財「宇治茶手もみ製茶技術」（平成20年3月21日付け府指定）。地域の保存団体等によって受け継がれてきた行事・芸能として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "時期不明（要現地確認）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録等文化財（平成20年3月21日付け指定等）",
+        "author": "京都府教育委員会文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2026",
+        "url": "https://www.kyoto-be.ne.jp/bunkazai/cms/?p=250"
+      }
+    ]
   }
 ]
