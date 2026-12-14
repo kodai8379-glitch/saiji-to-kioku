@@ -466040,5 +466040,46 @@
         "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1004990/1021649.html"
       }
     ]
+  },
+  {
+    "id": "ed-prefdes24b-23-b84634684c",
+    "slug": "prefdes24b-23-b84634684c",
+    "name": "尾張冨士の石上げ祭",
+    "reading": "おわりふじのいしあげまつり",
+    "summary": "愛知県犬山市字富士山に伝わる「尾張冨士の石上げ祭」。愛知県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "23"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "文化財ナビ愛知（県指定・無形民俗検索）",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://jmapps.ne.jp/aichi_bunkazai/list.html?title=&f3=&f2%5B%5D=%E7%9C%8C%E6%8C%87%E5%AE%9A&f4%5B%5D=%E7%84%A1%E5%BD%A2%E6%B0%91%E4%BF%97&keywords=&kwd_and_or=and&list_type=LLA001&list_count=10&title_query=yes"
+      }
+    ]
   }
 ]
