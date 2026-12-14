@@ -1953,5 +1953,71 @@
       "url": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
       "isAutoCollected": true
     }
+  ],
+  "maff14-27-0674": [
+    {
+      "type": "official_archive",
+      "title": "民俗語彙データベース（綜合日本民俗語彙）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（原典：平凡社『綜合日本民俗語彙』）",
+      "yearOrEra": "1955–1956年刊（DB公開）",
+      "url": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
+      "isAutoCollected": true
+    }
+  ],
+  "maff14-46-1080": [
+    {
+      "type": "official_archive",
+      "title": "民俗語彙データベース（綜合日本民俗語彙）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（原典：平凡社『綜合日本民俗語彙』）",
+      "yearOrEra": "1955–1956年刊（DB公開）",
+      "url": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
+      "isAutoCollected": true
+    }
+  ],
+  "odama-iwai": [
+    {
+      "type": "official_archive",
+      "title": "民俗語彙データベース（綜合日本民俗語彙）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（原典：平凡社『綜合日本民俗語彙』）",
+      "yearOrEra": "1955–1956年刊（DB公開）",
+      "url": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
+      "isAutoCollected": true
+    }
+  ],
+  "awabo-hiebo": [
+    {
+      "type": "official_archive",
+      "title": "民俗語彙データベース（綜合日本民俗語彙）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（原典：平凡社『綜合日本民俗語彙』）",
+      "yearOrEra": "1955–1956年刊（DB公開）",
+      "url": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
+      "isAutoCollected": true
+    }
+  ],
+  "akutai-matsuri": [
+    {
+      "type": "official_archive",
+      "title": "民俗語彙データベース（綜合日本民俗語彙）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（原典：平凡社『綜合日本民俗語彙』）",
+      "yearOrEra": "1955–1956年刊（DB公開）",
+      "url": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
+      "isAutoCollected": true
+    }
+  ],
+  "folk-16189": [
+    {
+      "type": "official_archive",
+      "title": "民俗語彙データベース（綜合日本民俗語彙）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（原典：平凡社『綜合日本民俗語彙』）",
+      "yearOrEra": "1955–1956年刊（DB公開）",
+      "url": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
+      "isAutoCollected": true
+    }
   ]
 }

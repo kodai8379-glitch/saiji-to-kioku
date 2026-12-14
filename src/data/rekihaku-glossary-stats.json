@@ -1,410 +1,410 @@
 {
-  "totalCount": 32695,
-  "harvestedAt": "2026-12-14T17:31:45.151Z",
-  "mergedGlossaryCount": 93,
-  "enrichedCustomsCount": 87,
+  "totalCount": 35235,
+  "harvestedAt": "2026-12-14T17:38:00.107Z",
+  "mergedGlossaryCount": 99,
+  "enrichedCustomsCount": 93,
   "categories": [
     {
       "id": "00",
       "name": "居住",
-      "count": 1674
+      "count": 1774
     },
     {
       "id": "01",
       "name": "衣服",
-      "count": 1604
+      "count": 1704
     },
     {
       "id": "02",
       "name": "食習",
-      "count": 2611
+      "count": 2711
     },
     {
       "id": "03",
       "name": "村制",
-      "count": 1183
+      "count": 1283
     },
     {
       "id": "04",
       "name": "農業",
-      "count": 3943
+      "count": 4043
     },
     {
       "id": "05",
       "name": "山林",
-      "count": 2240
+      "count": 2340
     },
     {
       "id": "06",
       "name": "漁業",
-      "count": 2397
+      "count": 2497
     },
     {
       "id": "07",
       "name": "労働",
-      "count": 452
+      "count": 552
     },
     {
       "id": "08",
       "name": "交通・交易",
-      "count": 1371
+      "count": 1471
     },
     {
       "id": "09",
       "name": "族制",
-      "count": 966
+      "count": 1066
     },
     {
       "id": "10",
       "name": "婚姻",
-      "count": 1183
+      "count": 1283
     },
     {
       "id": "11",
       "name": "産育",
-      "count": 843
+      "count": 943
     },
     {
       "id": "12",
       "name": "葬送",
-      "count": 1440
+      "count": 1540
     },
     {
       "id": "13",
       "name": "年齢",
-      "count": 92
+      "count": 142
     },
     {
       "id": "14",
       "name": "児童",
-      "count": 1158
+      "count": 1258
     },
     {
       "id": "15",
       "name": "年中行事",
-      "count": 3284
+      "count": 3384
     },
     {
       "id": "16",
       "name": "命名",
-      "count": 1115
+      "count": 1215
     },
     {
       "id": "17",
       "name": "謎",
-      "count": 3
+      "count": 53
     },
     {
       "id": "18",
       "name": "諺",
-      "count": 224
+      "count": 324
     },
     {
       "id": "19",
       "name": "民謡",
-      "count": 347
+      "count": 447
     },
     {
       "id": "20",
       "name": "昔話",
-      "count": 251
+      "count": 351
     },
     {
       "id": "21",
       "name": "伝説",
-      "count": 1137
+      "count": 1237
     },
     {
       "id": "22",
       "name": "信仰",
-      "count": 2514
+      "count": 2614
     },
     {
       "id": "23",
       "name": "霊怪",
-      "count": 523
+      "count": 623
     },
     {
       "id": "24",
       "name": "芸能",
-      "count": 164
+      "count": 264
     },
     {
       "id": "25",
       "name": "競技",
-      "count": 0
+      "count": 27
     },
     {
       "id": "26",
       "name": "予兆",
-      "count": 77
+      "count": 127
     },
     {
       "id": "27",
       "name": "夢",
-      "count": 0
+      "count": 13
     },
     {
       "id": "28",
       "name": "卜占",
-      "count": 33
+      "count": 83
     },
     {
       "id": "29",
       "name": "禁忌",
-      "count": 1189
+      "count": 1289
     },
     {
       "id": "30",
       "name": "呪術",
-      "count": 401
+      "count": 501
     },
     {
       "id": "31",
       "name": "医療",
-      "count": 267
+      "count": 367
     }
   ],
   "prefectures": [
     {
       "code": "01",
       "name": "北海道",
-      "count": 63
+      "count": 68
     },
     {
       "code": "02",
       "name": "青森県",
-      "count": 857
+      "count": 950
     },
     {
       "code": "03",
       "name": "岩手県",
-      "count": 1242
+      "count": 1357
     },
     {
       "code": "04",
       "name": "宮城県",
-      "count": 573
+      "count": 622
     },
     {
       "code": "05",
       "name": "秋田県",
-      "count": 1192
+      "count": 1286
     },
     {
       "code": "06",
       "name": "山形県",
-      "count": 486
+      "count": 537
     },
     {
       "code": "07",
       "name": "福島県",
-      "count": 700
+      "count": 767
     },
     {
       "code": "08",
       "name": "茨城県",
-      "count": 388
+      "count": 417
     },
     {
       "code": "09",
       "name": "栃木県",
-      "count": 233
+      "count": 252
     },
     {
       "code": "10",
       "name": "群馬県",
-      "count": 386
+      "count": 421
     },
     {
       "code": "11",
       "name": "埼玉県",
-      "count": 375
+      "count": 408
     },
     {
       "code": "12",
       "name": "千葉県",
-      "count": 736
+      "count": 781
     },
     {
       "code": "13",
       "name": "東京都",
-      "count": 230
+      "count": 254
     },
     {
       "code": "14",
       "name": "神奈川県",
-      "count": 333
+      "count": 359
     },
     {
       "code": "15",
       "name": "新潟県",
-      "count": 1711
+      "count": 1852
     },
     {
       "code": "16",
       "name": "富山県",
-      "count": 303
+      "count": 332
     },
     {
       "code": "17",
       "name": "石川県",
-      "count": 398
+      "count": 441
     },
     {
       "code": "18",
       "name": "福井県",
-      "count": 391
+      "count": 442
     },
     {
       "code": "19",
       "name": "山梨県",
-      "count": 394
+      "count": 420
     },
     {
       "code": "20",
       "name": "長野県",
-      "count": 1916
+      "count": 2050
     },
     {
       "code": "21",
       "name": "岐阜県",
-      "count": 560
+      "count": 606
     },
     {
       "code": "22",
       "name": "静岡県",
-      "count": 815
+      "count": 876
     },
     {
       "code": "23",
       "name": "愛知県",
-      "count": 853
+      "count": 904
     },
     {
       "code": "24",
       "name": "三重県",
-      "count": 556
+      "count": 598
     },
     {
       "code": "25",
       "name": "滋賀県",
-      "count": 277
+      "count": 304
     },
     {
       "code": "26",
       "name": "京都府",
-      "count": 372
+      "count": 401
     },
     {
       "code": "27",
       "name": "大阪府",
-      "count": 441
+      "count": 465
     },
     {
       "code": "28",
       "name": "兵庫県",
-      "count": 661
+      "count": 716
     },
     {
       "code": "29",
       "name": "奈良県",
-      "count": 661
+      "count": 712
     },
     {
       "code": "30",
       "name": "和歌山県",
-      "count": 716
+      "count": 764
     },
     {
       "code": "31",
       "name": "鳥取県",
-      "count": 375
+      "count": 395
     },
     {
       "code": "32",
       "name": "島根県",
-      "count": 769
+      "count": 822
     },
     {
       "code": "33",
       "name": "岡山県",
-      "count": 636
+      "count": 681
     },
     {
       "code": "34",
       "name": "広島県",
-      "count": 575
+      "count": 619
     },
     {
       "code": "35",
       "name": "山口県",
-      "count": 837
+      "count": 900
     },
     {
       "code": "36",
       "name": "徳島県",
-      "count": 521
+      "count": 561
     },
     {
       "code": "37",
       "name": "香川県",
-      "count": 505
+      "count": 547
     },
     {
       "code": "38",
       "name": "愛媛県",
-      "count": 549
+      "count": 591
     },
     {
       "code": "39",
       "name": "高知県",
-      "count": 587
+      "count": 625
     },
     {
       "code": "40",
       "name": "福岡県",
-      "count": 595
+      "count": 639
     },
     {
       "code": "41",
       "name": "佐賀県",
-      "count": 294
+      "count": 311
     },
     {
       "code": "42",
       "name": "長崎県",
-      "count": 772
+      "count": 824
     },
     {
       "code": "43",
       "name": "熊本県",
-      "count": 645
+      "count": 707
     },
     {
       "code": "44",
       "name": "大分県",
-      "count": 428
+      "count": 451
     },
     {
       "code": "45",
       "name": "宮崎県",
-      "count": 403
+      "count": 424
     },
     {
       "code": "46",
       "name": "鹿児島県",
-      "count": 1241
+      "count": 1335
     },
     {
       "code": "47",
       "name": "沖縄県",
-      "count": 279
+      "count": 305
     },
     {
       "code": "00",
       "name": "全国・地域未特定",
-      "count": 6432
+      "count": 6879
     }
   ]
 }

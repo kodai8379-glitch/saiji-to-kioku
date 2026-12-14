@@ -114,14 +114,7 @@ function extractPrefectures(place, meaning) {
   return [...codes];
 }
 
-async function harvestCategory(idx, catName) {
-  const cpPath = path.join(RAW_DIR, `${String(idx).padStart(2, '0')}-${catName}.json`);
-  if (fs.existsSync(cpPath)) {
-    const cached = JSON.parse(fs.readFileSync(cpPath, 'utf8'));
-    console.log(`[${idx + 1}/${CATEGORIES.length}] ${catName}: loaded checkpoint (${cached.rows.length} rows)`);
-    return cached;
-  }
-
+async function initSearch(catName) {
   const loginHtml = await fetchWithRetry(LOGIN_URL);
   const hMatch = loginHtml.match(/NAME="HISTORY"\s+VALUE="([^"]+)"/i);
   if (!hMatch) throw new Error(`Failed to get HISTORY token for ${catName}`);
@@ -143,19 +136,13 @@ async function harvestCategory(idx, catName) {
     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
     body: searchBody.toString(),
   });
-
   const countMatch = searchHtml.match(/検索結果：(\d+)件データが見つかりました/);
   const expectedCount = countMatch ? Number(countMatch[1]) : 0;
-  console.log(`[${idx + 1}/${CATEGORIES.length}] ${catName}: ${expectedCount} expected rows`);
+  return { h, expectedCount };
+}
 
-  if (expectedCount === 0) {
-    const empty = { category: catName, expectedCount: 0, rows: [] };
-    fs.writeFileSync(cpPath, JSON.stringify(empty), 'utf8');
-    return empty;
-  }
-
+async function fetchPageZero(h) {
   await sleep(350);
-  // First try kensuu=100; if server caps at 50, we detect pageSize from returned rows
   const firstBody = new URLSearchParams({
     outd_s: '1',
     kensuu: '100',
@@ -165,14 +152,52 @@ async function harvestCategory(idx, catName) {
     p: 'param/goi/db_param',
     crnt_history: '1',
     crnt_name: 'goi_idx_vie',
-    function: '次へ',
+    page: '0',
+    function: 'ジャンプ',
   });
   const firstHtml = await fetchWithRetry(PAGE_URL, {
     method: 'POST',
     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
     body: firstBody.toString(),
   });
-  const firstRows = parseRows(firstHtml);
+  return { firstHtml, firstRows: parseRows(firstHtml) };
+}
+
+async function harvestCategory(idx, catName) {
+  const cpPath = path.join(RAW_DIR, `${String(idx).padStart(2, '0')}-${catName}.json`);
+  if (fs.existsSync(cpPath)) {
+    const cached = JSON.parse(fs.readFileSync(cpPath, 'utf8'));
+    if (cached.rows.length >= cached.expectedCount) {
+      console.log(`[${idx + 1}/${CATEGORIES.length}] ${catName}: loaded complete checkpoint (${cached.rows.length}/${cached.expectedCount})`);
+      return cached;
+    }
+    console.log(`[${idx + 1}/${CATEGORIES.length}] ${catName}: patching missing page 0 (${cached.rows.length}/${cached.expectedCount})...`);
+    const { h, expectedCount } = await initSearch(catName);
+    const { firstRows } = await fetchPageZero(h);
+    const byTi = new Map();
+    for (const r of [...firstRows, ...cached.rows]) {
+      if (!byTi.has(r.ti)) byTi.set(r.ti, r);
+    }
+    const merged = [...byTi.values()];
+    if (merged.length >= expectedCount) {
+      const updated = { category: catName, expectedCount, rows: merged };
+      fs.writeFileSync(cpPath, JSON.stringify(updated), 'utf8');
+      console.log(`  ${catName}: patched to ${merged.length}/${expectedCount}`);
+      return updated;
+    }
+    console.log(`  ${catName}: still short (${merged.length}/${expectedCount}), falling back to full harvest`);
+  }
+
+  const { h, expectedCount } = await initSearch(catName);
+  console.log(`[${idx + 1}/${CATEGORIES.length}] ${catName}: ${expectedCount} expected rows`);
+
+  if (expectedCount === 0) {
+    const empty = { category: catName, expectedCount: 0, rows: [] };
+    fs.writeFileSync(cpPath, JSON.stringify(empty), 'utf8');
+    return empty;
+  }
+
+  const { firstHtml, firstRows } = await fetchPageZero(h);
   const allRows = [...firstRows];
 
   // Extract updated history token if present
