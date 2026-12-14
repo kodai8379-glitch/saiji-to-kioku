@@ -761,5 +761,15 @@
       "yearOrEra": "1984年刊",
       "url": "https://www.i-manabi.jp/system/regionals/regionals/index/ecode:2"
     }
+  ],
+  "nomi-shiobakari": [
+    {
+      "type": "official_archive",
+      "title": "無形文化遺産総合データベース",
+      "author": "東京文化財研究所 無形文化遺産部",
+      "publisherOrJournal": "外部公開アーカイブ",
+      "yearOrEra": "2026年刊",
+      "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+    }
   ]
 }
