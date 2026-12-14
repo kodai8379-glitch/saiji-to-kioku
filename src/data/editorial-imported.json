@@ -13219,5 +13219,1305 @@
         "isAutoCollected": true
       }
     ]
+  },
+  {
+    "id": "ed-hatsu-shogatsu",
+    "slug": "hatsu-shogatsu",
+    "name": "初正月",
+    "reading": "はつしょうがつ",
+    "summary": "生まれて初めて迎える正月を祝う人生儀礼。破魔弓や羽子板など初正月の贈り物を飾り、親族が集まって子の成長を願った。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "lifecycle",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "生後初めての正月",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 35,
+    "awarenessScore": 40,
+    "generationalScore": 35,
+    "trend": "down",
+    "howItWasDone": "男児には破魔弓、女児には羽子板を贈る習わしが広く見られた。",
+    "declineReasons": [
+      "simplification",
+      "commercial_replacement"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "上益城郡誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1921",
+        "url": "https://dl.ndl.go.jp/pid/965681"
+      }
+    ]
+  },
+  {
+    "id": "ed-nyugaku-sotsugyo-iwai",
+    "slug": "nyugaku-sotsugyo-iwai",
+    "name": "入学祝い・卒業祝い",
+    "reading": "にゅうがくいわい・そつぎょういわい",
+    "summary": "小学校への入学や卒業を家族・親族で祝う儀礼。近代の学校制度の定着とともに全国に広がり、祝い金や学用品の贈答が伴う。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "lifecycle",
+    "originYear": 1872,
+    "originEra": "明治時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "入学・卒業の時期",
+    "months": [
+      3,
+      4
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 80,
+    "awarenessScore": 85,
+    "generationalScore": 75,
+    "trend": "flat",
+    "howItWasDone": "地域によっては赤飯を炊き、親戚を招いて祝宴を開いた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "上益城郡誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1921",
+        "url": "https://dl.ndl.go.jp/pid/965681"
+      }
+    ]
+  },
+  {
+    "id": "ed-nyuei-taiei-iwai",
+    "slug": "nyuei-taiei-iwai",
+    "name": "入営祝い・退営祝い",
+    "reading": "にゅうえいいわい・たいえいいわい",
+    "summary": "徴兵制のもとで、若者の入営（入隊）と無事の退営（除隊）を祝った儀礼。幟を立て祝宴を開く地域もあったが、敗戦と徴兵制廃止で消滅した。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "lifecycle",
+    "originYear": 1873,
+    "originEra": "明治時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "徴兵検査・入営と除隊の時期",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 2,
+    "awarenessScore": 30,
+    "generationalScore": 2,
+    "trend": "down",
+    "howItWasDone": "入営前には親族・近隣が集まり、千人針などを贈って無事を祈った。",
+    "declineReasons": [
+      "westernization",
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "上益城郡誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1921",
+        "url": "https://dl.ndl.go.jp/pid/965681"
+      }
+    ]
+  },
+  {
+    "id": "ed-katamiwake",
+    "slug": "katamiwake",
+    "name": "形見分け",
+    "reading": "かたみわけ",
+    "summary": "故人の遺品を親族や縁者で分け合う習俗。故人を偲ぶ品を形見として受け取り、記憶を受け継ぐ意味を持つ。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "lifecycle",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "葬儀・法要の後",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "四十九日などの法要の折に行われることが多かった。",
+    "declineReasons": [
+      "simplification",
+      "depopulation_aging"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "上益城郡誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1921",
+        "url": "https://dl.ndl.go.jp/pid/965681"
+      }
+    ]
+  },
+  {
+    "id": "ed-kuyo-bi",
+    "slug": "kuyo-bi",
+    "name": "供養日（四十九日・百ヶ日）",
+    "reading": "くようび",
+    "summary": "故人の冥福を祈る中陰の法要。四十九日で忌明けとし、百ヶ日まで節目ごとに供養を行う仏教由来の習俗。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "lifecycle",
+    "originYear": 700,
+    "originEra": "奈良時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "没後7日ごと・49日・100日",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 70,
+    "awarenessScore": 75,
+    "generationalScore": 65,
+    "trend": "flat",
+    "howItWasDone": "七日ごとに法要を営み、四十九日には親族を招いて忌明けの膳を囲んだ。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "上益城郡誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1921",
+        "url": "https://dl.ndl.go.jp/pid/965681"
+      }
+    ]
+  },
+  {
+    "id": "ed-nenki-hoyo",
+    "slug": "nenki-hoyo",
+    "name": "年忌法要",
+    "reading": "ねんきほうよう",
+    "summary": "故人の命日に年数を重ねて営む追善法要。一周忌から五十回忌まで節目があり、親族が集まって故人を偲ぶ。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "lifecycle",
+    "originYear": 700,
+    "originEra": "奈良時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "一周忌・三回忌・七回忌など",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 65,
+    "awarenessScore": 70,
+    "generationalScore": 60,
+    "trend": "flat",
+    "howItWasDone": "回忌の年には墓参と会食を伴う法要が営まれた。",
+    "declineReasons": [
+      "simplification",
+      "depopulation_aging"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "上益城郡誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1921",
+        "url": "https://dl.ndl.go.jp/pid/965681"
+      },
+      {
+        "type": "academic_paper",
+        "title": "成菩提院所蔵近世文書の諸相",
+        "publisherOrJournal": "日本仏教綜合研究",
+        "yearOrEra": "2013年",
+        "url": "https://www.jstage.jst.go.jp/article/nbs/11/0/11_111/_article/-char/ja/",
+        "doi": "10.20588/nbs.11.0_111",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-satogaeri-shussan",
+    "slug": "satogaeri-shussan",
+    "name": "里帰り出産と産屋",
+    "reading": "さとがえりしゅっさんとうぶや",
+    "summary": "出産に際して妻が実家（里方）へ帰って産む習俗。かつては産屋と呼ばれる別小屋で産婦が過ごし、産婆が介助した地域もあった。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "lifecycle",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "出産前後",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "熊本では産婆をゴゼと呼び、里方での出産が一般的だったと記録される。",
+    "declineReasons": [
+      "westernization",
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "上益城郡誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1921",
+        "url": "https://dl.ndl.go.jp/pid/965681"
+      }
+    ]
+  },
+  {
+    "id": "ed-mikka-iwai",
+    "slug": "mikka-iwai",
+    "name": "三日祝（立祝・命名）",
+    "reading": "みっかいわい",
+    "summary": "熊本・阿蘇地方で記録される、生後3日目に子の命名などを祝う儀礼。立祝とも呼ばれた。",
+    "scope": "local",
+    "prefectures": [
+      "43"
+    ],
+    "category": "lifecycle",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "生後3日目",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 25,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "親族を招き、子の名を披露して祝膳を囲んだ。",
+    "declineReasons": [
+      "simplification",
+      "westernization"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "阿蘇郡誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1926",
+        "url": "https://dl.ndl.go.jp/pid/980734"
+      },
+      {
+        "type": "classical_book",
+        "title": "諏訪史料叢書",
+        "publisherOrJournal": "諏訪教育会（NDL Lab PDM）",
+        "yearOrEra": "1938年刊",
+        "url": "https://dl.ndl.go.jp/pid/1185913/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-hioki-iwai",
+    "slug": "hioki-iwai",
+    "name": "日置祝",
+    "reading": "ひおきいわい",
+    "summary": "阿蘇地方の生後約1か月の祝い。男児30日・女児31日に氏神へ参詣し、子の健やかな成長を祈った。お宮参りに相当する地域の形。",
+    "scope": "local",
+    "prefectures": [
+      "43"
+    ],
+    "category": "lifecycle",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "男児生後30日・女児31日",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 10,
+    "awarenessScore": 20,
+    "generationalScore": 10,
+    "trend": "down",
+    "howItWasDone": "産衣を着せて氏神に詣で、親族で祝宴を開いた。",
+    "declineReasons": [
+      "simplification",
+      "westernization"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "阿蘇郡誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1926",
+        "url": "https://dl.ndl.go.jp/pid/980734"
+      }
+    ]
+  },
+  {
+    "id": "ed-hatsu-sekku-iwai-aso",
+    "slug": "hatsu-sekku-iwai-aso",
+    "name": "初節祝（帯始め）",
+    "reading": "はつせくいわい",
+    "summary": "熊本で記録される4歳の11月15日の祝い。帯始めとも呼ばれ、七五三に相当する成長の節目として祝われた。",
+    "scope": "local",
+    "prefectures": [
+      "43"
+    ],
+    "category": "lifecycle",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "4歳の11月15日",
+    "months": [
+      11
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 8,
+    "awarenessScore": 18,
+    "generationalScore": 8,
+    "trend": "down",
+    "howItWasDone": "晴れ着に帯を締めて氏神に参詣し、親族が祝った。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "阿蘇郡誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1926",
+        "url": "https://dl.ndl.go.jp/pid/980734"
+      },
+      {
+        "type": "classical_book",
+        "title": "西頸城年中行事",
+        "publisherOrJournal": "西頸城郡郷土研究会（NDL Lab PDM）",
+        "yearOrEra": "1941年刊",
+        "url": "https://dl.ndl.go.jp/pid/1460103/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-yaku-bare-iwai",
+    "slug": "yaku-bare-iwai",
+    "name": "厄晴祝い",
+    "reading": "やくばれいわい",
+    "summary": "厄年を無事に過ぎたことを祝う儀礼。熊本・鹿本地方では男41歳を厄入、42歳を厄晴として祝ったと記録される。",
+    "scope": "local",
+    "prefectures": [
+      "43"
+    ],
+    "category": "lifecycle",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "厄年の明けた正月",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 35,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "厄晴れの年には神社に参詣し、親族を招いて祝宴を開いた。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "鹿本郡誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1923",
+        "url": "https://dl.ndl.go.jp/pid/978631"
+      }
+    ]
+  },
+  {
+    "id": "ed-beiju-iwai",
+    "slug": "beiju-iwai",
+    "name": "米寿祝い",
+    "reading": "べいじゅいわい",
+    "summary": "88歳の長寿を祝う賀寿。「米」の字を分解すると八十八になることに由来し、黄色の祝い着や贈り物が用いられる。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "lifecycle",
+    "originYear": 1800,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "88歳の誕生日",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 55,
+    "awarenessScore": 70,
+    "generationalScore": 55,
+    "trend": "flat",
+    "howItWasDone": "黄色のちゃんちゃんこや座布団を贈る習わしが広まった。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "阿蘇郡誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1926",
+        "url": "https://dl.ndl.go.jp/pid/980734"
+      }
+    ]
+  },
+  {
+    "id": "ed-kiju-iwai",
+    "slug": "kiju-iwai",
+    "name": "喜寿祝い",
+    "reading": "きじゅいわい",
+    "summary": "77歳の長寿を祝う賀寿。「喜」の草書体が七十七と読めることに由来し、紫色が祝いの色とされる。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "lifecycle",
+    "originYear": 1800,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "77歳の誕生日",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 65,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "紫色の祝い着や贈り物で長寿を祝った。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "鹿本郡誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1923",
+        "url": "https://dl.ndl.go.jp/pid/978631"
+      }
+    ]
+  },
+  {
+    "id": "ed-miai",
+    "slug": "miai",
+    "name": "見合い",
+    "reading": "みあい",
+    "summary": "媒酌人の紹介で結婚相手候補と対面する習俗。家同士の結びつきを重視した時代の婚姻の入口で、現代では大きく減少した。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "lifecycle",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "結婚前",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 25,
+    "awarenessScore": 70,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "媒酌人の立ち会いのもと、料亭や自宅で顔合わせを行った。",
+    "declineReasons": [
+      "westernization",
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "阿蘇郡誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1926",
+        "url": "https://dl.ndl.go.jp/pid/980734"
+      },
+      {
+        "type": "classical_book",
+        "title": "続再夢紀事",
+        "author": "[村田氏壽, 佐々木千尋] [著]",
+        "publisherOrJournal": "日本史籍協会（NDL Lab PDM）",
+        "yearOrEra": "1922年刊",
+        "url": "https://dl.ndl.go.jp/pid/1920642/1/1",
+        "isAutoCollected": true
+      },
+      {
+        "type": "academic_paper",
+        "title": "護衛艦「あたご」漁船「清徳丸」衝突事件における海難審判と刑事裁判の相違(&lt;特集&gt;漁船の関係する衝突事故と法の適用)",
+        "publisherOrJournal": "日本航海学会誌 NAVIGATION",
+        "yearOrEra": "2014年",
+        "url": "https://www.jstage.jst.go.jp/article/jinnavi/189/0/189_KJ00009497825/_article/-char/ja/",
+        "doi": "10.18949/jinnavi.189.0_13",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-yuino",
+    "slug": "yuino",
+    "name": "結納",
+    "reading": "ゆいのう",
+    "summary": "婚約の証しとして両家が結納品や結納金を交わす儀礼。地域により品目や作法が異なり、簡略化が進んでいる。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "lifecycle",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "婚約時",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 75,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "結納品目録を添え、媒酌人が両家を往復して取り交わした。",
+    "declineReasons": [
+      "simplification",
+      "westernization"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "阿蘇郡誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1926",
+        "url": "https://dl.ndl.go.jp/pid/980734"
+      },
+      {
+        "type": "classical_book",
+        "title": "結婚礼式一切の心得",
+        "author": "主婦之友社編輯局 編",
+        "publisherOrJournal": "主婦之友社（NDL Lab PDM）",
+        "yearOrEra": "1926年刊",
+        "url": "https://dl.ndl.go.jp/pid/924465/1/1",
+        "isAutoCollected": true
+      },
+      {
+        "type": "academic_paper",
+        "title": "連結納税制度適用による利益調整の実証分析",
+        "publisherOrJournal": "管理会計学 : ⽇本管理会計学会誌 : 経営管理のための総合雑誌",
+        "yearOrEra": "2021年",
+        "url": "https://www.jstage.jst.go.jp/article/jma/29/1/29_33/_article/-char/ja/",
+        "doi": "10.24747/jma.29.1_33",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-baishakunin",
+    "slug": "baishakunin",
+    "name": "媒酌人",
+    "reading": "ばいしゃくにん",
+    "summary": "見合いから婚礼までを取り持つ仲人。両家の間に入って条件を調整し、婚礼では媒酌人の挨拶が式の要となった。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "lifecycle",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "見合いから婚礼まで",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 50,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "地域の有力者や親族が務め、婚礼後も夫婦の相談役となった。",
+    "declineReasons": [
+      "westernization",
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "阿蘇郡誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1926",
+        "url": "https://dl.ndl.go.jp/pid/980734"
+      },
+      {
+        "type": "classical_book",
+        "title": "結婚礼式一切の智識",
+        "author": "家庭図書刊行会 編",
+        "publisherOrJournal": "博進堂（NDL Lab PDM）",
+        "yearOrEra": "1928年刊",
+        "url": "https://dl.ndl.go.jp/pid/1464523/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-tsukaitsuke",
+    "slug": "tsukaitsuke",
+    "name": "使い付け（訃報の使い）",
+    "reading": "つかいつけ",
+    "summary": "熊本で記録される、死去の知らせを親族や近隣へ伝える使いの習俗。電話のない時代、使いが家々を回って訃報と葬儀の日取りを伝えた。",
+    "scope": "local",
+    "prefectures": [
+      "43"
+    ],
+    "category": "lifecycle",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "人の死去直後",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 10,
+    "awarenessScore": 25,
+    "generationalScore": 10,
+    "trend": "down",
+    "howItWasDone": "使いは喪服で回り、知らせを受けた家は手伝いに集まった。",
+    "declineReasons": [
+      "simplification",
+      "depopulation_aging"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "阿蘇郡誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1926",
+        "url": "https://dl.ndl.go.jp/pid/980734"
+      }
+    ]
+  },
+  {
+    "id": "ed-tsuya-yotogi",
+    "slug": "tsuya-yotogi",
+    "name": "通夜・夜伽",
+    "reading": "つや・よとぎ",
+    "summary": "葬儀の前夜、遺族や近しい者が遺体に付き添い夜を明かす習俗。熊本では夜伽とも呼ばれ、故人を偲びながら見守った。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "lifecycle",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "葬儀の前夜",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 75,
+    "awarenessScore": 80,
+    "generationalScore": 70,
+    "trend": "flat",
+    "howItWasDone": "線香を絶やさず、交代で遺体に付き添った。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "阿蘇郡誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1926",
+        "url": "https://dl.ndl.go.jp/pid/980734"
+      }
+    ]
+  },
+  {
+    "id": "ed-nyukan",
+    "slug": "nyukan",
+    "name": "入棺",
+    "reading": "にゅうかん",
+    "summary": "故人の遺体を棺に納める儀礼。死に装束を着せ、副葬品を添えて納める作法が地域ごとに伝わった。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "lifecycle",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "葬儀前",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 60,
+    "awarenessScore": 55,
+    "generationalScore": 55,
+    "trend": "flat",
+    "howItWasDone": "近親者が立ち会い、愛用品などを棺に納めた。",
+    "declineReasons": [
+      "simplification",
+      "westernization"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "阿蘇郡誌",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1926",
+        "url": "https://dl.ndl.go.jp/pid/980734"
+      },
+      {
+        "type": "classical_book",
+        "title": "葬送習俗語彙",
+        "author": "柳田国男 著",
+        "publisherOrJournal": "民間伝承の会（NDL Lab PDM）",
+        "yearOrEra": "1937年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453622/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-yoriko",
+    "slug": "yoriko",
+    "name": "憑子（よりこ）",
+    "reading": "よりこ",
+    "summary": "神霊を憑依させる巫女的な存在や、その作法を指す近江地方の記録。神意を伺う民間信仰の担い手として位置づけられた。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "faith",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "神事・占いの折",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 5,
+    "awarenessScore": 20,
+    "generationalScore": 5,
+    "trend": "down",
+    "howItWasDone": "祭礼や占いの場で神がかりの状態となり、神託を伝えたとされる。",
+    "declineReasons": [
+      "westernization",
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "近江栗太郡志 巻參",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1926",
+        "url": "https://dl.ndl.go.jp/pid/1915568"
+      }
+    ]
+  },
+  {
+    "id": "ed-shinmei-ko",
+    "slug": "shinmei-ko",
+    "name": "神明講",
+    "reading": "しんめいこう",
+    "summary": "伊勢神宮の神明を信仰する講組織。近江・栗太地方の講の一つとして記録され、代参や掛け金による相互扶助を担った。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "定期的な講日",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 30,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "講員が集まって神明を拝み、伊勢への代参者を送り出した。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "近江栗太郡志 巻參",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1926",
+        "url": "https://dl.ndl.go.jp/pid/1915568"
+      }
+    ]
+  },
+  {
+    "id": "ed-tenjin-ko",
+    "slug": "tenjin-ko",
+    "name": "天神講",
+    "reading": "てんじんこう",
+    "summary": "菅原道真を祀る天神信仰の講。学問の神として子どもや若者の集まりとも結びつき、近江地方でも記録される。",
+    "scope": "local",
+    "prefectures": [
+      "25"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月25日など",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 20,
+    "awarenessScore": 40,
+    "generationalScore": 20,
+    "trend": "down",
+    "howItWasDone": "天神像や掛け軸を前に集まり、供物を捧げて拝んだ。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "近江栗太郡志 巻參",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1926",
+        "url": "https://dl.ndl.go.jp/pid/1915568"
+      }
+    ]
+  },
+  {
+    "id": "ed-sainyu",
+    "slug": "sainyu",
+    "name": "歳入（帰省慰安日）",
+    "reading": "さいにゅう",
+    "summary": "奈良・大淀村で記録される、正月16日から20日を帰省と慰安の日とする習俗。奉公人や出稼ぎ者が里帰りして休む期間だった。",
+    "scope": "local",
+    "prefectures": [
+      "29"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月16日〜20日",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 5,
+    "awarenessScore": 15,
+    "generationalScore": 5,
+    "trend": "down",
+    "howItWasDone": "家々で餅や酒を用意し、帰省した家族をもてなした。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "奈良県吉野郡大淀村風俗誌",
+        "author": "竹山清文",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1918",
+        "url": "https://dl.ndl.go.jp/pid/953196"
+      }
+    ]
+  },
+  {
+    "id": "ed-tsuitachi-jugonichi",
+    "slug": "tsuitachi-jugonichi",
+    "name": "朔日・十五日の休業日",
+    "reading": "ついたち・じゅうごにちのきゅうぎょうび",
+    "summary": "毎月朔日と十五日を農作業の休日とする習俗。奈良・大淀村では神仏への参詣や休息の日として守られた。",
+    "scope": "local",
+    "prefectures": [
+      "29"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "毎月1日・15日",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 8,
+    "awarenessScore": 25,
+    "generationalScore": 8,
+    "trend": "down",
+    "howItWasDone": "仕事を休み、氏神や寺に参詣して過ごした。",
+    "declineReasons": [
+      "westernization",
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "奈良県吉野郡大淀村風俗誌",
+        "author": "竹山清文",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1918",
+        "url": "https://dl.ndl.go.jp/pid/953196"
+      }
+    ]
+  },
+  {
+    "id": "ed-tanemaki-iwai",
+    "slug": "tanemaki-iwai",
+    "name": "種蒔祝い",
+    "reading": "たねまきいわい",
+    "summary": "稲の種蒔きの無事と豊作を祈る農耕儀礼。奈良・大淀村の年中行事として記録される。",
+    "scope": "local",
+    "prefectures": [
+      "29"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "種蒔きの時期",
+    "months": [
+      4,
+      5
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 10,
+    "awarenessScore": 25,
+    "generationalScore": 10,
+    "trend": "down",
+    "howItWasDone": "種籾を神棚に供え、田の神に豊作を祈った。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "奈良県吉野郡大淀村風俗誌",
+        "author": "竹山清文",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1918",
+        "url": "https://dl.ndl.go.jp/pid/953196"
+      }
+    ]
+  },
+  {
+    "id": "ed-taue-iwai",
+    "slug": "taue-iwai",
+    "name": "田植祝い",
+    "reading": "たうえいわい",
+    "summary": "田植えの開始や完了を祝う農耕儀礼。早乙女の田植え歌や、田の神への供物と結びついた地域が多い。",
+    "scope": "local",
+    "prefectures": [
+      "29"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "田植えの時期",
+    "months": [
+      6
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 15,
+    "awarenessScore": 35,
+    "generationalScore": 15,
+    "trend": "down",
+    "howItWasDone": "田植えを終えた日に赤飯や酒で労をねぎらった。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "奈良県吉野郡大淀村風俗誌",
+        "author": "竹山清文",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1918",
+        "url": "https://dl.ndl.go.jp/pid/953196"
+      }
+    ]
+  },
+  {
+    "id": "ed-shukaku-iwai",
+    "slug": "shukaku-iwai",
+    "name": "収穫祝い",
+    "reading": "しゅうかくいわい",
+    "summary": "稲の収穫を感謝し祝う農耕儀礼。初穂を神に供え、家族や近隣で新米を味わう収穫祭の原型となった。",
+    "scope": "local",
+    "prefectures": [
+      "29"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "稲の収穫後",
+    "months": [
+      10,
+      11
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 25,
+    "awarenessScore": 45,
+    "generationalScore": 25,
+    "trend": "down",
+    "howItWasDone": "初穂を神棚や氏神に供え、新米の飯を囲んだ。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "奈良県吉野郡大淀村風俗誌",
+        "author": "竹山清文",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1918",
+        "url": "https://dl.ndl.go.jp/pid/953196"
+      }
+    ]
+  },
+  {
+    "id": "ed-hatsuni-kaizome",
+    "slug": "hatsuni-kaizome",
+    "name": "初荷・買初め",
+    "reading": "はつに・かいぞめ",
+    "summary": "新年最初の荷を運ぶ初荷と、最初の買い物をする買初めの習俗。商いの繁盛を願う正月の行事で、大淀村では四日行事として記録される。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月4日頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 50,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "商家では初荷に飾りを付け、買初めの品を縁起物とした。",
+    "declineReasons": [
+      "simplification",
+      "commercial_replacement"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "奈良県吉野郡大淀村風俗誌",
+        "author": "竹山清文",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1918",
+        "url": "https://dl.ndl.go.jp/pid/953196"
+      }
+    ]
+  },
+  {
+    "id": "ed-bakuchiku-shogatsu",
+    "slug": "bakuchiku-shogatsu",
+    "name": "正月十四日の爆竹",
+    "reading": "しょうがつじゅうよっかのばくちく",
+    "summary": "奈良・大淀村で正月14日に爆竹を鳴らす行事として記録される習俗。音で邪気を払う意味があったと考えられる。",
+    "scope": "local",
+    "prefectures": [
+      "29"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代後期",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月14日",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 5,
+    "awarenessScore": 15,
+    "generationalScore": 5,
+    "trend": "down",
+    "howItWasDone": "集落で爆竹を鳴らし、正月の締めくくりとした。",
+    "declineReasons": [
+      "urbanization_fire_rules",
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "奈良県吉野郡大淀村風俗誌",
+        "author": "竹山清文",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1918",
+        "url": "https://dl.ndl.go.jp/pid/953196"
+      }
+    ]
   }
 ]
