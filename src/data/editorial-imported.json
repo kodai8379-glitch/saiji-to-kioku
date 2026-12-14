@@ -397606,5 +397606,5501 @@
         "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
       }
     ]
+  },
+  {
+    "id": "ed-aomori15-01",
+    "slug": "aomori15-01",
+    "name": "八戸のえんぶり",
+    "reading": "はちのへのえんぶり",
+    "summary": "青森県八戸市・三戸郡に伝わる「八戸のえんぶり」。重要無形民俗文化財に指定され、八戸地方えんぶり連合協議会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "2月",
+    "months": [
+      2
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 70,
+    "awarenessScore": 80,
+    "generationalScore": 65,
+    "trend": "flat",
+    "howItWasDone": "季節の節目に地域の人々が集まり、行事を行って一年の安寧や豊作を願った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "重要無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/minzoku_mukei_index.html"
+      },
+      {
+        "type": "classical_book",
+        "title": "諸國年中行事",
+        "author": "鐵道省 編纂",
+        "publisherOrJournal": "日本旅行協會（NDL Lab PDM）",
+        "yearOrEra": "1939年刊",
+        "url": "https://dl.ndl.go.jp/pid/1901351/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-02",
+    "slug": "aomori15-02",
+    "name": "青森のねぶた",
+    "reading": "あおもりのねぶた",
+    "summary": "青森県青森市に伝わる「青森のねぶた」。重要無形民俗文化財に指定され、青森ねぶた祭保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月上旬",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 85,
+    "awarenessScore": 95,
+    "generationalScore": 80,
+    "trend": "flat",
+    "howItWasDone": "季節の節目に地域の人々が集まり、行事を行って一年の安寧や豊作を願った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "重要無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/minzoku_mukei_index.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-03",
+    "slug": "aomori15-03",
+    "name": "岩木山の登拝行事",
+    "reading": "いわきさんのとはいぎょうじ",
+    "summary": "青森県青森市・弘前市・黒石市・五所川原市・東津軽郡・西津軽郡・中津軽郡・南津軽郡・北津軽郡に伝わる「岩木山の登拝行事」。重要無形民俗文化財に指定され、お山参詣保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "旧暦8月1日前後",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 60,
+    "awarenessScore": 75,
+    "generationalScore": 55,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が神社や霊場に集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "重要無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/minzoku_mukei_index.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-04",
+    "slug": "aomori15-04",
+    "name": "下北の能舞",
+    "reading": "しもきたののうまい",
+    "summary": "青森県下北郡・むつ市・上北郡に伝わる「下北の能舞」。重要無形民俗文化財に指定され、下北の能舞保存連合会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "重要無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/minzoku_mukei_index.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-05",
+    "slug": "aomori15-05",
+    "name": "泉山の登拝行事",
+    "reading": "いずみやまのとはいぎょうじ",
+    "summary": "青森県三戸郡三戸町泉山に伝わる「泉山の登拝行事」。重要無形民俗文化財に指定され、泉山七歳児初参り保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が神社や霊場に集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "重要無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/minzoku_mukei_index.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-06",
+    "slug": "aomori15-06",
+    "name": "津軽海峡及び周辺地域における和船製作技術",
+    "reading": "つがるかいきようおよびしゅうへんちいきにおけるわせんせいさくぎじゅつ",
+    "summary": "青森県津軽海峡周辺地域に伝わる「津軽海峡及び周辺地域における和船製作技術」。重要無形民俗文化財に指定され、津軽海峡及び周辺地域における和船製作技術保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 40,
+    "awarenessScore": 50,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "重要無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/minzoku_mukei_index.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-07",
+    "slug": "aomori15-07",
+    "name": "南部切田神楽",
+    "reading": "なんぶきりたかぐら",
+    "summary": "青森県十和田市切田字下切田に伝わる「南部切田神楽」。県無形民俗文化財に指定され、南部切田神楽会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が神社や霊場に集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_1.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-08",
+    "slug": "aomori15-08",
+    "name": "津軽神楽",
+    "reading": "つがるかぐら",
+    "summary": "青森県弘前市乳井字外の浜に伝わる「津軽神楽」。県無形民俗文化財に指定され、津軽神楽保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が神社や霊場に集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_1.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-09",
+    "slug": "aomori15-09",
+    "name": "南部駒踊",
+    "reading": "なんぶこまおどり",
+    "summary": "青森県十和田市洞内字沼田野に伝わる「南部駒踊」。県無形民俗文化財に指定され、洞内南部駒踊保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_1.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-10",
+    "slug": "aomori15-10",
+    "name": "鶏舞",
+    "reading": "けいばい",
+    "summary": "青森県三戸郡階上町平内に伝わる「鶏舞」。県無形民俗文化財に指定され、平内鶏舞組が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_1.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-11",
+    "slug": "aomori15-11",
+    "name": "田子神楽",
+    "reading": "たっこかぐら",
+    "summary": "青森県三戸郡田子町田子字七日市に伝わる「田子神楽」。県無形民俗文化財に指定され、田子神楽保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が神社や霊場に集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_1.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-12",
+    "slug": "aomori15-12",
+    "name": "高田獅子（鹿）踊",
+    "reading": "たかだしし（しか）おどり",
+    "summary": "青森県青森市高田字川瀬に伝わる「高田獅子（鹿）踊」。県無形民俗文化財に指定され、高田獅子踊保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_1.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-13",
+    "slug": "aomori15-13",
+    "name": "吉野田獅子(鹿)踊",
+    "reading": "よしのだしし（しか）おどり",
+    "summary": "青森県青森市浪岡吉野田に伝わる「吉野田獅子(鹿)踊」。県無形民俗文化財に指定され、吉野田獅子踊保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_1.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-14",
+    "slug": "aomori15-14",
+    "name": "尾崎獅子(熊)踊",
+    "reading": "おざきしし（くま）おどり",
+    "summary": "青森県平川市尾崎に伝わる「尾崎獅子(熊)踊」。県無形民俗文化財に指定され、尾崎獅子踊保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_1.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-15",
+    "slug": "aomori15-15",
+    "name": "八幡崎獅子(熊)踊",
+    "reading": "やはたざきしし（くま）おどり",
+    "summary": "青森県平川市八幡崎に伝わる「八幡崎獅子(熊)踊」。県無形民俗文化財に指定され、八幡崎郷土芸能保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_2.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-16",
+    "slug": "aomori15-16",
+    "name": "種市獅子(鹿)踊",
+    "reading": "たねいちしし（しか）おどり",
+    "summary": "青森県弘前市種市に伝わる「種市獅子(鹿)踊」。県無形民俗文化財に指定され、種市獅子同好会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_2.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-17",
+    "slug": "aomori15-17",
+    "name": "一野渡獅子(熊)踊",
+    "reading": "いちのわたりしし（くま）おどり",
+    "summary": "青森県弘前市一野渡に伝わる「一野渡獅子(熊)踊」。県無形民俗文化財に指定され、一野渡獅子会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_2.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-18",
+    "slug": "aomori15-18",
+    "name": "古懸獅子(熊)踊",
+    "reading": "こがけしし（くま）おどり",
+    "summary": "青森県平川市古懸に伝わる「古懸獅子(熊)踊」。県無形民俗文化財に指定され、古懸獅子舞保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_2.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-19",
+    "slug": "aomori15-19",
+    "name": "水木獅子(鹿)踊",
+    "reading": "みずきしし（しか）おどり",
+    "summary": "青森県南津軽郡藤崎町水木に伝わる「水木獅子(鹿)踊」。県無形民俗文化財に指定され、水木獅子踊保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_2.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-20",
+    "slug": "aomori15-20",
+    "name": "大沢獅子(熊)踊",
+    "reading": "おおさわしし（くま）おどり",
+    "summary": "青森県弘前市大沢に伝わる「大沢獅子(熊)踊」。県無形民俗文化財に指定され、大沢獅子舞保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_2.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-21",
+    "slug": "aomori15-21",
+    "name": "浅井獅子(鹿)踊",
+    "reading": "あさいしし（しか）おどり",
+    "summary": "青森県五所川原市浅井に伝わる「浅井獅子(鹿)踊」。県無形民俗文化財に指定され、浅井獅子踊保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_2.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-22",
+    "slug": "aomori15-22",
+    "name": "悪戸獅子(熊)踊",
+    "reading": "あくどしし（くま）おどり",
+    "summary": "青森県弘前市悪戸に伝わる「悪戸獅子(熊)踊」。県無形民俗文化財に指定され、悪戸獅子舞保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_2.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-23",
+    "slug": "aomori15-23",
+    "name": "嘉瀬奴踊",
+    "reading": "かせやっこおどり",
+    "summary": "青森県五所川原市金木町嘉瀬に伝わる「嘉瀬奴踊」。県無形民俗文化財に指定され、嘉瀬奴踊保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_3.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-24",
+    "slug": "aomori15-24",
+    "name": "念仏鶏舞",
+    "reading": "ねんぶつけいばい",
+    "summary": "青森県上北郡東北町大浦字家の前に伝わる「念仏鶏舞」。県無形民俗文化財に指定され、沼崎念仏鶏舞保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が神社や霊場に集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_3.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-25",
+    "slug": "aomori15-25",
+    "name": "加賀美流騎馬打毬",
+    "reading": "かがみりゅうきばだきゅう",
+    "summary": "青森県八戸市に伝わる「加賀美流騎馬打毬」。県無形民俗文化財に指定され、八戸騎馬打毬会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_3.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-26",
+    "slug": "aomori15-26",
+    "name": "金ヶ沢鶏舞",
+    "reading": "かねがさわけいばい",
+    "summary": "青森県三戸郡新郷村戸来字金ヶ沢に伝わる「金ヶ沢鶏舞」。県無形民俗文化財に指定され、金ヶ沢鶏舞保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_3.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-27",
+    "slug": "aomori15-27",
+    "name": "三ッ目内獅子(熊)踊",
+    "reading": "みつめないしし（くま）おどり",
+    "summary": "青森県南津軽郡大鰐町三ッ目内に伝わる「三ッ目内獅子(熊)踊」。県無形民俗文化財に指定され、三ッ目内獅子舞保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_3.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-28",
+    "slug": "aomori15-28",
+    "name": "東通神楽",
+    "reading": "ひがしどおりかぐら",
+    "summary": "青森県下北郡東通村に伝わる「東通神楽」。県無形民俗文化財に指定され、東通村郷土芸能保存連合会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が神社や霊場に集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_3.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-29",
+    "slug": "aomori15-29",
+    "name": "鮫の神楽",
+    "reading": "さめのかぐら",
+    "summary": "青森県八戸市鮫町字上鮫に伝わる「鮫の神楽」。県無形民俗文化財に指定され、鮫神楽連中が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が神社や霊場に集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_3.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-30",
+    "slug": "aomori15-30",
+    "name": "斗内獅子舞",
+    "reading": "とないししまい",
+    "summary": "青森県三戸郡三戸町斗内に伝わる「斗内獅子舞」。県無形民俗文化財に指定され、斗内獅子舞保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_3.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-31",
+    "slug": "aomori15-31",
+    "name": "広船獅子(熊)踊",
+    "reading": "ひろふねしし（くま）おどり",
+    "summary": "青森県平川市広船に伝わる「広船獅子(熊)踊」。県無形民俗文化財に指定され、広船獅子踊保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_3.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-32",
+    "slug": "aomori15-32",
+    "name": "金木さなぶり荒馬踊",
+    "reading": "かなぎさなぶりあらうまおどり",
+    "summary": "青森県五所川原市金木町朝日山に伝わる「金木さなぶり荒馬踊」。県無形民俗文化財に指定され、金木さなぶり荒馬保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_3.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-33",
+    "slug": "aomori15-33",
+    "name": "田子の虫追い",
+    "reading": "たっこのむしぼい",
+    "summary": "青森県三戸郡田子町相米字細野・原字飯豊に伝わる「田子の虫追い」。県無形民俗文化財に指定され、細野虫追い保存会・飯豊自治会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "季節の節目に地域の人々が集まり、行事を行って一年の安寧や豊作を願った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_4.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-34",
+    "slug": "aomori15-34",
+    "name": "大川原の火流し",
+    "reading": "おおかわらのひながし",
+    "summary": "青森県黒石市大川原に伝わる「大川原の火流し」。県無形民俗文化財に指定され、大川原火流し保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "季節の節目に地域の人々が集まり、行事を行って一年の安寧や豊作を願った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_4.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-35",
+    "slug": "aomori15-35",
+    "name": "岩崎の鹿島祭",
+    "reading": "いわさきのかしままつり",
+    "summary": "青森県西津軽郡深浦町に伝わる「岩崎の鹿島祭」。県無形民俗文化財に指定され、松神鹿島祭保存会・黒崎鹿島祭保存会・大間越鹿島祭保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が神社や霊場に集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_4.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-36",
+    "slug": "aomori15-36",
+    "name": "福浦の歌舞伎",
+    "reading": "ふくうらのかぶき",
+    "summary": "青森県下北郡佐井村長後に伝わる「福浦の歌舞伎」。県無形民俗文化財に指定され、福浦芸能保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_4.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-37",
+    "slug": "aomori15-37",
+    "name": "法霊神楽",
+    "reading": "ほうりょうかぐら",
+    "summary": "青森県八戸市内丸に伝わる「法霊神楽」。県無形民俗文化財に指定され、おがみ神社法霊神楽保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が神社や霊場に集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_4.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-38",
+    "slug": "aomori15-38",
+    "name": "東通のもちつき踊",
+    "reading": "ひがしどおりのもちつきおどり",
+    "summary": "青森県下北郡東通村に伝わる「東通のもちつき踊」。県無形民俗文化財に指定され、東通村郷土芸能保存連合会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_4.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-39",
+    "slug": "aomori15-39",
+    "name": "東通村の獅子舞",
+    "reading": "ひがしどおりむらのししまい",
+    "summary": "青森県下北郡東通村入口、袰部に伝わる「東通村の獅子舞」。県無形民俗文化財に指定され、東通村郷土芸能保存連合会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_4.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-40",
+    "slug": "aomori15-40",
+    "name": "横浜町の獅子舞",
+    "reading": "よこはままちのししまい",
+    "summary": "青森県上北郡横浜町百目木、向平に伝わる「横浜町の獅子舞」。県無形民俗文化財に指定され、横浜町郷土芸能保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_4.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-41",
+    "slug": "aomori15-41",
+    "name": "横浜町の神楽",
+    "reading": "よこはままちのかぐら",
+    "summary": "青森県上北郡横浜町有畑、浜田、鶏沢、大豆田、檜木に伝わる「横浜町の神楽」。県無形民俗文化財に指定され、横浜町郷土芸能保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が神社や霊場に集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_4.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-42",
+    "slug": "aomori15-42",
+    "name": "黒石ねぷた",
+    "reading": "くろいしねぷた",
+    "summary": "青森県黒石市に伝わる「黒石ねぷた」。県無形民俗文化財に指定され、黒石ねぷた保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月上旬",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 65,
+    "awarenessScore": 75,
+    "generationalScore": 60,
+    "trend": "flat",
+    "howItWasDone": "季節の節目に地域の人々が集まり、行事を行って一年の安寧や豊作を願った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_4.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-43",
+    "slug": "aomori15-43",
+    "name": "岩崎の獅子(鹿)踊",
+    "reading": "いわさきのしし（しか）おどり",
+    "summary": "青森県西津軽郡深浦町大間越、久田に伝わる「岩崎の獅子(鹿)踊」。県無形民俗文化財に指定され、大間越獅子踊保存会・正久獅子舞保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_5.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-44",
+    "slug": "aomori15-44",
+    "name": "田名部の山車行事",
+    "reading": "たなぶのだしぎょうじ",
+    "summary": "青森県むつ市に伝わる「田名部の山車行事」。県無形民俗文化財に指定され、横迎町・小川町・柳町・本町・田名部町・新町が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "季節の節目に地域の人々が集まり、行事を行って一年の安寧や豊作を願った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_5.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-45",
+    "slug": "aomori15-45",
+    "name": "川内の山車行事",
+    "reading": "かわうちのだしぎょうじ",
+    "summary": "青森県むつ市に伝わる「川内の山車行事」。県無形民俗文化財に指定され、上町・中浦町・新町・浜町・仲崎町・谷地町が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "季節の節目に地域の人々が集まり、行事を行って一年の安寧や豊作を願った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_5.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-46",
+    "slug": "aomori15-46",
+    "name": "佐井の山車行事",
+    "reading": "さいのだしぎょうじ",
+    "summary": "青森県下北郡佐井村に伝わる「佐井の山車行事」。県無形民俗文化財に指定され、佐井の山車行事保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "季節の節目に地域の人々が集まり、行事を行って一年の安寧や豊作を願った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_5.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-47",
+    "slug": "aomori15-47",
+    "name": "上十川獅子踊",
+    "reading": "かみとがわししおどり",
+    "summary": "青森県黒石市上十川に伝わる「上十川獅子踊」。県無形民俗文化財に指定され、上十川獅子踊保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_5.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-48",
+    "slug": "aomori15-48",
+    "name": "脇野沢の山車行事",
+    "reading": "わきのさわのだしぎょうじ",
+    "summary": "青森県むつ市に伝わる「脇野沢の山車行事」。県無形民俗文化財に指定され、蛭子山町印・船山町印・脇野沢八幡宮が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "季節の節目に地域の人々が集まり、行事を行って一年の安寧や豊作を願った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_5.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-49",
+    "slug": "aomori15-49",
+    "name": "大畑の山車行事",
+    "reading": "おおはたのだしぎょうじ",
+    "summary": "青森県むつ市に伝わる「大畑の山車行事」。県無形民俗文化財に指定され、大畑町八幡宮例祭山車行事保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "季節の節目に地域の人々が集まり、行事を行って一年の安寧や豊作を願った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_5.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-50",
+    "slug": "aomori15-50",
+    "name": "風間浦の山車行事",
+    "reading": "かざまうらのだしぎょうじ",
+    "summary": "青森県下北郡風間浦村に伝わる「風間浦の山車行事」。県無形民俗文化財に指定され、風間浦の山車行事保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "季節の節目に地域の人々が集まり、行事を行って一年の安寧や豊作を願った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_5.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-51",
+    "slug": "aomori15-51",
+    "name": "今別町の荒馬",
+    "reading": "いまべつまちのあらま",
+    "summary": "青森県東津軽郡今別町に伝わる「今別町の荒馬」。県無形民俗文化財に指定され、今別町荒馬保存会・大川平荒馬保存会・二股荒馬保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や住民が担い手となり、祭礼や行事の場で披露されてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_5.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-52",
+    "slug": "aomori15-52",
+    "name": "岡三沢神楽",
+    "reading": "おかみさわかぐら",
+    "summary": "青森県三沢市岡三沢に伝わる「岡三沢神楽」。県無形民俗文化財に指定され、岡三沢神楽保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が神社や霊場に集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_5.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-53",
+    "slug": "aomori15-53",
+    "name": "相内の虫送り",
+    "reading": "あいうちのむしおくり",
+    "summary": "青森県五所川原市相内に伝わる「相内の虫送り」。県無形民俗文化財に指定され、相内青年団が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "季節の節目に地域の人々が集まり、行事を行って一年の安寧や豊作を願った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_6.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-54",
+    "slug": "aomori15-54",
+    "name": "鰺ヶ沢白八幡宮の大祭行事",
+    "reading": "あじがさわしらはちまんぐうのたいさいぎょうじ",
+    "summary": "青森県鰺ヶ沢町に伝わる「鰺ヶ沢白八幡宮の大祭行事」。県無形民俗文化財に指定され、白八幡宮大祭保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が神社や霊場に集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_6.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-55",
+    "slug": "aomori15-55",
+    "name": "奥戸の山車行事",
+    "reading": "おこっぺのだしぎょうじ",
+    "summary": "青森県下北郡大間町奥戸に伝わる「奥戸の山車行事」。県無形民俗文化財に指定され、奥戸地区山車行事保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "季節の節目に地域の人々が集まり、行事を行って一年の安寧や豊作を願った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_6.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-56",
+    "slug": "aomori15-56",
+    "name": "大間の山車行事",
+    "reading": "おおまのだしぎょうじ",
+    "summary": "青森県下北郡大間町大間に伝わる「大間の山車行事」。県無形民俗文化財に指定され、大間の山車行事保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "季節の節目に地域の人々が集まり、行事を行って一年の安寧や豊作を願った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_6.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-57",
+    "slug": "aomori15-57",
+    "name": "関の念仏舟",
+    "reading": "せきのねんぶつぶね",
+    "summary": "青森県西津軽郡深浦町大字関に伝わる「関の念仏舟」。県無形民俗文化財に指定され、関自治会・関浄念長寿会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が神社や霊場に集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_6.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-58",
+    "slug": "aomori15-58",
+    "name": "津軽の七日堂祭",
+    "reading": "つがるのなのかどうまつり",
+    "summary": "青森県弘前市、平川市に伝わる「津軽の七日堂祭」。県無形民俗文化財に指定され、岩木山神社百沢町会氏子・鬼神社氏子総代・猿賀神社猿賀町会氏子が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が神社や霊場に集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_6.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-aomori15-59",
+    "slug": "aomori15-59",
+    "name": "栗山太神楽",
+    "reading": "くりやまだいかぐら",
+    "summary": "青森県むつ市栗山町に伝わる「栗山太神楽」。県無形民俗文化財に指定され、栗山太神楽保存会が保護・継承を担っている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 55,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が神社や霊場に集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県無形民俗文化財一覧",
+        "author": "青森県教育委員会 文化財保護課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kenmukei_index_6.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-1",
+    "slug": "kyoto16-1",
+    "name": "京都の六斎念仏",
+    "reading": "京都の六斎念仏",
+    "summary": "京都府京都市内各地に伝わる無形民俗文化財として記録される行事・芸能「京都の六斎念仏」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月頃",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-2",
+    "slug": "kyoto16-2",
+    "name": "嵯峨大念仏狂言",
+    "reading": "嵯峨大念仏狂言",
+    "summary": "京都府京都市右京区嵯峨に伝わる無形民俗文化財として記録される行事・芸能「嵯峨大念仏狂言」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "3月頃",
+    "months": [
+      3
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-3",
+    "slug": "kyoto16-3",
+    "name": "やすらい花",
+    "reading": "やすらい花",
+    "summary": "京都府京都市北区に伝わる無形民俗文化財として記録される行事・芸能「やすらい花」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "4月頃",
+    "months": [
+      4
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-4",
+    "slug": "kyoto16-4",
+    "name": "久多の花笠踊",
+    "reading": "久多の花笠踊",
+    "summary": "京都府京都市左京区久多に伝わる無形民俗文化財として記録される行事・芸能「久多の花笠踊」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月頃",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-5",
+    "slug": "kyoto16-5",
+    "name": "矢代田楽",
+    "reading": "矢代田楽",
+    "summary": "京都府京都市右京区京北矢代町に伝わる無形民俗文化財として記録される行事・芸能「矢代田楽」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-6",
+    "slug": "kyoto16-6",
+    "name": "小塩の上げ松",
+    "reading": "小塩の上げ松",
+    "summary": "京都府京都市右京区京北小塩町に伝わる無形民俗文化財として記録される行事・芸能「小塩の上げ松」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月頃",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-7",
+    "slug": "kyoto16-7",
+    "name": "山国隊軍楽",
+    "reading": "山国隊軍楽",
+    "summary": "京都府京都市右京区京北に伝わる無形民俗文化財として記録される行事・芸能「山国隊軍楽」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-8",
+    "slug": "kyoto16-8",
+    "name": "嵯峨お松明",
+    "reading": "嵯峨お松明",
+    "summary": "京都府京都市右京区嵯峨に伝わる無形民俗文化財として記録される行事・芸能「嵯峨お松明」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "3月頃",
+    "months": [
+      3
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-9",
+    "slug": "kyoto16-9",
+    "name": "賀茂競馬",
+    "reading": "賀茂競馬",
+    "summary": "京都府京都市北区上賀茂に伝わる無形民俗文化財として記録される行事・芸能「賀茂競馬」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "5月頃",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      },
+      {
+        "type": "classical_book",
+        "title": "皇朝編年史",
+        "author": "岡谷繁実 著",
+        "publisherOrJournal": "金沢文庫[ほか]（NDL Lab PDM）",
+        "yearOrEra": "1909年刊",
+        "url": "https://dl.ndl.go.jp/pid/769208/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-10",
+    "slug": "kyoto16-10",
+    "name": "藤森神社駈馬",
+    "reading": "藤森神社駈馬",
+    "summary": "京都府京都市伏見区に伝わる無形民俗文化財として記録される行事・芸能「藤森神社駈馬」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "5月頃",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-11",
+    "slug": "kyoto16-11",
+    "name": "鞍馬竹伐り会",
+    "reading": "鞍馬竹伐り会",
+    "summary": "京都府京都市左京区鞍馬に伝わる無形民俗文化財として記録される行事・芸能「鞍馬竹伐り会」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "6月頃",
+    "months": [
+      6
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-12",
+    "slug": "kyoto16-12",
+    "name": "松ケ崎妙法送り火",
+    "reading": "松ケ崎妙法送り火",
+    "summary": "京都府京都市左京区松ケ崎に伝わる無形民俗文化財として記録される行事・芸能「松ケ崎妙法送り火」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月頃",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-13",
+    "slug": "kyoto16-13",
+    "name": "船形萬燈籠送り火",
+    "reading": "船形萬燈籠送り火",
+    "summary": "京都府京都市北区西賀茂に伝わる無形民俗文化財として記録される行事・芸能「船形萬燈籠送り火」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月頃",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-14",
+    "slug": "kyoto16-14",
+    "name": "左大文字送り火",
+    "reading": "左大文字送り火",
+    "summary": "京都府京都市北区に伝わる無形民俗文化財として記録される行事・芸能「左大文字送り火」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月頃",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-15",
+    "slug": "kyoto16-15",
+    "name": "鳥居形松明送り火",
+    "reading": "鳥居形松明送り火",
+    "summary": "京都府京都市右京区嵯峨に伝わる無形民俗文化財として記録される行事・芸能「鳥居形松明送り火」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月頃",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-16",
+    "slug": "kyoto16-16",
+    "name": "花脊松上げ",
+    "reading": "花脊松上げ",
+    "summary": "京都府京都市左京区花脊に伝わる無形民俗文化財として記録される行事・芸能「花脊松上げ」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月頃",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-17",
+    "slug": "kyoto16-17",
+    "name": "雲ケ畑松上げ",
+    "reading": "雲ケ畑松上げ",
+    "summary": "京都府京都市北区雲ケ畑に伝わる無形民俗文化財として記録される行事・芸能「雲ケ畑松上げ」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月頃",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-18",
+    "slug": "kyoto16-18",
+    "name": "広河原松上げ",
+    "reading": "広河原松上げ",
+    "summary": "京都府京都市左京区広河原に伝わる無形民俗文化財として記録される行事・芸能「広河原松上げ」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月頃",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-19",
+    "slug": "kyoto16-19",
+    "name": "烏相撲",
+    "reading": "烏相撲",
+    "summary": "京都府京都市北区上賀茂に伝わる無形民俗文化財として記録される行事・芸能「烏相撲」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "9月頃",
+    "months": [
+      9
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      },
+      {
+        "type": "classical_book",
+        "title": "日本民俗学辞典",
+        "author": "中山太郎 編",
+        "publisherOrJournal": "昭和書房（NDL Lab PDM）",
+        "yearOrEra": "1935年刊",
+        "url": "https://dl.ndl.go.jp/pid/1453354/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-20",
+    "slug": "kyoto16-20",
+    "name": "西ノ京瑞饋神輿",
+    "reading": "西ノ京瑞饋神輿",
+    "summary": "京都府京都市中京区西ノ京に伝わる無形民俗文化財として記録される行事・芸能「西ノ京瑞饋神輿」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-21",
+    "slug": "kyoto16-21",
+    "name": "北白川高盛御供",
+    "reading": "北白川高盛御供",
+    "summary": "京都府京都市左京区北白川に伝わる無形民俗文化財として記録される行事・芸能「北白川高盛御供」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-22",
+    "slug": "kyoto16-22",
+    "name": "時代祭風俗行列",
+    "reading": "時代祭風俗行列",
+    "summary": "京都府京都市に伝わる無形民俗文化財として記録される行事・芸能「時代祭風俗行列」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-23",
+    "slug": "kyoto16-23",
+    "name": "千本ゑんま堂大念仏狂言",
+    "reading": "千本ゑんま堂大念仏狂言",
+    "summary": "京都府京都市上京区に伝わる無形民俗文化財として記録される行事・芸能「千本ゑんま堂大念仏狂言」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "5月頃",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-24",
+    "slug": "kyoto16-24",
+    "name": "神泉苑狂言",
+    "reading": "神泉苑狂言",
+    "summary": "京都府京都市中京区に伝わる無形民俗文化財として記録される行事・芸能「神泉苑狂言」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "11月頃",
+    "months": [
+      11
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-25",
+    "slug": "kyoto16-25",
+    "name": "松ケ崎題目踊・さし踊",
+    "reading": "松ケ崎題目踊・さし踊",
+    "summary": "京都府京都市左京区松ケ崎に伝わる無形民俗文化財として記録される行事・芸能「松ケ崎題目踊・さし踊」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月頃",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-26",
+    "slug": "kyoto16-26",
+    "name": "鉄仙流白川踊",
+    "reading": "鉄仙流白川踊",
+    "summary": "京都府京都市左京区白川に伝わる無形民俗文化財として記録される行事・芸能「鉄仙流白川踊」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月頃",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-27",
+    "slug": "kyoto16-27",
+    "name": "修学院大日踊・紅葉音頭",
+    "reading": "修学院大日踊・紅葉音頭",
+    "summary": "京都府京都市左京区修学院に伝わる無形民俗文化財として記録される行事・芸能「修学院大日踊・紅葉音頭」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月頃",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-28",
+    "slug": "kyoto16-28",
+    "name": "大原八朔踊",
+    "reading": "大原八朔踊",
+    "summary": "京都府京都市左京区大原に伝わる無形民俗文化財として記録される行事・芸能「大原八朔踊」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "9月頃",
+    "months": [
+      9
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-29",
+    "slug": "kyoto16-29",
+    "name": "上賀茂紅葉音頭",
+    "reading": "上賀茂紅葉音頭",
+    "summary": "京都府京都市北区上賀茂に伝わる無形民俗文化財として記録される行事・芸能「上賀茂紅葉音頭」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "9月頃",
+    "months": [
+      9
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-30",
+    "slug": "kyoto16-30",
+    "name": "八瀬赦免地踊",
+    "reading": "八瀬赦免地踊",
+    "summary": "京都府京都市左京区八瀬に伝わる無形民俗文化財として記録される行事・芸能「八瀬赦免地踊」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-31",
+    "slug": "kyoto16-31",
+    "name": "おけらまいり",
+    "reading": "おけらまいり",
+    "summary": "京都府京都市東山区に伝わる無形民俗文化財として記録される行事・芸能「おけらまいり」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-32",
+    "slug": "kyoto16-32",
+    "name": "日野裸踊",
+    "reading": "日野裸踊",
+    "summary": "京都府京都市伏見区日野に伝わる無形民俗文化財として記録される行事・芸能「日野裸踊」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      },
+      {
+        "type": "classical_book",
+        "title": "日本風俗史 : 図入",
+        "author": "藤岡作太郎, 平出鏗二郎 著",
+        "publisherOrJournal": "東陽堂（NDL Lab PDM）",
+        "yearOrEra": "1897年刊",
+        "url": "https://dl.ndl.go.jp/pid/767968/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-33",
+    "slug": "kyoto16-33",
+    "name": "久多宮の町松上げ",
+    "reading": "久多宮の町松上げ",
+    "summary": "京都府京都市左京区久多宮の町に伝わる無形民俗文化財として記録される行事・芸能「久多宮の町松上げ」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月頃",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-34",
+    "slug": "kyoto16-34",
+    "name": "岩倉火祭",
+    "reading": "岩倉火祭",
+    "summary": "京都府京都市左京区岩倉に伝わる無形民俗文化財として記録される行事・芸能「岩倉火祭」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-35",
+    "slug": "kyoto16-35",
+    "name": "上賀茂さんやれ",
+    "reading": "上賀茂さんやれ",
+    "summary": "京都府京都市北区上賀茂に伝わる無形民俗文化財として記録される行事・芸能「上賀茂さんやれ」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "2月頃",
+    "months": [
+      2
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-36",
+    "slug": "kyoto16-36",
+    "name": "松尾大社御田祭",
+    "reading": "松尾大社御田祭",
+    "summary": "京都府京都市西京区に伝わる無形民俗文化財として記録される行事・芸能「松尾大社御田祭」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "7月頃",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-37",
+    "slug": "kyoto16-37",
+    "name": "市原ハモハ踊・鉄扇",
+    "reading": "市原ハモハ踊・鉄扇",
+    "summary": "京都府京都市左京区市原に伝わる無形民俗文化財として記録される行事・芸能「市原ハモハ踊・鉄扇」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月頃",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-38",
+    "slug": "kyoto16-38",
+    "name": "一乗寺鉄扇",
+    "reading": "一乗寺鉄扇",
+    "summary": "京都府京都市左京区一乗寺に伝わる無形民俗文化財として記録される行事・芸能「一乗寺鉄扇」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月頃",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-39",
+    "slug": "kyoto16-39",
+    "name": "大田神社の巫女神楽",
+    "reading": "大田神社の巫女神楽",
+    "summary": "京都府京都市北区に伝わる無形民俗文化財として記録される行事・芸能「大田神社の巫女神楽」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-40",
+    "slug": "kyoto16-40",
+    "name": "広河原ヤッサコサイ",
+    "reading": "広河原ヤッサコサイ",
+    "summary": "京都府京都市左京区広河原に伝わる無形民俗文化財として記録される行事・芸能「広河原ヤッサコサイ」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月頃",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-41",
+    "slug": "kyoto16-41",
+    "name": "一乗寺八大神社の剣鉾差し",
+    "reading": "一乗寺八大神社の剣鉾差し",
+    "summary": "京都府京都市左京区一乗寺に伝わる無形民俗文化財として記録される行事・芸能「一乗寺八大神社の剣鉾差し」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "5月頃",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-42",
+    "slug": "kyoto16-42",
+    "name": "西院春日神社の剣鉾差し",
+    "reading": "西院春日神社の剣鉾差し",
+    "summary": "京都府京都市右京区西院に伝わる無形民俗文化財として記録される行事・芸能「西院春日神社の剣鉾差し」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-43",
+    "slug": "kyoto16-43",
+    "name": "嵯峨祭の剣鉾差し",
+    "reading": "嵯峨祭の剣鉾差し",
+    "summary": "京都府京都市右京区嵯峨に伝わる無形民俗文化財として記録される行事・芸能「嵯峨祭の剣鉾差し」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "5月頃",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-44",
+    "slug": "kyoto16-44",
+    "name": "梅ケ畑平岡八幡宮の剣鉾差し",
+    "reading": "梅ケ畑平岡八幡宮の剣鉾差し",
+    "summary": "京都府京都市右京区梅ケ畑に伝わる無形民俗文化財として記録される行事・芸能「梅ケ畑平岡八幡宮の剣鉾差し」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-45",
+    "slug": "kyoto16-45",
+    "name": "上高野念仏供養踊",
+    "reading": "上高野念仏供養踊",
+    "summary": "京都府京都市左京区上高野に伝わる無形民俗文化財として記録される行事・芸能「上高野念仏供養踊」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月頃",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-46",
+    "slug": "kyoto16-46",
+    "name": "木野愛宕神社の烏帽子着",
+    "reading": "木野愛宕神社の烏帽子着",
+    "summary": "京都府京都市左京区に伝わる無形民俗文化財として記録される行事・芸能「木野愛宕神社の烏帽子着」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-47",
+    "slug": "kyoto16-47",
+    "name": "三栖の炬火祭",
+    "reading": "三栖の炬火祭",
+    "summary": "京都府京都市伏見区に伝わる無形民俗文化財として記録される行事・芸能「三栖の炬火祭」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-48",
+    "slug": "kyoto16-48",
+    "name": "小山の山の神",
+    "reading": "小山の山の神",
+    "summary": "京都府京都市北区小山に伝わる無形民俗文化財として記録される行事・芸能「小山の山の神」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "2月頃",
+    "months": [
+      2
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-49",
+    "slug": "kyoto16-49",
+    "name": "久多の山の神・お弓",
+    "reading": "久多の山の神・お弓",
+    "summary": "京都府京都市左京区久多に伝わる無形民俗文化財として記録される行事・芸能「久多の山の神・お弓」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-50",
+    "slug": "kyoto16-50",
+    "name": "大原上野町おこない・お弓",
+    "reading": "大原上野町おこない・お弓",
+    "summary": "京都府京都市左京区大原上野町に伝わる無形民俗文化財として記録される行事・芸能「大原上野町おこない・お弓」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-51",
+    "slug": "kyoto16-51",
+    "name": "平岡八幡宮の三役相撲",
+    "reading": "平岡八幡宮の三役相撲",
+    "summary": "京都府京都市右京区梅ケ畑に伝わる無形民俗文化財として記録される行事・芸能「平岡八幡宮の三役相撲」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-52",
+    "slug": "kyoto16-52",
+    "name": "御香宮祭礼獅々",
+    "reading": "御香宮祭礼獅々",
+    "summary": "京都府京都市伏見区に伝わる無形民俗文化財として記録される行事・芸能「御香宮祭礼獅々」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-53",
+    "slug": "kyoto16-53",
+    "name": "建仁寺四頭茶礼",
+    "reading": "建仁寺四頭茶礼",
+    "summary": "京都府京都市東山区に伝わる無形民俗文化財として記録される行事・芸能「建仁寺四頭茶礼」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "4月頃",
+    "months": [
+      4
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-54",
+    "slug": "kyoto16-54",
+    "name": "真如堂の十夜鉦",
+    "reading": "真如堂の十夜鉦",
+    "summary": "京都府京都市左京区に伝わる無形民俗文化財として記録される行事・芸能「真如堂の十夜鉦」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "11月頃",
+    "months": [
+      11
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-55",
+    "slug": "kyoto16-55",
+    "name": "大原野神社の神相撲",
+    "reading": "大原野神社の神相撲",
+    "summary": "京都府京都市西京区大原野に伝わる無形民俗文化財として記録される行事・芸能「大原野神社の神相撲」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "9月頃",
+    "months": [
+      9
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市内の指定・登録無形民俗文化財一覧（図録『祭り・行事』）",
+        "author": "京都市文化財保護課",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2019",
+        "url": "https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/04/matsuri_gyouji.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-56",
+    "slug": "kyoto16-56",
+    "name": "大豊神社の剣鉾差し",
+    "reading": "大豊神社の剣鉾差し",
+    "summary": "京都府京都市左京区鹿ケ谷に伝わる無形民俗文化財として記録される行事・芸能「大豊神社の剣鉾差し」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市教育委員会告示第12号（京都市登録無形民俗文化財）",
+        "author": "京都市教育委員会",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2023",
+        "url": "https://www2.city.kyoto.lg.jp/somu/bunsyo/kouhou/r0503/0331/0331_218.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-57",
+    "slug": "kyoto16-57",
+    "name": "竹田のエンザサンザ",
+    "reading": "竹田のエンザサンザ",
+    "summary": "京都府京都市伏見区竹田に伝わる無形民俗文化財として記録される行事・芸能「竹田のエンザサンザ」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都市教育委員会告示第12号（京都市登録無形民俗文化財）",
+        "author": "京都市教育委員会",
+        "publisherOrJournal": "京都市",
+        "yearOrEra": "2023",
+        "url": "https://www2.city.kyoto.lg.jp/somu/bunsyo/kouhou/r0503/0331/0331_218.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-58",
+    "slug": "kyoto16-58",
+    "name": "立花行事",
+    "reading": "立花行事",
+    "summary": "京都府亀岡市大井神社に伝わる無形民俗文化財として記録される行事・芸能「立花行事」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録文化財一覧",
+        "author": "Wikipedia（京都府文化財保護課資料に基づく一覧）",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "http://ja.wikipedia.org/wiki/京都府指定・登録文化財一覧"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-59",
+    "slug": "kyoto16-59",
+    "name": "出雲風流花踊",
+    "reading": "出雲風流花踊",
+    "summary": "京都府亀岡市出雲大神宮に伝わる無形民俗文化財として記録される行事・芸能「出雲風流花踊」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録文化財一覧",
+        "author": "Wikipedia（京都府文化財保護課資料に基づく一覧）",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "http://ja.wikipedia.org/wiki/京都府指定・登録文化財一覧"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-60",
+    "slug": "kyoto16-60",
+    "name": "棚野の千両祭",
+    "reading": "棚野の千両祭",
+    "summary": "京都府南丹市諏訪神社に伝わる無形民俗文化財として記録される行事・芸能「棚野の千両祭」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録文化財一覧",
+        "author": "Wikipedia（京都府文化財保護課資料に基づく一覧）",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "http://ja.wikipedia.org/wiki/京都府指定・登録文化財一覧"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-61",
+    "slug": "kyoto16-61",
+    "name": "大送神社の綱引き",
+    "reading": "大送神社の綱引き",
+    "summary": "京都府南丹市に伝わる無形民俗文化財として記録される行事・芸能「大送神社の綱引き」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録文化財一覧",
+        "author": "Wikipedia（京都府文化財保護課資料に基づく一覧）",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "http://ja.wikipedia.org/wiki/京都府指定・登録文化財一覧"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-62",
+    "slug": "kyoto16-62",
+    "name": "田原のカッコスリ",
+    "reading": "田原のカッコスリ",
+    "summary": "京都府南丹市多治神社に伝わる無形民俗文化財として記録される行事・芸能「田原のカッコスリ」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録文化財一覧",
+        "author": "Wikipedia（京都府文化財保護課資料に基づく一覧）",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "http://ja.wikipedia.org/wiki/京都府指定・登録文化財一覧"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-63",
+    "slug": "kyoto16-63",
+    "name": "牧山の松明行事",
+    "reading": "牧山の松明行事",
+    "summary": "京都府南丹市に伝わる無形民俗文化財として記録される行事・芸能「牧山の松明行事」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月頃",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録文化財一覧",
+        "author": "Wikipedia（京都府文化財保護課資料に基づく一覧）",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "http://ja.wikipedia.org/wiki/京都府指定・登録文化財一覧"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-64",
+    "slug": "kyoto16-64",
+    "name": "伊根祭",
+    "reading": "伊根祭",
+    "summary": "京都府伊根町に伝わる無形民俗文化財として記録される行事・芸能「伊根祭」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "7月頃",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録文化財一覧",
+        "author": "Wikipedia（京都府文化財保護課資料に基づく一覧）",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "http://ja.wikipedia.org/wiki/京都府指定・登録文化財一覧"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-65",
+    "slug": "kyoto16-65",
+    "name": "丹波の漆掻き",
+    "reading": "丹波の漆掻き",
+    "summary": "京都府福知山市に伝わる無形民俗文化財として記録される行事・芸能「丹波の漆掻き」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録文化財一覧",
+        "author": "Wikipedia（京都府文化財保護課資料に基づく一覧）",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "http://ja.wikipedia.org/wiki/京都府指定・登録文化財一覧"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-66",
+    "slug": "kyoto16-66",
+    "name": "黒部の踊子",
+    "reading": "黒部の踊子",
+    "summary": "京都府京丹後市に伝わる無形民俗文化財として記録される行事・芸能「黒部の踊子」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録文化財一覧",
+        "author": "Wikipedia（京都府文化財保護課資料に基づく一覧）",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "http://ja.wikipedia.org/wiki/京都府指定・登録文化財一覧"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-67",
+    "slug": "kyoto16-67",
+    "name": "舟木の踊子",
+    "reading": "舟木の踊子",
+    "summary": "京都府京丹後市に伝わる無形民俗文化財として記録される行事・芸能「舟木の踊子」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録文化財一覧",
+        "author": "Wikipedia（京都府文化財保護課資料に基づく一覧）",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "http://ja.wikipedia.org/wiki/京都府指定・登録文化財一覧"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-68",
+    "slug": "kyoto16-68",
+    "name": "東一口のトンド",
+    "reading": "東一口のトンド",
+    "summary": "京都府久御山町に伝わる無形民俗文化財として記録される行事・芸能「東一口のトンド」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月頃",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録文化財一覧",
+        "author": "Wikipedia（京都府文化財保護課資料に基づく一覧）",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "http://ja.wikipedia.org/wiki/京都府指定・登録文化財一覧"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-69",
+    "slug": "kyoto16-69",
+    "name": "東一口の双盤念仏",
+    "reading": "東一口の双盤念仏",
+    "summary": "京都府久御山町に伝わる無形民俗文化財として記録される行事・芸能「東一口の双盤念仏」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定・登録文化財一覧",
+        "author": "Wikipedia（京都府文化財保護課資料に基づく一覧）",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "http://ja.wikipedia.org/wiki/京都府指定・登録文化財一覧"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-70",
+    "slug": "kyoto16-70",
+    "name": "野中の田楽",
+    "reading": "野中の田楽",
+    "summary": "京都府京丹後市に伝わる無形民俗文化財として記録される行事・芸能「野中の田楽」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "京都府指定無形民俗文化財「野中の田楽」映像記録解説書",
+        "author": "京都府教育庁指導部文化財保護課",
+        "publisherOrJournal": "京都府教育委員会",
+        "yearOrEra": "2017",
+        "url": "https://opac.libnet.pref.okayama.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009812511926"
+      }
+    ]
+  },
+  {
+    "id": "ed-kyoto16-71",
+    "slug": "kyoto16-71",
+    "name": "和知人形浄瑠璃",
+    "reading": "和知人形浄瑠璃",
+    "summary": "京都府京丹波町に伝わる無形民俗文化財として記録される行事・芸能「和知人形浄瑠璃」。地域の人々によって受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の保存団体や氏子・住民が集まり、神事・行列・芸能の奉納などを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "まねてまねぶ伝統芸能「まねっこ浄瑠璃」",
+        "author": "京都府",
+        "publisherOrJournal": "京都府",
+        "yearOrEra": "2025",
+        "url": "https://www.pref.kyoto.jp/n-ki-kikaku/news/manekkojyoruri2025.html"
+      }
+    ]
   }
 ]
