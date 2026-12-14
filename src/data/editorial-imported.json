@@ -396215,5 +396215,1396 @@
         "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/okinawa.html"
       }
     ]
+  },
+  {
+    "id": "ed-maff14b-19-0001",
+    "slug": "maff14b-19-0001",
+    "name": "ほうとう",
+    "reading": "ほうとう",
+    "summary": "山梨県に伝わる郷土料理で、平打ちの麺とかぼちゃなどの野菜を味噌仕立ての汁で煮込んだもの。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "ほうとう",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%BB%E3%81%86%E3%81%A8%E3%81%86",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Houtou.jpg/330px-Houtou.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "日本の山梨県の郷土料理",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E3%81%BB%E3%81%86%E3%81%A8%E3%81%86"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 69630,
+      "monthlyViews": [
+        8978,
+        6915,
+        5242,
+        4153,
+        5404,
+        4121,
+        3665,
+        4710,
+        4563,
+        7521,
+        7267,
+        7091
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      },
+      {
+        "type": "academic_paper",
+        "title": "郷土料理ほうとうの変遷と伝承",
+        "publisherOrJournal": "日本調理科学会大会研究発表要旨集",
+        "yearOrEra": "2018年",
+        "url": "https://www.jstage.jst.go.jp/article/ajscs/30/0/30_8/_article/-char/ja/",
+        "doi": "10.11402/ajscs.30.0_8",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0002",
+    "slug": "maff14b-19-0002",
+    "name": "せいだのたまじ",
+    "reading": "せいだのたまじ",
+    "summary": "山梨県に伝わる郷土料理「せいだのたまじ」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0003",
+    "slug": "maff14b-19-0003",
+    "name": "みみ（山梨）",
+    "reading": "みみ",
+    "summary": "山梨県に伝わる郷土料理「みみ」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      },
+      {
+        "type": "academic_paper",
+        "title": "消えゆく美音に酔いしれる：みみは万能への入り口",
+        "publisherOrJournal": "ファルマシア",
+        "yearOrEra": "2017年",
+        "url": "https://www.jstage.jst.go.jp/article/faruawpsj/53/1/53_7_1/_article/-char/ja/",
+        "doi": "10.14894/faruawpsj.53.1_7_1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0004",
+    "slug": "maff14b-19-0004",
+    "name": "甘納豆のお赤飯",
+    "reading": "あまなっとうのおせきはん",
+    "summary": "山梨県に伝わる郷土料理「甘納豆のお赤飯」。祝い事の食として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（祝い事）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0005",
+    "slug": "maff14b-19-0005",
+    "name": "あわびの煮貝",
+    "reading": "あわびのにがい",
+    "summary": "山梨県に伝わる郷土料理「あわびの煮貝」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0006",
+    "slug": "maff14b-19-0006",
+    "name": "鳥もつ煮",
+    "reading": "とりもつに",
+    "summary": "山梨県に伝わる郷土料理「鳥もつ煮」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0007",
+    "slug": "maff14b-19-0007",
+    "name": "めまき",
+    "reading": "めまき",
+    "summary": "山梨県に伝わる郷土料理「めまき」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0008",
+    "slug": "maff14b-19-0008",
+    "name": "小豆ほうとう",
+    "reading": "あずきほうとう",
+    "summary": "山梨県に伝わる郷土料理「小豆ほうとう」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0009",
+    "slug": "maff14b-19-0009",
+    "name": "おざら",
+    "reading": "おざら",
+    "summary": "山梨県に伝わる郷土料理「おざら」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0010",
+    "slug": "maff14b-19-0010",
+    "name": "甲州小梅漬",
+    "reading": "こうしゅうこうめづけ",
+    "summary": "山梨県に伝わる郷土料理「甲州小梅漬」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0011",
+    "slug": "maff14b-19-0011",
+    "name": "枯露柿",
+    "reading": "ころがき",
+    "summary": "山梨県に伝わる郷土料理「枯露柿」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      },
+      {
+        "type": "academic_paper",
+        "title": "あなたも驚き、発見する世界天文年",
+        "publisherOrJournal": "サイエンスウィンドウ",
+        "yearOrEra": "2009年",
+        "url": "https://www.jstage.jst.go.jp/article/sciencewindow/2/10/2_20090210/_article/-char/ja/",
+        "doi": "10.1241/sciencewindow.20090210",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0012",
+    "slug": "maff14b-19-0012",
+    "name": "吉田のうどん",
+    "reading": "よしだのうどん",
+    "summary": "山梨県富士吉田周辺に伝わる郷土料理で、コシの強い太麺のうどんとして知られる。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "吉田のうどん",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%90%89%E7%94%B0%E3%81%AE%E3%81%86%E3%81%A9%E3%82%93",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Yoshida_udon_001.jpg/330px-Yoshida_udon_001.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "富士吉田市及び同市を含む山梨県郡内地方の郷土料理",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E5%90%89%E7%94%B0%E3%81%AE%E3%81%86%E3%81%A9%E3%82%93"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 27692,
+      "monthlyViews": [
+        2316,
+        2497,
+        2137,
+        2326,
+        2973,
+        2094,
+        2223,
+        2487,
+        2435,
+        2317,
+        2442,
+        1445
+      ],
+      "peakMonth": 5,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0013",
+    "slug": "maff14b-19-0013",
+    "name": "さんまめし",
+    "reading": "さんまめし",
+    "summary": "山梨県に伝わる郷土料理「さんまめし」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0014",
+    "slug": "maff14b-19-0014",
+    "name": "やこめ",
+    "reading": "やこめ",
+    "summary": "山梨県に伝わる郷土料理「やこめ」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0015",
+    "slug": "maff14b-19-0015",
+    "name": "あけぼの大豆の枝豆",
+    "reading": "あけぼのだいずのえだまめ",
+    "summary": "山梨県に伝わる郷土料理「あけぼの大豆の枝豆」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0016",
+    "slug": "maff14b-19-0016",
+    "name": "あんびん",
+    "reading": "あんびん",
+    "summary": "山梨県に伝わる郷土料理「あんびん」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0017",
+    "slug": "maff14b-19-0017",
+    "name": "いもがら入り太巻き寿司",
+    "reading": "いもがらいりふとまきずし",
+    "summary": "山梨県に伝わる郷土料理「いもがら入り太巻き寿司」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0018",
+    "slug": "maff14b-19-0018",
+    "name": "うすやき",
+    "reading": "うすやき",
+    "summary": "山梨県に伝わる郷土料理「うすやき」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0019",
+    "slug": "maff14b-19-0019",
+    "name": "おしゃかこごり",
+    "reading": "おしゃかこごり",
+    "summary": "山梨県に伝わる郷土料理「おしゃかこごり」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0020",
+    "slug": "maff14b-19-0020",
+    "name": "おばく",
+    "reading": "おばく",
+    "summary": "山梨県に伝わる郷土料理「おばく」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0021",
+    "slug": "maff14b-19-0021",
+    "name": "うらじろまんじゅう",
+    "reading": "うらじろまんじゅう",
+    "summary": "山梨県に伝わる郷土料理「うらじろまんじゅう」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0022",
+    "slug": "maff14b-19-0022",
+    "name": "かつ丼",
+    "reading": "かつどん",
+    "summary": "山梨県に伝わる郷土料理「かつ丼」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "かつ丼",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%84%E4%B8%BC",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Katsudon_001.jpg/330px-Katsudon_001.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "日本の丼料理",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%84%E4%B8%BC"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 47029,
+      "monthlyViews": [
+        4280,
+        3950,
+        4269,
+        4187,
+        4186,
+        3749,
+        3610,
+        3833,
+        3736,
+        4019,
+        3741,
+        3469
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0023",
+    "slug": "maff14b-19-0023",
+    "name": "茂倉瓜の冷や汁",
+    "reading": "もくらうりのひやじる",
+    "summary": "山梨県に伝わる郷土料理「茂倉瓜の冷や汁」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0024",
+    "slug": "maff14b-19-0024",
+    "name": "じゃがいもとひじきの煮物",
+    "reading": "じゃがいもとひじきのにもの",
+    "summary": "山梨県に伝わる郷土料理「じゃがいもとひじきの煮物」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0025",
+    "slug": "maff14b-19-0025",
+    "name": "月の雫",
+    "reading": "つきのしずく",
+    "summary": "山梨県に伝わる郷土料理「月の雫」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0026",
+    "slug": "maff14b-19-0026",
+    "name": "馬刺し",
+    "reading": "ばさし",
+    "summary": "山梨県に伝わる郷土料理「馬刺し」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "馬刺し",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E9%A6%AC%E5%88%BA%E3%81%97",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Horsemeat%2CAsahikawa-20160724.jpg/330px-Horsemeat%2CAsahikawa-20160724.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "馬肉の刺身",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E9%A6%AC%E5%88%BA%E3%81%97"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 27173,
+      "monthlyViews": [
+        2631,
+        2395,
+        2654,
+        2283,
+        2516,
+        2540,
+        2137,
+        2183,
+        2098,
+        2016,
+        1923,
+        1797
+      ],
+      "peakMonth": 3,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0027",
+    "slug": "maff14b-19-0027",
+    "name": "夕顔のみそ汁",
+    "reading": "ゆうがおのみそしる",
+    "summary": "山梨県に伝わる郷土料理「夕顔のみそ汁」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0028",
+    "slug": "maff14b-19-0028",
+    "name": "生湯葉",
+    "reading": "なまゆば",
+    "summary": "山梨県に伝わる郷土料理「生湯葉」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0029",
+    "slug": "maff14b-19-0029",
+    "name": "しょうゆの実（山梨）",
+    "reading": "しょうゆのみ",
+    "summary": "山梨県に伝わる郷土料理「しょうゆの実」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-maff14b-19-0030",
+    "slug": "maff14b-19-0030",
+    "name": "いのぶた鍋",
+    "reading": "いのぶたなべ",
+    "summary": "山梨県に伝わる郷土料理「いのぶた鍋」。家庭や地域の食文化として受け継がれてきた。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（家庭・地域の食として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 30,
+    "awarenessScore": 40,
+    "generationalScore": 30,
+    "trend": "down",
+    "howItWasDone": "地元の食材を用い、家庭ごとに受け継がれた作り方で供された。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "うちの郷土料理",
+        "author": "農林水産省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/yamanasi.html"
+      }
+    ]
   }
 ]
