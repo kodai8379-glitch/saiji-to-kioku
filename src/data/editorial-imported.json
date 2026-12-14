@@ -14519,5 +14519,1224 @@
         "url": "https://dl.ndl.go.jp/pid/953196"
       }
     ]
+  },
+  {
+    "id": "ed-sapporo-yuki-matsuri",
+    "slug": "sapporo-yuki-matsuri",
+    "name": "札幌雪まつり",
+    "reading": "さっぽろゆきまつり",
+    "summary": "札幌で開かれる雪と氷の祭典。大通公園などに巨大な雪像や氷像が並び、国内外から多くの見物客が訪れる冬の代表的行事。",
+    "scope": "local",
+    "prefectures": [
+      "01"
+    ],
+    "category": "modern_import",
+    "originYear": 1950,
+    "originEra": "昭和時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "2月上旬",
+    "months": [
+      2
+    ],
+    "wikipediaTitle": "さっぽろ雪まつり",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E9%9B%AA%E3%81%BE%E3%81%A4%E3%82%8A",
+    "practiceScore": 90,
+    "awarenessScore": 95,
+    "generationalScore": 85,
+    "trend": "flat",
+    "howItWasDone": "市民や自衛隊などが雪像を制作し、夜間はライトアップされる。",
+    "declineReasons": [
+      "commercial_replacement"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Odori_Park_Sapporo_Snow_Festival_2007.JPG/330px-Odori_Park_Sapporo_Snow_Festival_2007.JPG?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "北海道札幌市で毎年2月に開催される雪と氷の祭典",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E9%9B%AA%E3%81%BE%E3%81%A4%E3%82%8A"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 31918,
+      "monthlyViews": [
+        6271,
+        7211,
+        1937,
+        1286,
+        2251,
+        2263,
+        1418,
+        1298,
+        1672,
+        1969,
+        2153,
+        2189
+      ],
+      "peakMonth": 2,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "Festivals of Japan: illustrated",
+        "author": "芳賀日出男",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1986",
+        "url": "https://archive.org/details/festivalsofjapan0000unse"
+      }
+    ]
+  },
+  {
+    "id": "ed-hadaka-matsuri",
+    "slug": "hadaka-matsuri",
+    "name": "裸まつり",
+    "reading": "はだかまつり",
+    "summary": "ふんどし姿の男たちが神事に参加する祭りの総称。厄払いや豊作祈願を込め、宝木の争奪や水垢離など荒々しい所作で知られる。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "local_folk",
+    "originYear": 1500,
+    "originEra": "室町時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "冬（地域により異なる）",
+    "months": [
+      2
+    ],
+    "wikipediaTitle": "裸祭り",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E8%A3%B8%E7%A5%AD%E3%82%8A",
+    "practiceScore": 55,
+    "awarenessScore": 70,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "裸の男たちが押し合いながら宝木や神輿を奪い合う。",
+    "declineReasons": [
+      "depopulation_aging",
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Hadaka_Matsuri_small.JPG/330px-Hadaka_Matsuri_small.JPG?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "男性参加者が褌姿など裸体に近い姿、または全裸で参加する祭り",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E8%A3%B8%E7%A5%AD%E3%82%8A"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 31276,
+      "monthlyViews": [
+        3071,
+        6157,
+        2061,
+        1652,
+        1953,
+        1692,
+        1894,
+        2175,
+        2389,
+        3677,
+        2014,
+        2541
+      ],
+      "peakMonth": 2,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "Festivals of Japan: illustrated",
+        "author": "芳賀日出男",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1986",
+        "url": "https://archive.org/details/festivalsofjapan0000unse"
+      }
+    ]
+  },
+  {
+    "id": "ed-bonden",
+    "slug": "bonden",
+    "name": "ぼんでん",
+    "reading": "ぼんでん",
+    "summary": "秋田県を中心に、色鮮やかな飾りを付けた梵天を神社へ奉納する行事。若者組が担いで練り歩き、五穀豊穣や家内安全を祈る。",
+    "scope": "local",
+    "prefectures": [
+      "05"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "正月〜2月（地域により異なる）",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "梵天祭",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E6%A2%B5%E5%A4%A9%E3%81%BE%E3%81%A4%E3%82%8A",
+    "practiceScore": 45,
+    "awarenessScore": 40,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "梵天を奪い合うようにして神社へ駆け込み奉納する。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 287,
+      "monthlyViews": [
+        51,
+        35,
+        21,
+        15,
+        8,
+        5,
+        21,
+        24,
+        25,
+        24,
+        44,
+        14
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "Festivals of Japan: illustrated",
+        "author": "芳賀日出男",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1986",
+        "url": "https://archive.org/details/festivalsofjapan0000unse"
+      }
+    ]
+  },
+  {
+    "id": "ed-uesugi-matsuri",
+    "slug": "uesugi-matsuri",
+    "name": "上杉まつり",
+    "reading": "うえすぎまつり",
+    "summary": "山形県米沢市で上杉謙信公を顕彰する祭り。武者行列や川中島合戦の再現が見どころで、米沢の春を代表する行事。",
+    "scope": "local",
+    "prefectures": [
+      "06"
+    ],
+    "category": "local_folk",
+    "originYear": 1960,
+    "originEra": "昭和時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "5月上旬（ゴールデンウィーク）",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "上杉まつり",
+    "practiceScore": 80,
+    "awarenessScore": 65,
+    "generationalScore": 75,
+    "trend": "flat",
+    "howItWasDone": "甲冑姿の武者行列が市内を練り歩く。",
+    "declineReasons": [
+      "commercial_replacement"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "Festivals of Japan: illustrated",
+        "author": "芳賀日出男",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1986",
+        "url": "https://archive.org/details/festivalsofjapan0000unse"
+      },
+      {
+        "type": "classical_book",
+        "title": "近世日本国民史",
+        "author": "徳富猪一郎 著",
+        "publisherOrJournal": "民友社（NDL Lab PDM）",
+        "yearOrEra": "1935年刊",
+        "url": "https://dl.ndl.go.jp/pid/1223807/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-shingenko-matsuri",
+    "slug": "shingenko-matsuri",
+    "name": "信玄公まつり",
+    "reading": "しんげんこうまつり",
+    "summary": "山梨県甲府市で武田信玄公を顕彰する祭り。甲州軍団出陣を再現する武者行列が市内を進む、県内最大級の春祭り。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1970,
+    "originEra": "昭和時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "4月上旬",
+    "months": [
+      4
+    ],
+    "wikipediaTitle": "信玄公祭り",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%BF%A1%E7%8E%84%E5%85%AC%E7%A5%AD%E3%82%8A",
+    "practiceScore": 80,
+    "awarenessScore": 65,
+    "generationalScore": 75,
+    "trend": "flat",
+    "howItWasDone": "大将以下、甲冑姿の軍団行列が出陣式を行う。",
+    "declineReasons": [
+      "commercial_replacement"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Shingen-ko_Festival_20260404.jpg/330px-Shingen-ko_Festival_20260404.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "山梨県甲府市において行われているイベント",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E4%BF%A1%E7%8E%84%E5%85%AC%E7%A5%AD%E3%82%8A"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 12020,
+      "monthlyViews": [
+        730,
+        753,
+        1660,
+        5151,
+        550,
+        422,
+        317,
+        514,
+        376,
+        473,
+        565,
+        509
+      ],
+      "peakMonth": 4,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "Festivals of Japan: illustrated",
+        "author": "芳賀日出男",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1986",
+        "url": "https://archive.org/details/festivalsofjapan0000unse"
+      }
+    ]
+  },
+  {
+    "id": "ed-hidaka-hibuse-matsuri",
+    "slug": "hidaka-hibuse-matsuri",
+    "name": "日高火防まつり",
+    "reading": "ひだかひぶせまつり",
+    "summary": "埼玉県日高市高麗神社周辺の火伏せ祈願の祭り。山車の曳き回しや競り合いを通じ、火災除けと地域の結束を祈る。",
+    "scope": "local",
+    "prefectures": [
+      "11"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "4月下旬",
+    "months": [
+      4
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 60,
+    "awarenessScore": 35,
+    "generationalScore": 55,
+    "trend": "flat",
+    "howItWasDone": "町ごとに山車を出し、囃子に合わせて曳き回す。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "Festivals of Japan: illustrated",
+        "author": "芳賀日出男",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1986",
+        "url": "https://archive.org/details/festivalsofjapan0000unse"
+      }
+    ]
+  },
+  {
+    "id": "ed-hamamatsu-matsuri",
+    "slug": "hamamatsu-matsuri",
+    "name": "浜松まつり",
+    "reading": "はままつまつり",
+    "summary": "静岡県浜松市の初子誕生を祝う凧揚げ合戦と御殿屋台の引き回しで知られる祭り。町ごとに大凧を揚げ、夜は屋台が練り歩く。",
+    "scope": "local",
+    "prefectures": [
+      "22"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "5月3日〜5日",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "浜松まつり",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E6%9D%BE%E3%81%BE%E3%81%A4%E3%82%8A",
+    "practiceScore": 90,
+    "awarenessScore": 85,
+    "generationalScore": 85,
+    "trend": "flat",
+    "howItWasDone": "初子の家では祝い凧を揚げ、町衆が糸切り合戦を行う。",
+    "declineReasons": [
+      "commercial_replacement"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Hamamatsu_festival_c.JPG/330px-Hamamatsu_festival_c.JPG?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "浜松市で毎年GW期間中に開催される祭り",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E6%9D%BE%E3%81%BE%E3%81%A4%E3%82%8A"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 21461,
+      "monthlyViews": [
+        776,
+        756,
+        1172,
+        3563,
+        8712,
+        947,
+        660,
+        792,
+        871,
+        1530,
+        971,
+        711
+      ],
+      "peakMonth": 5,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "Festivals of Japan: illustrated",
+        "author": "芳賀日出男",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1986",
+        "url": "https://archive.org/details/festivalsofjapan0000unse"
+      }
+    ]
+  },
+  {
+    "id": "ed-yokohama-minato-matsuri",
+    "slug": "yokohama-minato-matsuri",
+    "name": "横浜みなとまつり",
+    "reading": "よこはまみなとまつり",
+    "summary": "港町横浜の開港を祝う市民祭り。パレードや花火、港周辺の催しを通じて海と港への親しみを深める近代の都市祭り。",
+    "scope": "local",
+    "prefectures": [
+      "14"
+    ],
+    "category": "modern_import",
+    "originYear": 1980,
+    "originEra": "昭和時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "5月〜6月頃",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 75,
+    "awarenessScore": 60,
+    "generationalScore": 65,
+    "trend": "flat",
+    "howItWasDone": "国際仮装行列などのパレードが市街を進む。",
+    "declineReasons": [
+      "commercial_replacement"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "Festivals of Japan: illustrated",
+        "author": "芳賀日出男",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1986",
+        "url": "https://archive.org/details/festivalsofjapan0000unse"
+      }
+    ]
+  },
+  {
+    "id": "ed-gion-matsuri",
+    "slug": "gion-matsuri",
+    "name": "祇園祭",
+    "reading": "ぎおんまつり",
+    "summary": "京都・八坂神社の祭礼で、日本三大祭りの一つ。疫病退散を祈って始まり、豪華な山鉾巡行と宵山の賑わいで知られる一か月にわたる祭り。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "annual",
+    "originYear": 869,
+    "originEra": "平安時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "7月1日〜31日（山鉾巡行は17日・24日）",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "祇園祭",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E7%A5%87%E5%9C%92%E7%A5%AD",
+    "practiceScore": 95,
+    "awarenessScore": 100,
+    "generationalScore": 90,
+    "trend": "flat",
+    "howItWasDone": "町衆が山鉾を組み立て、巡行で辻回しを行う。",
+    "declineReasons": [
+      "commercial_replacement"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Gion_Matsuri_2017-5.jpg/330px-Gion_Matsuri_2017-5.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "京都市の祭り",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E7%A5%87%E5%9C%92%E7%A5%AD"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 78420,
+      "monthlyViews": [
+        4713,
+        4111,
+        3414,
+        3594,
+        5326,
+        6502,
+        29702,
+        5871,
+        3993,
+        4640,
+        3485,
+        3069
+      ],
+      "peakMonth": 7,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "Festivals of Japan: illustrated",
+        "author": "芳賀日出男",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1986",
+        "url": "https://archive.org/details/festivalsofjapan0000unse"
+      },
+      {
+        "type": "classical_book",
+        "title": "祇園祭烑灯蔵",
+        "author": "蘭奢亭香保留 作||栄松斎長喜 画",
+        "publisherOrJournal": "国立国会図書館（NDL Lab PDM）",
+        "yearOrEra": "享和2 年刊",
+        "url": "https://dl.ndl.go.jp/pid/2534085/1/1",
+        "isAutoCollected": true
+      },
+      {
+        "type": "academic_paper",
+        "title": "歴史都市の都心地域における町コミュニティに関する研究",
+        "publisherOrJournal": "都市計画論文集",
+        "yearOrEra": "1991年",
+        "url": "https://www.jstage.jst.go.jp/article/journalcpij/26/0/26_1/_article/-char/ja/",
+        "doi": "10.11361/journalcpij.26.1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-tenjin-matsuri-osaka",
+    "slug": "tenjin-matsuri-osaka",
+    "name": "天神祭",
+    "reading": "てんじんまつり",
+    "summary": "大阪・大阪天満宮の祭礼で、日本三大祭りの一つ。陸渡御と船渡御、奉納花火で知られ、水の都大阪の夏を象徴する。",
+    "scope": "local",
+    "prefectures": [
+      "27"
+    ],
+    "category": "annual",
+    "originYear": 951,
+    "originEra": "平安時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "7月24日・25日",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "天神祭",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%A5%9E%E7%A5%AD",
+    "practiceScore": 95,
+    "awarenessScore": 95,
+    "generationalScore": 90,
+    "trend": "flat",
+    "howItWasDone": "神輿や船が大川を渡り、夜空に花火が上がる。",
+    "declineReasons": [
+      "commercial_replacement"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/120725_Osaka_Tenjinmatsuri_Japan08bs.jpg/330px-120725_Osaka_Tenjinmatsuri_Japan08bs.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "大阪天満宮を中心として大阪市で行われる祭り",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%A5%9E%E7%A5%AD"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 51035,
+      "monthlyViews": [
+        3094,
+        2107,
+        1382,
+        1194,
+        2878,
+        2991,
+        24760,
+        2545,
+        2067,
+        4092,
+        2360,
+        1565
+      ],
+      "peakMonth": 7,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "Festivals of Japan: illustrated",
+        "author": "芳賀日出男",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1986",
+        "url": "https://archive.org/details/festivalsofjapan0000unse"
+      },
+      {
+        "type": "classical_book",
+        "title": "諸國年中行事",
+        "author": "鐵道省 編纂",
+        "publisherOrJournal": "日本旅行協會（NDL Lab PDM）",
+        "yearOrEra": "1939年刊",
+        "url": "https://dl.ndl.go.jp/pid/1901351/1/1",
+        "isAutoCollected": true
+      },
+      {
+        "type": "academic_paper",
+        "title": "観光地域研究・上野天神祭",
+        "publisherOrJournal": "太成学院大学紀要",
+        "yearOrEra": "2010年",
+        "url": "https://www.jstage.jst.go.jp/article/taiseikiyou/12/0/12_KJ00005994099/_article/-char/ja/",
+        "doi": "10.20689/taiseikiyou.12.0_23",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-hanagasa-matsuri",
+    "slug": "hanagasa-matsuri",
+    "name": "花笠まつり",
+    "reading": "はながさまつり",
+    "summary": "山形市の夏祭り。紅花をあしらった花笠を手に「ヤッショ、マカショ」の掛け声で踊る花笠踊りのパレードが中心。",
+    "scope": "local",
+    "prefectures": [
+      "06"
+    ],
+    "category": "local_folk",
+    "originYear": 1964,
+    "originEra": "昭和時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月5日〜7日",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "山形花笠まつり",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E7%AC%A0%E3%81%BE%E3%81%A4%E3%82%8A",
+    "practiceScore": 85,
+    "awarenessScore": 80,
+    "generationalScore": 80,
+    "trend": "flat",
+    "howItWasDone": "団体ごとに揃いの衣装で花笠踊りを披露しながら進む。",
+    "declineReasons": [
+      "commercial_replacement"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 14824,
+      "monthlyViews": [
+        1496,
+        1180,
+        859,
+        557,
+        1332,
+        1487,
+        1319,
+        2835,
+        950,
+        1030,
+        836,
+        943
+      ],
+      "peakMonth": 8,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "Festivals of Japan: illustrated",
+        "author": "芳賀日出男",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1986",
+        "url": "https://archive.org/details/festivalsofjapan0000unse"
+      },
+      {
+        "type": "academic_paper",
+        "title": "参加者のアイデンティティからみる現代の祭りの存立要因",
+        "publisherOrJournal": "日本地理学会発表要旨集",
+        "yearOrEra": "2019年",
+        "url": "https://www.jstage.jst.go.jp/article/ajg/2019s/0/2019s_288/_article/-char/ja/",
+        "doi": "10.14866/ajg.2019s.0_288",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-hamakudari-sai",
+    "slug": "hamakudari-sai",
+    "name": "浜降祭",
+    "reading": "はまくだりさい",
+    "summary": "神奈川県茅ヶ崎市の海岸に寒川神社をはじめとする神輿が集まる祭り。神輿を海に入れる浜降りの神事で知られる。",
+    "scope": "local",
+    "prefectures": [
+      "14"
+    ],
+    "category": "faith",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "7月中旬（海の日）",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "浜降祭",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E9%99%8D%E7%A5%AD",
+    "practiceScore": 70,
+    "awarenessScore": 55,
+    "generationalScore": 65,
+    "trend": "flat",
+    "howItWasDone": "夜明けに神輿が海岸へ担ぎ出され、波打ち際で禊を行う。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/%E6%B5%9C%E9%99%8D%E7%A5%AD.jpg/330px-%E6%B5%9C%E9%99%8D%E7%A5%AD.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "神奈川県茅ヶ崎市で行われる祭り",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E9%99%8D%E7%A5%AD"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 6773,
+      "monthlyViews": [
+        345,
+        209,
+        227,
+        218,
+        400,
+        487,
+        2629,
+        330,
+        338,
+        798,
+        508,
+        284
+      ],
+      "peakMonth": 7,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "Festivals of Japan: illustrated",
+        "author": "芳賀日出男",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1986",
+        "url": "https://archive.org/details/festivalsofjapan0000unse"
+      },
+      {
+        "type": "classical_book",
+        "title": "祭祀に就いて",
+        "author": "座田司氏 [著]||東方書院 編",
+        "publisherOrJournal": "東方書院（NDL Lab PDM）",
+        "yearOrEra": "1935年刊",
+        "url": "https://dl.ndl.go.jp/pid/1053614/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-tsunabi",
+    "slug": "tsunabi",
+    "name": "綱火",
+    "reading": "つなび",
+    "summary": "綱に仕掛けた花火を操り、人形や文字を火の粉で描く伝統花火。茨城・栃木などに残り、神社の祭礼で奉納される。",
+    "scope": "regional",
+    "prefectures": [
+      "08",
+      "09"
+    ],
+    "category": "local_folk",
+    "originYear": 1600,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "夏（地域により異なる）",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "綱火",
+    "practiceScore": 40,
+    "awarenessScore": 35,
+    "generationalScore": 35,
+    "trend": "flat",
+    "howItWasDone": "綱を引いて火花の人形を動かし、物語を演じる。",
+    "declineReasons": [
+      "depopulation_aging",
+      "urbanization_fire_rules"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "Festivals of Japan: illustrated",
+        "author": "芳賀日出男",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1986",
+        "url": "https://archive.org/details/festivalsofjapan0000unse"
+      }
+    ]
+  },
+  {
+    "id": "ed-toono-matsuri",
+    "slug": "toono-matsuri",
+    "name": "遠野まつり",
+    "reading": "とおのまつり",
+    "summary": "岩手県遠野市の秋祭り。鹿踊りや神楽など遠野郷の郷土芸能が一堂に集まり、町を練り歩く。",
+    "scope": "local",
+    "prefectures": [
+      "03"
+    ],
+    "category": "local_folk",
+    "originYear": 1970,
+    "originEra": "昭和時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "9月中旬",
+    "months": [
+      9
+    ],
+    "wikipediaTitle": "遠野まつり",
+    "practiceScore": 65,
+    "awarenessScore": 45,
+    "generationalScore": 60,
+    "trend": "flat",
+    "howItWasDone": "各集落の芸能団体が装束を着けて演舞する。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "Festivals of Japan: illustrated",
+        "author": "芳賀日出男",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1986",
+        "url": "https://archive.org/details/festivalsofjapan0000unse"
+      }
+    ]
+  },
+  {
+    "id": "ed-tsurugaoka-hachimangu-reitaisai",
+    "slug": "tsurugaoka-hachimangu-reitaisai",
+    "name": "鶴岡八幡宮例大祭",
+    "reading": "つるがおかはちまんぐうれいたいさい",
+    "summary": "神奈川県鎌倉市・鶴岡八幡宮の例祭。流鏑馬神事が有名で、武家の古都の伝統を今に伝える秋の大祭。",
+    "scope": "local",
+    "prefectures": [
+      "14"
+    ],
+    "category": "faith",
+    "originYear": 1180,
+    "originEra": "鎌倉時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "9月14日〜16日",
+    "months": [
+      9
+    ],
+    "wikipediaTitle": "鶴岡八幡宮",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E5%B2%A1%E5%85%AB%E5%B9%A1%E5%AE%AE",
+    "practiceScore": 85,
+    "awarenessScore": 75,
+    "generationalScore": 80,
+    "trend": "flat",
+    "howItWasDone": "馬上から的を射る流鏑馬が若宮大路で行われる。",
+    "declineReasons": [
+      "commercial_replacement"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/TsurugaokaHachimangu_by_ulysses_powers_in_Kamakura.jpg/330px-TsurugaokaHachimangu_by_ulysses_powers_in_Kamakura.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "神奈川県鎌倉市雪ノ下にある神社",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E5%B2%A1%E5%85%AB%E5%B9%A1%E5%AE%AE"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 119540,
+      "monthlyViews": [
+        15771,
+        12795,
+        8337,
+        9353,
+        11938,
+        9574,
+        6890,
+        7765,
+        9094,
+        9406,
+        9575,
+        9042
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "Festivals of Japan: illustrated",
+        "author": "芳賀日出男",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1986",
+        "url": "https://archive.org/details/festivalsofjapan0000unse"
+      }
+    ]
+  },
+  {
+    "id": "ed-aizu-byakko-matsuri",
+    "slug": "aizu-byakko-matsuri",
+    "name": "会津白虎まつり",
+    "reading": "あいづびゃっこまつり",
+    "summary": "福島県会津若松市で白虎隊を顕彰する祭り。藩公行列など歴史絵巻の行列を通じ、会津の歴史と先人を偲ぶ。",
+    "scope": "local",
+    "prefectures": [
+      "07"
+    ],
+    "category": "local_folk",
+    "originYear": 1950,
+    "originEra": "昭和時代",
+    "originType": "native",
+    "season": "autumn",
+    "typicalDate": "9月下旬",
+    "months": [
+      9
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 60,
+    "awarenessScore": 45,
+    "generationalScore": 55,
+    "trend": "flat",
+    "howItWasDone": "時代装束の行列が市内を練り歩く。",
+    "declineReasons": [
+      "depopulation_aging",
+      "commercial_replacement"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "Festivals of Japan: illustrated",
+        "author": "芳賀日出男",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1986",
+        "url": "https://archive.org/details/festivalsofjapan0000unse"
+      }
+    ]
+  },
+  {
+    "id": "ed-haha-no-hi",
+    "slug": "haha-no-hi",
+    "name": "母の日",
+    "reading": "ははのひ",
+    "summary": "母への感謝を表す日。カーネーションなどの花や贈り物を贈る習わしが定着し、学校や家庭でも祝われる近代の記念日。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "modern_import",
+    "originYear": 1914,
+    "originEra": "大正時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "5月第2日曜日",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "母の日",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E6%AF%8D%E3%81%AE%E6%97%A5",
+    "practiceScore": 90,
+    "awarenessScore": 95,
+    "generationalScore": 85,
+    "trend": "flat",
+    "howItWasDone": "赤いカーネーションを贈るのが定番とされる。",
+    "declineReasons": [
+      "commercial_replacement"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": {
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Herztorte_zum_Muttertag.jpg/330px-Herztorte_zum_Muttertag.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "caption": "記念日のひとつ、母への感謝を表す日",
+      "credit": "Wikimedia Commons / Wikipedia",
+      "license": "CC / Public Domain",
+      "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E6%AF%8D%E3%81%AE%E6%97%A5"
+    },
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 128839,
+      "monthlyViews": [
+        1960,
+        2151,
+        4633,
+        17740,
+        83842,
+        8494,
+        1859,
+        2278,
+        1544,
+        1436,
+        1373,
+        1529
+      ],
+      "peakMonth": 5,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "母の日教材",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2023",
+        "url": "https://archive.org/details/0106e-hahanohi"
+      },
+      {
+        "type": "academic_paper",
+        "title": "電球色LED照明を用いたポットカーネーションの低コスト栽培",
+        "publisherOrJournal": "千葉県農林総合研究センター研究報告",
+        "yearOrEra": "2023年",
+        "url": "https://www.jstage.jst.go.jp/article/cafrc/2023/15/2023_19/_article/-char/ja/",
+        "doi": "10.82686/cafrc.2023.15_19",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-rokuyo",
+    "slug": "rokuyo",
+    "name": "六曜",
+    "reading": "ろくよう",
+    "summary": "先勝・友引・先負・仏滅・大安・赤口の六つを日ごとに配する暦注。結婚式や葬儀の日取り選びに今も影響を与える。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "faith",
+    "originYear": 1300,
+    "originEra": "鎌倉時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（暦注）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "六曜",
+    "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%85%AD%E6%9B%9C",
+    "practiceScore": 70,
+    "awarenessScore": 85,
+    "generationalScore": 65,
+    "trend": "flat",
+    "howItWasDone": "大安に祝い事、仏滅に葬儀を避けるなどの判断に用いる。",
+    "declineReasons": [
+      "simplification",
+      "westernization"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 130573,
+      "monthlyViews": [
+        14695,
+        11056,
+        10400,
+        9386,
+        10581,
+        11149,
+        10175,
+        8857,
+        10214,
+        10615,
+        11275,
+        12170
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-14"
+    },
+    "sources": [
+      {
+        "type": "classical_book",
+        "title": "Japanese festival and calendar lore",
+        "author": "William Hugh Erskine",
+        "publisherOrJournal": "国立国会図書館デジタルコレクション",
+        "yearOrEra": "1933",
+        "url": "https://archive.org/details/japanesefestival0000ersk"
+      }
+    ]
+  },
+  {
+    "id": "ed-kigyo-ireisai",
+    "slug": "kigyo-ireisai",
+    "name": "企業慰霊祭",
+    "reading": "きぎょういれいさい",
+    "summary": "企業が亡くなった社員や創業者を慰霊するために営む祭礼。高野山などに企業の慰霊碑が建てられ、定期的に法要や神事が行われる。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "modern_import",
+    "originYear": 1950,
+    "originEra": "昭和時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（企業ごとに異なる）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 40,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "慰霊碑の前で読経や玉串奉奠を行い、故人を偲ぶ。",
+    "declineReasons": [
+      "simplification"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "Ceremony and ritual in Japan",
+        "author": "van Bremen & Martinez編",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "1995",
+        "url": "https://archive.org/details/ceremonyritualin0000unse"
+      }
+    ]
+  },
+  {
+    "id": "ed-sakae-matsuri-kamakura",
+    "slug": "sakae-matsuri-kamakura",
+    "name": "栄祭",
+    "reading": "さかえまつり",
+    "summary": "神奈川県鎌倉市栄区周辺の地域祭りとして文献に記録される都市祭礼。町内会や商店街を中心に、地域の結束を確かめる夏の行事。",
+    "scope": "local",
+    "prefectures": [
+      "14"
+    ],
+    "category": "local_folk",
+    "originYear": 1900,
+    "originEra": "明治時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月（鎌倉）",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 25,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "神輿や山車が町内を巡り、屋台が並ぶ。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "現在の存続状況からの推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "Ritual practice in modern Japan",
+        "author": "Satsuki Kawano",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2005",
+        "url": "https://archive.org/details/ritualpracticein0000kawa"
+      },
+      {
+        "type": "classical_book",
+        "title": "教会祭日問答",
+        "author": "ア・ロマノフ 編||松本高太郎 訳",
+        "publisherOrJournal": "正教会事務所（NDL Lab PDM）",
+        "yearOrEra": "1901年刊",
+        "url": "https://dl.ndl.go.jp/pid/824192/1/1",
+        "isAutoCollected": true
+      }
+    ]
   }
 ]
