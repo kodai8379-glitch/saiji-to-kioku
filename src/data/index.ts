@@ -27,6 +27,8 @@ import ndlPdmRaw from '@/data/ndl-pdm-customs.json';
 import ndlLabCitationsRaw from '@/data/ndl-lab-citations.json';
 import ndlLabExcerptsRaw from '@/data/ndl-lab-excerpts.json';
 import editorialImportedRaw from '@/data/editorial-imported.json';
+import generatedImagesRaw from '@/data/generated-images.json';
+import { pickMotifId } from '@/lib/motifs';
 import interpretedPublicRaw from '@/data/interpreted-public-customs.json';
 
 const ENRICHED_CACHE = enrichedRaw as unknown as EnrichedCache;
@@ -109,13 +111,38 @@ const INTERPRETED_PUBLIC_ITEMS: CustomItem[] = INTERPRETED_PUBLIC.filter((i) => 
   return true;
 }).map(buildInterpretedPublicItem);
 
+const GENERATED_IMAGES = generatedImagesRaw as unknown as {
+  individual: Record<string, string>;
+  motifs: Record<string, string>;
+};
+
+const AI_IMAGE_CAPTION = 'AI生成イメージ（実際の写真ではありません）';
+
+function applyGeneratedImage(item: CustomItem): CustomItem {
+  if (item.media?.imageUrl) return item;
+  const url =
+    GENERATED_IMAGES.individual[item.slug] ??
+    GENERATED_IMAGES.motifs[pickMotifId(item)];
+  if (!url) return item;
+  return {
+    ...item,
+    media: {
+      imageUrl: url,
+      caption: AI_IMAGE_CAPTION,
+      credit: 'AI生成イメージ',
+      license: 'AI生成（イメージ図）',
+      isAiGenerated: true,
+    },
+  };
+}
+
 export const ALL_CUSTOMS: CustomItem[] = [
   ...FEATURED_ITEMS,
   ...EDITORIAL_ITEMS,
   ...CATALOG_ITEMS,
   ...NDL_PDM_ITEMS,
   ...INTERPRETED_PUBLIC_ITEMS,
-];
+].map(applyGeneratedImage);
 
 const CUSTOM_BY_SLUG = new Map<string, CustomItem>(
   ALL_CUSTOMS.map((item) => [item.slug, item]),

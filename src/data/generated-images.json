@@ -1,0 +1,19 @@
+{
+  "individual": {
+    "akita-miyoshi-bonten": "/generated/custom/akita-miyoshi-bonten.jpg",
+    "asir-cep-nomi": "/generated/custom/asir-cep-nomi.jpg",
+    "ise-okihiki": "/generated/custom/ise-okihiki.jpg",
+    "izumo-karasade": "/generated/custom/izumo-karasade.jpg",
+    "junisama-yamanokami": "/generated/custom/junisama-yamanokami.jpg",
+    "kezuribana": "/generated/custom/kezuribana.jpg",
+    "nanakusa-gayu": "/generated/custom/nanakusa-gayu.jpg",
+    "toshi-no-ichi": "/generated/custom/toshi-no-ichi.jpg"
+  },
+  "motifs": {
+    "fire": "/generated/motif/fire.jpg",
+    "insect": "/generated/motif/insect.jpg",
+    "lantern": "/generated/motif/lantern.jpg",
+    "moon": "/generated/motif/moon.jpg",
+    "rice-planting": "/generated/motif/rice-planting.jpg"
+  }
+}

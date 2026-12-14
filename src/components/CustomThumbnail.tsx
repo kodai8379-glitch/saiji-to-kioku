@@ -39,7 +39,17 @@ export function CustomThumbnail({
           onError={() => setImgError(true)}
           className="h-full w-full object-cover transition duration-500 group-hover:scale-103"
         />
-        {showCredit && (media.credit || media.license) && (
+        {media.isAiGenerated && (
+          <div className="absolute bottom-0 left-0 bg-[#1C1A17]/80 px-2 py-0.5 text-[10px] tracking-wider text-[#FCFBF7]">
+            AI生成イメージ
+          </div>
+        )}
+        {showCredit && media.isAiGenerated && (
+          <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/45 to-transparent px-3 pb-2 pt-6 text-right text-[10px] text-white/95">
+            AI生成イメージ（実際の写真ではありません）
+          </div>
+        )}
+        {showCredit && !media.isAiGenerated && (media.credit || media.license) && (
           <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/45 to-transparent px-3 py-2 text-[10px] text-white/95">
             出典図版: {media.credit || 'Wikimedia Commons'}
             {media.license ? `（${media.license}）` : ''}

@@ -46,3 +46,8 @@ editorial-inbox/swarm-*.json
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+editorial-inbox/image-jobs.json
+editorial-inbox/image-missing.json
+
+editorial-inbox/image-results.json
+editorial-inbox/image-workflow.py

@@ -75,6 +75,7 @@ export interface MediaAsset {
   credit?: string;
   license?: string;
   sourcePageUrl?: string;
+  isAiGenerated?: boolean;
 }
 
 export interface WikiPageviews {
