@@ -257,7 +257,9 @@ export default async function CustomDetailPage({
                   2. 現代の関心・知名度（35%）
                   {item.metrics.measuredAwarenessScore !== null && (
                     <span className="ml-1.5 text-[11px] font-normal text-[#5A544B]">
-                      （Wikipedia 2025年実測PV反映）
+                      {item.metrics.awarenessScore - item.metrics.measuredAwarenessScore >= 12
+                        ? '（Wikipedia実測PV＋生活常識定着補正）'
+                        : '（Wikipedia 2025年実測PV反映）'}
                     </span>
                   )}
                 </span>

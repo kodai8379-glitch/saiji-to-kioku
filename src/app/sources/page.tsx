@@ -99,7 +99,7 @@ export default function SourcesPage() {
           <div className="space-y-1">
             <div className="font-bold text-[#1B3554]">② 現代の関心・知名度 (35%)</div>
             <p>
-              Wikimedia Pageviews API で取得した <strong>2025年 Wikipedia 日本語版年間実測PV</strong>（現在 {stats.measuredPvCount}/{stats.totalCustoms} 件で実測反映）を対数正規化し、文献評価と統合しています。
+              Wikimedia Pageviews API で取得した <strong>2025年 Wikipedia 日本語版年間実測PV</strong>（現在 {stats.measuredPvCount}/{stats.totalCustoms} 件で実測反映）を対数正規化し、文献評価と統合しています。なお、「お年玉」「初詣」「雑煮」「花見」のように生活常識として完全に定着している風習ほど、あえて事典で意味を検索されない「常識飽和」が起きるため、検索数の落ち着きを知名度不足と誤認しないよう実施度・生活認知度を下限フロアとして補正統合しています。
             </p>
           </div>
           <div className="space-y-1">

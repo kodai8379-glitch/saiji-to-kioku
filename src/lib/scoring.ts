@@ -33,6 +33,27 @@ export function computeMeasuredAwarenessScore(
   return clamp(0, 100, Math.round(((logV - 1.7) / (5.2 - 1.7)) * 100));
 }
 
+export function computeCuratedAwarenessScore(
+  baseAwareness: number,
+  practiceScore: number,
+  measuredAwarenessScore: number | null,
+): number {
+  // 実際に生活で行われている風習ほど「常識飽和」が起き、事典検索数は落ち着くため実施度を下限フロアとする
+  const effectiveBase = clamp(0, 100, Math.max(baseAwareness, practiceScore));
+  if (measuredAwarenessScore === null) return effectiveBase;
+
+  const saturation = clamp(0, 1, (effectiveBase - 45) / 45);
+  const pvDownWeight = 0.55 * (1 - 0.88 * saturation);
+  const saturatedBlend = Math.round(
+    measuredAwarenessScore * pvDownWeight + effectiveBase * (1 - pvDownWeight),
+  );
+  // 話題性・メディア露出等で実測PVが基礎値より高い場合は上方反映をそのまま活かす
+  const upwardBlend = Math.round(
+    measuredAwarenessScore * 0.65 + effectiveBase * 0.35,
+  );
+  return clamp(0, 100, Math.max(practiceScore, saturatedBlend, upwardBlend));
+}
+
 export function classifyEndangerment(
   totalScore: number,
   practiceScore: number,
@@ -82,14 +103,12 @@ export function buildCustomItem(
       ? computeMeasuredAwarenessScore(wikiPV.totalViews, seed.scope)
       : null;
 
-  const finalAwareness =
-    measuredAwarenessScore !== null
-      ? seed.scope === 'national'
-        ? Math.round(measuredAwarenessScore * 0.7 + seed.awarenessScore * 0.3)
-        : Math.round(measuredAwarenessScore * 0.6 + seed.awarenessScore * 0.4)
-      : seed.awarenessScore;
-
   const finalPractice = clamp(0, 100, seed.practiceScore);
+  const finalAwareness = computeCuratedAwarenessScore(
+    seed.awarenessScore,
+    finalPractice,
+    measuredAwarenessScore,
+  );
   const finalGenerational = clamp(0, 100, seed.generationalScore);
   const totalScore = Math.round(
     finalPractice * 0.45 + finalAwareness * 0.35 + finalGenerational * 0.2,
@@ -164,8 +183,11 @@ export function buildCatalogCustomItem(raw: CatalogHarvestedItem): CustomItem {
       ? computeMeasuredAwarenessScore(wikiPV.totalViews, raw.scope)
       : null;
 
-  const finalAwareness = measuredAwarenessScore ?? raw.awarenessScore;
   const finalPractice = clamp(0, 100, raw.practiceScore);
+  const finalAwareness = Math.max(
+    finalPractice,
+    measuredAwarenessScore ?? raw.awarenessScore,
+  );
   const finalGenerational = clamp(0, 100, raw.generationalScore);
   const totalScore = Math.round(
     finalPractice * 0.45 + finalAwareness * 0.35 + finalGenerational * 0.2,
@@ -243,8 +265,11 @@ export function buildNdlPdmCustomItem(raw: NdlPdmHarvestedItem): CustomItem {
       ? computeMeasuredAwarenessScore(wikiPV.totalViews, raw.scope)
       : null;
 
-  const finalAwareness = measuredAwarenessScore ?? raw.awarenessScore;
   const finalPractice = clamp(0, 100, raw.practiceScore);
+  const finalAwareness = Math.max(
+    finalPractice,
+    measuredAwarenessScore ?? raw.awarenessScore,
+  );
   const finalGenerational = clamp(0, 100, raw.generationalScore);
   const totalScore = Math.round(
     finalPractice * 0.45 + finalAwareness * 0.35 + finalGenerational * 0.2,
@@ -329,11 +354,12 @@ export function buildEditorialImportedItem(
       ? computeMeasuredAwarenessScore(wikiPV.totalViews, raw.scope)
       : null;
 
-  const finalAwareness =
-    measuredAwarenessScore !== null
-      ? Math.round(measuredAwarenessScore * 0.65 + raw.awarenessScore * 0.35)
-      : raw.awarenessScore;
   const finalPractice = clamp(0, 100, raw.practiceScore);
+  const finalAwareness = computeCuratedAwarenessScore(
+    raw.awarenessScore,
+    finalPractice,
+    measuredAwarenessScore,
+  );
   const finalGenerational = clamp(0, 100, raw.generationalScore);
   const totalScore = Math.round(
     finalPractice * 0.45 + finalAwareness * 0.35 + finalGenerational * 0.2,
@@ -404,8 +430,11 @@ export function buildEditorialImportedItem(
 }
 
 export function buildInterpretedPublicItem(raw: InterpretedPublicItem): CustomItem {
-  const finalAwareness = clamp(0, 100, raw.awarenessScore);
   const finalPractice = clamp(0, 100, raw.practiceScore);
+  const finalAwareness = Math.max(
+    finalPractice,
+    clamp(0, 100, raw.awarenessScore),
+  );
   const finalGenerational = clamp(0, 100, raw.generationalScore);
   const totalScore = Math.round(
     finalPractice * 0.45 + finalAwareness * 0.35 + finalGenerational * 0.2,

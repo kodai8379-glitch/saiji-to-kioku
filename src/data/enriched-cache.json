@@ -167,23 +167,23 @@
     },
     "wikiPageviews": {
       "year": 2025,
-      "totalViews": 1738,
+      "totalViews": 64835,
       "monthlyViews": [
-        453,
-        103,
-        79,
-        50,
-        84,
-        83,
-        67,
-        67,
-        108,
-        125,
-        162,
-        357
+        22547,
+        2330,
+        1675,
+        1305,
+        1523,
+        1322,
+        1287,
+        1744,
+        2437,
+        3504,
+        5449,
+        19712
       ],
       "peakMonth": 1,
-      "fetchedAt": "2026-12-12"
+      "fetchedAt": "2026-12-14"
     },
     "jstagePapers": [
       {
@@ -435,7 +435,26 @@
       "license": "Creative Commons / Public Domain",
       "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E7%AB%AF%E5%8D%88"
     },
-    "wikiPageviews": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 59357,
+      "monthlyViews": [
+        3388,
+        3713,
+        6490,
+        8769,
+        22011,
+        4716,
+        1868,
+        1551,
+        2037,
+        1701,
+        1581,
+        1532
+      ],
+      "peakMonth": 5,
+      "fetchedAt": "2026-12-14"
+    },
     "jstagePapers": [
       {
         "type": "academic_paper",
@@ -463,7 +482,26 @@
       "license": "Creative Commons / Public Domain",
       "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E7%AF%80%E5%88%86"
     },
-    "wikiPageviews": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 350179,
+      "monthlyViews": [
+        127141,
+        184473,
+        5082,
+        2927,
+        3280,
+        3112,
+        3283,
+        2874,
+        3411,
+        3684,
+        4304,
+        6608
+      ],
+      "peakMonth": 2,
+      "fetchedAt": "2026-12-14"
+    },
     "jstagePapers": [],
     "ndlBooks": [],
     "pdmSources": [],
@@ -480,7 +518,26 @@
       "license": "Creative Commons / Public Domain",
       "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E3%81%8A%E7%9B%86"
     },
-    "wikiPageviews": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 240266,
+      "monthlyViews": [
+        5080,
+        3610,
+        4621,
+        5506,
+        8599,
+        14509,
+        48591,
+        129830,
+        8044,
+        4314,
+        3697,
+        3865
+      ],
+      "peakMonth": 8,
+      "fetchedAt": "2026-12-14"
+    },
     "jstagePapers": [],
     "ndlBooks": [],
     "pdmSources": [],
@@ -497,7 +554,26 @@
       "license": "Creative Commons / Public Domain",
       "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E6%9C%88%E8%A6%8B"
     },
-    "wikiPageviews": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 190470,
+      "monthlyViews": [
+        2835,
+        2039,
+        2453,
+        2198,
+        2357,
+        2428,
+        3165,
+        8487,
+        35106,
+        121832,
+        5306,
+        2264
+      ],
+      "peakMonth": 10,
+      "fetchedAt": "2026-12-14"
+    },
     "jstagePapers": [],
     "ndlBooks": [
       {
@@ -524,7 +600,26 @@
       "license": "Creative Commons / Public Domain",
       "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E5%86%AC%E8%87%B3"
     },
-    "wikiPageviews": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 154374,
+      "monthlyViews": [
+        13780,
+        4813,
+        2940,
+        2009,
+        2246,
+        4603,
+        2302,
+        2651,
+        3777,
+        5786,
+        18083,
+        91384
+      ],
+      "peakMonth": 12,
+      "fetchedAt": "2026-12-14"
+    },
     "jstagePapers": [],
     "ndlBooks": [],
     "pdmSources": [],
@@ -541,7 +636,26 @@
       "license": "Creative Commons / Public Domain",
       "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E6%8E%83%E9%99%A4"
     },
-    "wikiPageviews": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 9669,
+      "monthlyViews": [
+        1123,
+        791,
+        764,
+        621,
+        690,
+        601,
+        672,
+        748,
+        745,
+        806,
+        848,
+        1260
+      ],
+      "peakMonth": 12,
+      "fetchedAt": "2026-12-14"
+    },
     "jstagePapers": [],
     "ndlBooks": [],
     "pdmSources": [],
@@ -558,7 +672,26 @@
       "license": "Creative Commons / Public Domain",
       "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E7%94%A8%E3%81%AE%E4%B8%91%E3%81%AE%E6%97%A5"
     },
-    "wikiPageviews": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 411059,
+      "monthlyViews": [
+        6314,
+        5512,
+        4686,
+        11103,
+        13609,
+        65301,
+        259044,
+        25220,
+        6033,
+        8370,
+        2990,
+        2877
+      ],
+      "peakMonth": 7,
+      "fetchedAt": "2026-12-14"
+    },
     "jstagePapers": [],
     "ndlBooks": [],
     "pdmSources": [],
@@ -569,7 +702,26 @@
     "wikipediaTitle": "七草",
     "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E4%B8%83%E8%8D%89",
     "media": null,
-    "wikiPageviews": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 83859,
+      "monthlyViews": [
+        46113,
+        4203,
+        4947,
+        3581,
+        2996,
+        3032,
+        2644,
+        2664,
+        4050,
+        3134,
+        2724,
+        3771
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-14"
+    },
     "jstagePapers": [
       {
         "type": "academic_paper",
@@ -597,7 +749,26 @@
       "license": "Creative Commons / Public Domain",
       "sourcePageUrl": "https://ja.wikipedia.org/wiki/%E9%8F%A1%E9%96%8B%E3%81%8D"
     },
-    "wikiPageviews": null,
+    "wikiPageviews": {
+      "year": 2025,
+      "totalViews": 52026,
+      "monthlyViews": [
+        40182,
+        1187,
+        1319,
+        714,
+        805,
+        686,
+        726,
+        628,
+        794,
+        974,
+        1049,
+        2962
+      ],
+      "peakMonth": 1,
+      "fetchedAt": "2026-12-14"
+    },
     "jstagePapers": [],
     "ndlBooks": [],
     "pdmSources": [],

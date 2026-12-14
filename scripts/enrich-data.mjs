@@ -83,11 +83,16 @@ async function fetchWikipediaAndMedia(wikipediaTitle) {
   try {
     const data = JSON.parse(raw);
     if (data.type === 'disambiguation') {
-      return { wikipediaUrl: data.content_urls?.desktop?.page, media: null };
+      return {
+        canonicalTitle: data.title || wikipediaTitle,
+        wikipediaUrl: data.content_urls?.desktop?.page,
+        media: null,
+      };
     }
+    const canonicalTitle = data.title || wikipediaTitle;
     const wikipediaUrl = data.content_urls?.desktop?.page;
     const thumb = data.thumbnail?.source;
-    if (!thumb) return { wikipediaUrl, media: null };
+    if (!thumb) return { canonicalTitle, wikipediaUrl, media: null };
 
     let credit = 'Wikimedia Commons';
     let license = 'Creative Commons / Public Domain';
@@ -121,6 +126,7 @@ async function fetchWikipediaAndMedia(wikipediaTitle) {
     }
 
     return {
+      canonicalTitle,
       wikipediaUrl,
       media: {
         imageUrl: thumb,
@@ -387,12 +393,14 @@ async function main() {
   let completed = 0;
 
   await runPool(seeds, 4, async (seed) => {
-    const [wikiRes, pvRes, jstagePapers, ndlBooks] = await Promise.all([
+    const [wikiRes, jstagePapers, ndlBooks] = await Promise.all([
       fetchWikipediaAndMedia(seed.wikipediaTitle),
-      fetchWikiPageviews(seed.wikipediaTitle),
       fetchJstagePapers(seed.jstageQuery, seed.name),
       fetchNdlBooks(seed.ndlQuery, seed.name),
     ]);
+    const pvRes = await fetchWikiPageviews(
+      wikiRes.canonicalTitle || seed.wikipediaTitle,
+    );
 
     let finalMedia = wikiRes.media;
     let pdmSources = [];

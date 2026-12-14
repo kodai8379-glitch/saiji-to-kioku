@@ -117,8 +117,9 @@ async function fetchWikiAndPv(wikiTitle) {
       }
     : null;
 
+  const canonicalTitle = sum?.title || wikiTitle;
   const pvJson = await fetchJson(
-    `https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/ja.wikipedia/all-access/user/${encodeURIComponent(wikiTitle)}/monthly/2025010100/2025123100`,
+    `https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/ja.wikipedia/all-access/user/${encodeURIComponent(canonicalTitle)}/monthly/2025010100/2025123100`,
   );
   const items = Array.isArray(pvJson?.items) ? pvJson.items : [];
   let pv = null;
