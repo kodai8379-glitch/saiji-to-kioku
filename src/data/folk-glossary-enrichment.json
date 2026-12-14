@@ -1285,5 +1285,161 @@
       "sourceTitle": "綜合日本民俗語彙（歴博 民俗語彙データベース）",
       "sourceUrl": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param"
     }
+  ],
+  "maff14-01-0003": [
+    {
+      "ti": -808180942,
+      "headword": "いももち（北海道）",
+      "place": "01",
+      "meaning": "北海道に伝わる伝統食「いももち」。地域で選定された加工食品として、家庭や地域の食文化の中で受け継がれてきた。",
+      "categories": [
+        "にっぽん伝統食図鑑"
+      ],
+      "sourceTitle": "にっぽん伝統食図鑑",
+      "sourceUrl": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/hokkaido.html"
+    }
+  ],
+  "maff14-01-0009": [
+    {
+      "ti": -231925379,
+      "headword": "昆布巻き（北海道）",
+      "place": "01",
+      "meaning": "北海道に伝わる伝統食「昆布巻き」。地域で選定された加工食品として、家庭や地域の食文化の中で受け継がれてきた。",
+      "categories": [
+        "にっぽん伝統食図鑑"
+      ],
+      "sourceTitle": "にっぽん伝統食図鑑",
+      "sourceUrl": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/hokkaido.html"
+    }
+  ],
+  "maff14-06-0162": [
+    {
+      "ti": -1436950195,
+      "headword": "笹巻き（山形）",
+      "place": "06",
+      "meaning": "山形県に伝わる伝統食「笹巻き」。地域で選定された加工食品として、家庭や地域の食文化の中で受け継がれてきた。",
+      "categories": [
+        "にっぽん伝統食図鑑"
+      ],
+      "sourceTitle": "にっぽん伝統食図鑑",
+      "sourceUrl": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/yamagata.html"
+    }
+  ],
+  "maff14-08-0203": [
+    {
+      "ti": -1589176983,
+      "headword": "こも豆腐（茨城）",
+      "place": "08",
+      "meaning": "茨城県に伝わる伝統食「こも豆腐」。地域で選定された加工食品として、家庭や地域の食文化の中で受け継がれてきた。",
+      "categories": [
+        "にっぽん伝統食図鑑"
+      ],
+      "sourceTitle": "にっぽん伝統食図鑑",
+      "sourceUrl": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/ibaraki.html"
+    }
+  ],
+  "maff14-24-0614": [
+    {
+      "ti": -1683461726,
+      "headword": "さんまずし（三重）",
+      "place": "24",
+      "meaning": "三重県に伝わる伝統食「さんまずし」。地域で選定された加工食品として、家庭や地域の食文化の中で受け継がれてきた。",
+      "categories": [
+        "にっぽん伝統食図鑑"
+      ],
+      "sourceTitle": "にっぽん伝統食図鑑",
+      "sourceUrl": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/mie.html"
+    }
+  ],
+  "maff14-24-0622": [
+    {
+      "ti": -1074900600,
+      "headword": "馴れずし",
+      "place": "24",
+      "meaning": "三重県に伝わる伝統食「馴れずし」。地域で選定された加工食品として、家庭や地域の食文化の中で受け継がれてきた。",
+      "categories": [
+        "にっぽん伝統食図鑑"
+      ],
+      "sourceTitle": "にっぽん伝統食図鑑",
+      "sourceUrl": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/mie.html"
+    }
+  ],
+  "maff14-16-0417": [
+    {
+      "ti": -762120987,
+      "headword": "かぶら寿し",
+      "place": "16",
+      "meaning": "富山県に伝わる伝統食「かぶら寿し」。地域で選定された加工食品として、家庭や地域の食文化の中で受け継がれてきた。",
+      "categories": [
+        "にっぽん伝統食図鑑"
+      ],
+      "sourceTitle": "にっぽん伝統食図鑑",
+      "sourceUrl": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/toyama.html"
+    }
+  ],
+  "maff14-16-0422": [
+    {
+      "ti": -805247847,
+      "headword": "昆布巻き（富山）",
+      "place": "16",
+      "meaning": "富山県に伝わる伝統食「昆布巻き」。地域で選定された加工食品として、家庭や地域の食文化の中で受け継がれてきた。",
+      "categories": [
+        "にっぽん伝統食図鑑"
+      ],
+      "sourceTitle": "にっぽん伝統食図鑑",
+      "sourceUrl": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/toyama.html"
+    }
+  ],
+  "saba-sugatazushi-kochi": [
+    {
+      "ti": -2118126138,
+      "headword": "サバの姿ずし",
+      "place": "39",
+      "meaning": "高知県に伝わる伝統食「サバの姿ずし」。地域で選定された加工食品として、家庭や地域の食文化の中で受け継がれてきた。",
+      "categories": [
+        "にっぽん伝統食図鑑"
+      ],
+      "sourceTitle": "にっぽん伝統食図鑑",
+      "sourceUrl": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/kochi.html"
+    }
+  ],
+  "haninniku-nuta": [
+    {
+      "ti": -1414479619,
+      "headword": "葉ニンニクのぬた",
+      "place": "39",
+      "meaning": "高知県に伝わる伝統食「葉ニンニクのぬた」。地域で選定された加工食品として、家庭や地域の食文化の中で受け継がれてきた。",
+      "categories": [
+        "にっぽん伝統食図鑑"
+      ],
+      "sourceTitle": "にっぽん伝統食図鑑",
+      "sourceUrl": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/kochi.html"
+    }
+  ],
+  "maff14-43-1016": [
+    {
+      "ti": -1784002027,
+      "headword": "こっぱ餅",
+      "place": "43",
+      "meaning": "熊本県に伝わる伝統食「こっぱ餅」。地域で選定された加工食品として、家庭や地域の食文化の中で受け継がれてきた。",
+      "categories": [
+        "にっぽん伝統食図鑑"
+      ],
+      "sourceTitle": "にっぽん伝統食図鑑",
+      "sourceUrl": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/kumamoto.html"
+    }
+  ],
+  "maff14-46-1074": [
+    {
+      "ti": -1448788876,
+      "headword": "カシャ餅",
+      "place": "46",
+      "meaning": "鹿児島県に伝わる伝統食「カシャ餅」。地域で選定された加工食品として、家庭や地域の食文化の中で受け継がれてきた。",
+      "categories": [
+        "にっぽん伝統食図鑑"
+      ],
+      "sourceTitle": "にっぽん伝統食図鑑",
+      "sourceUrl": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/kagoshima.html"
+    }
   ]
 }

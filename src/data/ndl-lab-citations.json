@@ -2019,5 +2019,137 @@
       "url": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
       "isAutoCollected": true
     }
+  ],
+  "maff14-01-0003": [
+    {
+      "type": "official_archive",
+      "title": "にっぽん伝統食図鑑",
+      "author": "農林水産省",
+      "publisherOrJournal": "農林水産省",
+      "yearOrEra": "2026",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/hokkaido.html",
+      "isAutoCollected": true
+    }
+  ],
+  "maff14-01-0009": [
+    {
+      "type": "official_archive",
+      "title": "にっぽん伝統食図鑑",
+      "author": "農林水産省",
+      "publisherOrJournal": "農林水産省",
+      "yearOrEra": "2026",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/hokkaido.html",
+      "isAutoCollected": true
+    }
+  ],
+  "maff14-06-0162": [
+    {
+      "type": "official_archive",
+      "title": "にっぽん伝統食図鑑",
+      "author": "農林水産省",
+      "publisherOrJournal": "農林水産省",
+      "yearOrEra": "2026",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/yamagata.html",
+      "isAutoCollected": true
+    }
+  ],
+  "maff14-08-0203": [
+    {
+      "type": "official_archive",
+      "title": "にっぽん伝統食図鑑",
+      "author": "農林水産省",
+      "publisherOrJournal": "農林水産省",
+      "yearOrEra": "2026",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/ibaraki.html",
+      "isAutoCollected": true
+    }
+  ],
+  "maff14-24-0614": [
+    {
+      "type": "official_archive",
+      "title": "にっぽん伝統食図鑑",
+      "author": "農林水産省",
+      "publisherOrJournal": "農林水産省",
+      "yearOrEra": "2026",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/mie.html",
+      "isAutoCollected": true
+    }
+  ],
+  "maff14-24-0622": [
+    {
+      "type": "official_archive",
+      "title": "にっぽん伝統食図鑑",
+      "author": "農林水産省",
+      "publisherOrJournal": "農林水産省",
+      "yearOrEra": "2026",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/mie.html",
+      "isAutoCollected": true
+    }
+  ],
+  "maff14-16-0417": [
+    {
+      "type": "official_archive",
+      "title": "にっぽん伝統食図鑑",
+      "author": "農林水産省",
+      "publisherOrJournal": "農林水産省",
+      "yearOrEra": "2026",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/toyama.html",
+      "isAutoCollected": true
+    }
+  ],
+  "maff14-16-0422": [
+    {
+      "type": "official_archive",
+      "title": "にっぽん伝統食図鑑",
+      "author": "農林水産省",
+      "publisherOrJournal": "農林水産省",
+      "yearOrEra": "2026",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/toyama.html",
+      "isAutoCollected": true
+    }
+  ],
+  "saba-sugatazushi-kochi": [
+    {
+      "type": "official_archive",
+      "title": "にっぽん伝統食図鑑",
+      "author": "農林水産省",
+      "publisherOrJournal": "農林水産省",
+      "yearOrEra": "2026",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/kochi.html",
+      "isAutoCollected": true
+    }
+  ],
+  "haninniku-nuta": [
+    {
+      "type": "official_archive",
+      "title": "にっぽん伝統食図鑑",
+      "author": "農林水産省",
+      "publisherOrJournal": "農林水産省",
+      "yearOrEra": "2026",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/kochi.html",
+      "isAutoCollected": true
+    }
+  ],
+  "maff14-43-1016": [
+    {
+      "type": "official_archive",
+      "title": "にっぽん伝統食図鑑",
+      "author": "農林水産省",
+      "publisherOrJournal": "農林水産省",
+      "yearOrEra": "2026",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/kumamoto.html",
+      "isAutoCollected": true
+    }
+  ],
+  "maff14-46-1074": [
+    {
+      "type": "official_archive",
+      "title": "にっぽん伝統食図鑑",
+      "author": "農林水産省",
+      "publisherOrJournal": "農林水産省",
+      "yearOrEra": "2026",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/area/kagoshima.html",
+      "isAutoCollected": true
+    }
   ]
 }
