@@ -600,6 +600,15 @@
       "excerpt": "該当抜粋：「大踊は三列に並び、先づ前踊子十二人、赤鉢卷、平袖、黑の角帶にチャッキラコを持?。次に團扇踊子十二人、紫鉢卷、白木綿の着付、黑の角帶、手甲脚祥。次に麻上下に扇の音頭十二人。」",
       "url": "https://dl.ndl.go.jp/pid/1453476/1/1",
       "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+      "publisherOrJournal": "文化庁",
+      "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/297",
+      "isAutoCollected": true,
+      "author": "文化庁",
+      "yearOrEra": "2026"
     }
   ],
   "yoshida-no-himatsuri": [
@@ -846,65 +855,132 @@
   ],
   "tobunken12-27-6": [
     {
+      "type": "official_archive",
       "title": "無形文化遺産総合データベース",
-      "author": "東京文化財研究所",
-      "year": "",
-      "publisher": "無形文化遺産総合データベース",
-      "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      "publisherOrJournal": "無形文化遺産総合データベース",
+      "url": "https://www.tobunken.go.jp/ich/mukei_database/",
+      "isAutoCollected": true,
+      "author": "東京文化財研究所"
     }
   ],
   "tobunken12-28-7": [
     {
+      "type": "official_archive",
       "title": "無形文化遺産総合データベース",
-      "author": "東京文化財研究所",
-      "year": "",
-      "publisher": "無形文化遺産総合データベース",
-      "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      "publisherOrJournal": "無形文化遺産総合データベース",
+      "url": "https://www.tobunken.go.jp/ich/mukei_database/",
+      "isAutoCollected": true,
+      "author": "東京文化財研究所"
+    },
+    {
+      "type": "official_archive",
+      "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+      "publisherOrJournal": "文化庁",
+      "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/427",
+      "isAutoCollected": true,
+      "author": "文化庁",
+      "yearOrEra": "2026"
     }
   ],
   "tobunken12-27-72": [
     {
+      "type": "official_archive",
       "title": "無形文化遺産総合データベース",
-      "author": "東京文化財研究所",
-      "year": "",
-      "publisher": "無形文化遺産総合データベース",
-      "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      "publisherOrJournal": "無形文化遺産総合データベース",
+      "url": "https://www.tobunken.go.jp/ich/mukei_database/",
+      "isAutoCollected": true,
+      "author": "東京文化財研究所"
     }
   ],
   "fumanekinofuryuu": [
     {
+      "type": "official_archive",
       "title": "無形文化遺産総合データベース",
-      "author": "東京文化財研究所",
-      "year": "",
-      "publisher": "無形文化遺産総合データベース",
-      "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      "publisherOrJournal": "無形文化遺産総合データベース",
+      "url": "https://www.tobunken.go.jp/ich/mukei_database/",
+      "isAutoCollected": true,
+      "author": "東京文化財研究所"
+    },
+    {
+      "type": "official_archive",
+      "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+      "publisherOrJournal": "文化庁",
+      "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/546",
+      "isAutoCollected": true,
+      "author": "文化庁",
+      "yearOrEra": "2026"
     }
   ],
   "naganoiwatokagura": [
     {
+      "type": "official_archive",
       "title": "無形文化遺産総合データベース",
-      "author": "東京文化財研究所",
-      "year": "",
-      "publisher": "無形文化遺産総合データベース",
-      "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      "publisherOrJournal": "無形文化遺産総合データベース",
+      "url": "https://www.tobunken.go.jp/ich/mukei_database/",
+      "isAutoCollected": true,
+      "author": "東京文化財研究所"
+    },
+    {
+      "type": "official_archive",
+      "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+      "publisherOrJournal": "文化庁",
+      "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/566",
+      "isAutoCollected": true,
+      "author": "文化庁",
+      "yearOrEra": "2026"
     }
   ],
   "kaneodori": [
     {
+      "type": "official_archive",
       "title": "無形文化遺産総合データベース",
-      "author": "東京文化財研究所",
-      "year": "",
-      "publisher": "無形文化遺産総合データベース",
-      "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      "publisherOrJournal": "無形文化遺産総合データベース",
+      "url": "https://www.tobunken.go.jp/ich/mukei_database/",
+      "isAutoCollected": true,
+      "author": "東京文化財研究所"
     }
   ],
   "uchimanobou": [
     {
+      "type": "official_archive",
       "title": "無形文化遺産総合データベース",
-      "author": "東京文化財研究所",
-      "year": "",
-      "publisher": "無形文化遺産総合データベース",
-      "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+      "publisherOrJournal": "無形文化遺産総合データベース",
+      "url": "https://www.tobunken.go.jp/ich/mukei_database/",
+      "isAutoCollected": true,
+      "author": "東京文化財研究所"
+    }
+  ],
+  "mamadanojagamaita": [
+    {
+      "type": "official_archive",
+      "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+      "publisherOrJournal": "文化庁",
+      "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/00000877",
+      "isAutoCollected": true,
+      "author": "文化庁",
+      "yearOrEra": "2026"
+    }
+  ],
+  "tsushimanokibokushyuuzoku": [
+    {
+      "type": "official_archive",
+      "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+      "publisherOrJournal": "文化庁",
+      "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/555",
+      "isAutoCollected": true,
+      "author": "文化庁",
+      "yearOrEra": "2026"
+    }
+  ],
+  "tanegashimahoumanjinjyanootauematsuri": [
+    {
+      "type": "official_archive",
+      "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+      "publisherOrJournal": "文化庁",
+      "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/597",
+      "isAutoCollected": true,
+      "author": "文化庁",
+      "yearOrEra": "2026"
     }
   ]
 }

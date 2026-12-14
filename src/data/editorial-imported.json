@@ -444405,5 +444405,2786 @@
         "url": "https://ja.wikipedia.org/wiki/日本の記念日一覧"
       }
     ]
+  },
+  {
+    "id": "ed-sentaku18-00000867",
+    "slug": "sentaku18-00000867",
+    "name": "青森県津軽地方の虫送り",
+    "reading": "あおもりけんつがるちほうのむしおくり",
+    "summary": "青森県に伝わる生産・生業の風習「青森県津軽地方の虫送り」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "6月",
+    "months": [
+      6
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/00000867"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-769",
+    "slug": "sentaku18-769",
+    "name": "青森県南部地方の虫送り",
+    "reading": "あおもりけんなんぶちほうのむしおくり",
+    "summary": "青森県に伝わる生産・生業の風習「青森県南部地方の虫送り」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "旧暦6月",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/769"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-187",
+    "slug": "sentaku18-187",
+    "name": "泉山の登拝習俗",
+    "reading": "いずみやまのとはいしゅうぞく",
+    "summary": "青森県に伝わる人生・儀礼の風習「泉山の登拝習俗」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "lifecycle",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "7月",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "人生の節目に家族や地域の人々が集まり、儀礼を行って祝い・祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/187"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-718",
+    "slug": "sentaku18-718",
+    "name": "久渡寺のオシラ講の習俗",
+    "reading": "くどじのおしらこうのしゅうぞく",
+    "summary": "青森県に伝わる祭礼（信仰）の風習「久渡寺のオシラ講の習俗」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "5月",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/718"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-00000859",
+    "slug": "sentaku18-00000859",
+    "name": "氣比神社の絵馬市の習俗",
+    "reading": "けひじんじゃのえまいちのしゅうぞく",
+    "summary": "青森県に伝わる祭礼（信仰）の風習「氣比神社の絵馬市の習俗」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "7月",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/00000859"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-00001075",
+    "slug": "sentaku18-00001075",
+    "name": "津軽・南部の刺し子技術",
+    "reading": "つがるなんぶのさしこぎじゅつ",
+    "summary": "青森県に伝わる衣食住の風習「津軽・南部の刺し子技術」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/00001075"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-188",
+    "slug": "sentaku18-188",
+    "name": "津軽のイタコの習俗",
+    "reading": "つがるのいたこのしゅうぞく",
+    "summary": "青森県に伝わる祭礼（信仰）の風習「津軽のイタコの習俗」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/188"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-189",
+    "slug": "sentaku18-189",
+    "name": "津軽の地蔵講の習俗",
+    "reading": "つがるのじぞうこうのしゅうぞく",
+    "summary": "青森県に伝わる祭礼（信仰）の風習「津軽の地蔵講の習俗」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "旧暦6月",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/189"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-185",
+    "slug": "sentaku18-185",
+    "name": "平内の鶏舞",
+    "reading": "ひらないのけいばい",
+    "summary": "青森県に伝わる風流の風習「平内の鶏舞」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "02"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/185"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-649",
+    "slug": "sentaku18-649",
+    "name": "本海番楽",
+    "reading": "ほんかいばんがく",
+    "summary": "秋田県に伝わる神楽の風習「本海番楽」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "05"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/649"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-00000997",
+    "slug": "sentaku18-00000997",
+    "name": "浜通りのお浜下り",
+    "reading": "はまどおりのおはまおり",
+    "summary": "福島県に伝わる祭礼（信仰）の風習「浜通りのお浜下り」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "07"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "4月",
+    "months": [
+      4
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/00000997"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-265",
+    "slug": "sentaku18-265",
+    "name": "湯津上のダイモジ（大捻縄）引き",
+    "reading": "ゆづがみのだいもじひき",
+    "summary": "栃木県に伝わる娯楽・競技の風習「湯津上のダイモジ（大捻縄）引き」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "09"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/265"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-270",
+    "slug": "sentaku18-270",
+    "name": "吾妻のお茶講の習俗",
+    "reading": "あがつまのおちゃこうのしゅうぞく",
+    "summary": "群馬県に伝わる社会生活（民俗知識）の風習「吾妻のお茶講の習俗」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "10"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "2月",
+    "months": [
+      2
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/270"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-300",
+    "slug": "sentaku18-300",
+    "name": "お峯入り",
+    "reading": "おみねいり",
+    "summary": "神奈川県に伝わる風流の風習「お峯入り」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "14"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/300"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-771",
+    "slug": "sentaku18-771",
+    "name": "浦佐毘沙門堂の裸押合の習俗",
+    "reading": "うらさびしゃもんどうのはだかおしあいのしゅうぞく",
+    "summary": "新潟県に伝わる年中行事の風習「浦佐毘沙門堂の裸押合の習俗」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "15"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "3月",
+    "months": [
+      3
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "季節の節目に地域の人々が集まり、行事を行って一年の安寧や豊作を願った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/771"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-00001040",
+    "slug": "sentaku18-00001040",
+    "name": "オンバサマのお召し替え",
+    "reading": "おんばさまのおめしかえ",
+    "summary": "富山県中新川郡立山町芦峅寺に伝わる祭礼（信仰）の風習「オンバサマのお召し替え」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "16"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "3月",
+    "months": [
+      3
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/00001040"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-328",
+    "slug": "sentaku18-328",
+    "name": "水海の田楽能舞",
+    "reading": "みずうみのでんがくのうまい",
+    "summary": "福井県に伝わる田楽の風習「水海の田楽能舞」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "18"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/328"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-00001049",
+    "slug": "sentaku18-00001049",
+    "name": "丹波山のお松引き",
+    "reading": "たばやまのおまつひき",
+    "summary": "山梨県北都留郡丹波山村に伝わる年中行事の風習「丹波山のお松引き」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "1月",
+    "months": [
+      1
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "季節の節目に地域の人々が集まり、行事を行って一年の安寧や豊作を願った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/00001049"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-741",
+    "slug": "sentaku18-741",
+    "name": "吉田の火祭",
+    "reading": "よしだのひまつり",
+    "summary": "山梨県に伝わる祭礼（信仰）の風習「吉田の火祭」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/741"
+      },
+      {
+        "type": "classical_book",
+        "title": "甲斐繁昌記",
+        "author": "佐野通正 編",
+        "publisherOrJournal": "甲斐繁昌記編纂所（NDL Lab PDM）",
+        "yearOrEra": "1903年刊",
+        "url": "https://dl.ndl.go.jp/pid/764958/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-344",
+    "slug": "sentaku18-344",
+    "name": "雨宮の御神事の芸能",
+    "reading": "あめのみやのごしんじのげいのう",
+    "summary": "長野県に伝わるその他の風習「雨宮の御神事の芸能」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "20"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/344"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-346",
+    "slug": "sentaku18-346",
+    "name": "遠山霜月祭の芸能",
+    "reading": "とおやまのしもつきまつりのげいのう",
+    "summary": "長野県に伝わる神楽の風習「遠山霜月祭の芸能」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "20"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/346"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-341",
+    "slug": "sentaku18-341",
+    "name": "長野県下の代表的民家の間取・使い方",
+    "reading": "ながのけんのだいひょうてきみんかのまどり・つかいかた",
+    "summary": "長野県に伝わるその他の風習「長野県下の代表的民家の間取・使い方」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "20"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/341"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-342",
+    "slug": "sentaku18-342",
+    "name": "雪祭の芸能",
+    "reading": "ゆきまつりのげいのう",
+    "summary": "長野県に伝わるその他の風習「雪祭の芸能」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "20"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/342"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-377",
+    "slug": "sentaku18-377",
+    "name": "懐山のおくない",
+    "reading": "ふところやまのおくない",
+    "summary": "静岡県に伝わる延年・おこないの風習「懐山のおくない」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "22"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/377"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-389",
+    "slug": "sentaku18-389",
+    "name": "神明社の鬼祭",
+    "reading": "しんめいしゃのおにまつり",
+    "summary": "愛知県に伝わる祭礼（信仰）の風習「神明社の鬼祭」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "23"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "winter",
+    "typicalDate": "2月",
+    "months": [
+      2
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/389"
+      },
+      {
+        "type": "classical_book",
+        "title": "愛知県伝説集",
+        "author": "愛知県教育会 編",
+        "publisherOrJournal": "郷土研究社（NDL Lab PDM）",
+        "yearOrEra": "1937年刊",
+        "url": "https://dl.ndl.go.jp/pid/1461596/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-384",
+    "slug": "sentaku18-384",
+    "name": "田峰の田楽",
+    "reading": "だみねのでんがく",
+    "summary": "愛知県に伝わる田楽の風習「田峰の田楽」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "23"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/384"
+      },
+      {
+        "type": "classical_book",
+        "title": "日本民謡論",
+        "author": "藤田徳太郎 著",
+        "publisherOrJournal": "万里閣（NDL Lab PDM）",
+        "yearOrEra": "1940年刊",
+        "url": "https://dl.ndl.go.jp/pid/1463522/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-390",
+    "slug": "sentaku18-390",
+    "name": "知立山車文楽",
+    "reading": "ちりゅうだしぶんらく",
+    "summary": "愛知県に伝わる渡来芸・舞台芸の風習「知立山車文楽」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "23"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/390"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-393",
+    "slug": "sentaku18-393",
+    "name": "知立のからくり",
+    "reading": "ちりゅうのからくり",
+    "summary": "愛知県に伝わる渡来芸・舞台芸の風習「知立のからくり」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "23"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/393"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-381",
+    "slug": "sentaku18-381",
+    "name": "津島神社の天王祭",
+    "reading": "つしまじんじゃのてんのうさい",
+    "summary": "愛知県に伝わる祭礼（信仰）の風習「津島神社の天王祭」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "23"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "7月",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/381"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-382",
+    "slug": "sentaku18-382",
+    "name": "花祭の芸能",
+    "reading": "はなまつりのげいのう",
+    "summary": "愛知県に伝わる神楽の風習「花祭の芸能」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "23"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/382"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-387",
+    "slug": "sentaku18-387",
+    "name": "鳳来寺田楽",
+    "reading": "ほうらいじでんがく",
+    "summary": "愛知県に伝わる田楽の風習「鳳来寺田楽」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "23"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/387"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-403",
+    "slug": "sentaku18-403",
+    "name": "安乗人形芝居",
+    "reading": "あのりにんぎょうしばい",
+    "summary": "三重県に伝わる渡来芸・舞台芸の風習「安乗人形芝居」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "24"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/403"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-00001050",
+    "slug": "sentaku18-00001050",
+    "name": "川上の地蔵盆行事",
+    "reading": "かわかみのじぞうぼんぎょうじ",
+    "summary": "兵庫県神崎郡神河町に伝わる祭礼（信仰）の風習「川上の地蔵盆行事」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "28"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/00001050"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-440",
+    "slug": "sentaku18-440",
+    "name": "春日若宮おん祭の芸能",
+    "reading": "かすがわかみやおんまつりのげいのう",
+    "summary": "奈良県に伝わるその他の風習「春日若宮おん祭の芸能」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "29"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/440"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-774",
+    "slug": "sentaku18-774",
+    "name": "名喜里祇園祭の夜見世",
+    "reading": "なきりぎおんまつりのよみせ",
+    "summary": "和歌山県に伝わる祭礼（信仰）の風習「名喜里祇園祭の夜見世」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "30"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "7月",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/774"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-00000905",
+    "slug": "sentaku18-00000905",
+    "name": "市原の盆踊",
+    "reading": "いちはらのぼんおどり",
+    "summary": "京都府に伝わる風流の風習「市原の盆踊」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "8月",
+    "months": [
+      8
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/00000905"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-415",
+    "slug": "sentaku18-415",
+    "name": "京都八坂神社の祗園祭",
+    "reading": "きょうとやさかじんじゃのぎおんまつり",
+    "summary": "京都府に伝わる祭礼（信仰）の風習「京都八坂神社の祗園祭」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "7月",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/415"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-423",
+    "slug": "sentaku18-423",
+    "name": "佐伯灯篭",
+    "reading": "さえきどうろう",
+    "summary": "京都府に伝わる渡来芸・舞台芸の風習「佐伯灯篭」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/423"
+      },
+      {
+        "type": "classical_book",
+        "title": "南桑史蹟",
+        "author": "京都府教育会南桑田郡部会 編",
+        "publisherOrJournal": "京都府教育会南桑田郡部会（NDL Lab PDM）",
+        "yearOrEra": "1912年刊",
+        "url": "https://dl.ndl.go.jp/pid/904064/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-422",
+    "slug": "sentaku18-422",
+    "name": "丹後の漁撈習俗",
+    "reading": "たんごのぎょろうしゅうぞく",
+    "summary": "京都府に伝わる生産・生業の風習「丹後の漁撈習俗」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/422"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-421",
+    "slug": "sentaku18-421",
+    "name": "丹後の藤布紡織習俗",
+    "reading": "たんごのふじぬのぼうしょくしゅうぞく",
+    "summary": "京都府に伝わる生産・生業の風習「丹後の藤布紡織習俗」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/421"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-455",
+    "slug": "sentaku18-455",
+    "name": "因幡宝木のしょうぶ綱",
+    "reading": "いなばほうきのしょうぶつな",
+    "summary": "鳥取県に伝わる娯楽・競技の風習「因幡宝木のしょうぶ綱」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "旧暦5月",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/455"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-00001002",
+    "slug": "sentaku18-00001002",
+    "name": "用瀬の流しびな",
+    "reading": "もちがせのながしびな",
+    "summary": "鳥取県鳥取市用瀬町に伝わる年中行事の風習「用瀬の流しびな」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "旧暦3月",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "季節の節目に地域の人々が集まり、行事を行って一年の安寧や豊作を願った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/00001002"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-458",
+    "slug": "sentaku18-458",
+    "name": "出雲の藤布紡織習俗",
+    "reading": "いずものふじぬのぼうしょくしゅうぞく",
+    "summary": "島根県に伝わる生産・生業の風習「出雲の藤布紡織習俗」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "32"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/458"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-464",
+    "slug": "sentaku18-464",
+    "name": "大元舞",
+    "reading": "おおもとまい",
+    "summary": "島根県に伝わる神楽の風習「大元舞」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "32"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/464"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-00001003",
+    "slug": "sentaku18-00001003",
+    "name": "松江のホーランエンヤ",
+    "reading": "まつえのほーらんえんや",
+    "summary": "島根県松江市に伝わる祭礼（信仰）の風習「松江のホーランエンヤ」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "32"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "spring",
+    "typicalDate": "5月",
+    "months": [
+      5
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/00001003"
+      },
+      {
+        "type": "classical_book",
+        "title": "昭和七年の国史学界",
+        "author": "代々木会 編",
+        "publisherOrJournal": "筑波研究部（NDL Lab PDM）",
+        "yearOrEra": "1933年刊",
+        "url": "https://dl.ndl.go.jp/pid/1131990/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-00001000",
+    "slug": "sentaku18-00001000",
+    "name": "山中のお改めとシシ狩り行事",
+    "reading": "やまなかのおあらためとししかりぎょうじ",
+    "summary": "島根県に伝わる年中行事の風習「山中のお改めとシシ狩り行事」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "32"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "旧暦3月",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "季節の節目に地域の人々が集まり、行事を行って一年の安寧や豊作を願った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/00001000"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-483",
+    "slug": "sentaku18-483",
+    "name": "比婆の荒神神楽",
+    "reading": "ひばのこうじんかぐら",
+    "summary": "広島県に伝わる神楽の風習「比婆の荒神神楽」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "34"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/483"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-497",
+    "slug": "sentaku18-497",
+    "name": "行波の神舞",
+    "reading": "ゆかばのかんまい",
+    "summary": "山口県に伝わる神楽の風習「行波の神舞」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "35"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/497"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-500",
+    "slug": "sentaku18-500",
+    "name": "蔓橋の製作工程",
+    "reading": "かずらばしのせいさくこうてい",
+    "summary": "徳島県に伝わる社会生活（民俗知識）の風習「蔓橋の製作工程」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "36"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/500"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-00000956",
+    "slug": "sentaku18-00000956",
+    "name": "四国山地の発酵茶の製造技術",
+    "reading": "しこくさんちのはっこうちゃのせいぞうぎじゅつ",
+    "summary": "徳島県に伝わる衣食住の風習「四国山地の発酵茶の製造技術」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "36"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/00000956"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-00001073",
+    "slug": "sentaku18-00001073",
+    "name": "葉山の花取踊",
+    "reading": "はやまのはなとりおどり",
+    "summary": "高知県に伝わる風流の風習「葉山の花取踊」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/00001073"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-00001051",
+    "slug": "sentaku18-00001051",
+    "name": "黒崎祇󠄀園山笠行事",
+    "reading": "くろさきぎおんやまかさぎょうじ",
+    "summary": "福岡県北九州市に伝わる祭礼（信仰）の風習「黒崎祇󠄀園山笠行事」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "40"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "7月",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/00001051"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-00000992",
+    "slug": "sentaku18-00000992",
+    "name": "小倉祇園太鼓",
+    "reading": "こくらぎおんだいこ",
+    "summary": "福岡県北九州市に伝わるその他の風習「小倉祇園太鼓」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "40"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/00000992"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-00001041",
+    "slug": "sentaku18-00001041",
+    "name": "綾部八幡神社の旗上げ・旗下ろし行事",
+    "reading": "あやべはちまんじんじゃのはたあげはたおろしぎょうじ",
+    "summary": "佐賀県三養基郡みやき町に伝わる年中行事の風習「綾部八幡神社の旗上げ・旗下ろし行事」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "41"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "summer",
+    "typicalDate": "7月",
+    "months": [
+      7
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "季節の節目に地域の人々が集まり、行事を行って一年の安寧や豊作を願った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/00001041"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-540",
+    "slug": "sentaku18-540",
+    "name": "高瀬の荒踊",
+    "reading": "たかせのあらおどり",
+    "summary": "佐賀県に伝わる風流の風習「高瀬の荒踊」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "41"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/540"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-694",
+    "slug": "sentaku18-694",
+    "name": "大分の鏝絵習俗",
+    "reading": "おおいたのこてえしゅうぞく",
+    "summary": "大分県に伝わる生産・生業の風習「大分の鏝絵習俗」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "44"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/694"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-586",
+    "slug": "sentaku18-586",
+    "name": "椎葉の神楽",
+    "reading": "しいばのかぐら",
+    "summary": "宮崎県に伝わる神楽の風習「椎葉の神楽」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "45"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/586"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-595",
+    "slug": "sentaku18-595",
+    "name": "甑島の葛布の紡織習俗",
+    "reading": "こしきじまのくずふのぼうしょくしゅうぞく",
+    "summary": "鹿児島県に伝わる生産・生業の風習「甑島の葛布の紡織習俗」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "46"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/595"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-593",
+    "slug": "sentaku18-593",
+    "name": "芭蕉布の紡織習俗",
+    "reading": "ばしょうふのぼうしょくしゅうぞく",
+    "summary": "鹿児島県に伝わる生産・生業の風習「芭蕉布の紡織習俗」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "46"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/593"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-615",
+    "slug": "sentaku18-615",
+    "name": "石垣島四ヶ村のプーリィ（豊年祭）",
+    "reading": "いしがきじましかむらのぷーりぃ（ほうねんさい）",
+    "summary": "沖縄県に伝わる祭礼（信仰）の風習「石垣島四ヶ村のプーリィ（豊年祭）」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "47"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "旧暦6月",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "氏子や地域の人々が集まり、神事や芸能を奉納して祈願した。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/615"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-610",
+    "slug": "sentaku18-610",
+    "name": "西表島祖内・星立の節祭",
+    "reading": "いりおもてじまそないほしだてのしち",
+    "summary": "沖縄県に伝わるその他の風習「西表島祖内・星立の節祭」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "47"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/610"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-608",
+    "slug": "sentaku18-608",
+    "name": "多良間島の八月踊",
+    "reading": "たらまのはちがつおどり",
+    "summary": "沖縄県に伝わるその他の風習「多良間島の八月踊」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "47"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/608"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-612",
+    "slug": "sentaku18-612",
+    "name": "野原のマストリヤー",
+    "reading": "のばるのますとりやー",
+    "summary": "沖縄県に伝わるその他の風習「野原のマストリヤー」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "47"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/612"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-613",
+    "slug": "sentaku18-613",
+    "name": "宮古のパーントゥ",
+    "reading": "みやこのぱーんとぅ",
+    "summary": "沖縄県に伝わる年中行事の風習「宮古のパーントゥ」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "local",
+    "prefectures": [
+      "47"
+    ],
+    "category": "annual",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "旧暦9月",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "季節の節目に地域の人々が集まり、行事を行って一年の安寧や豊作を願った。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/613"
+      }
+    ]
+  },
+  {
+    "id": "ed-sentaku18-00001052",
+    "slug": "sentaku18-00001052",
+    "name": "九州地方のきじ馬・きじ車製作技術",
+    "reading": "きゅうしゅうちほうのきじうまきじぐるませいさくぎじゅつ",
+    "summary": "九州地方に伝わる生産・生業の風習「九州地方のきじ馬・きじ車製作技術」。文化庁の記録作成等の措置を講ずべき無形の民俗文化財（選択無形民俗文化財）に選択されている。",
+    "scope": "regional",
+    "prefectures": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 55,
+    "generationalScore": 45,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や技術を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国指定文化財等データベース（記録作成等の措置を講ずべき無形の民俗文化財）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kunishitei.bunka.go.jp/heritage/detail/312/00001052"
+      }
+    ]
   }
 ]
