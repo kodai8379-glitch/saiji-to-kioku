@@ -1532,5 +1532,18 @@
       "sourceTitle": "長崎県文化財データベース 県指定無形民俗文化財",
       "sourceUrl": "https://www.pref.nagasaki.jp/bunkadb/index.php/view/117"
     }
+  ],
+  "tobunken12-27-39": [
+    {
+      "ti": -820628387,
+      "headword": "日根神社まくら祭り",
+      "place": "27",
+      "meaning": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「日根神社まくら祭り」（大阪府）。地域の祭礼・行事として受け継がれてきたもの。",
+      "categories": [
+        "ユネスコ無形文化遺産・日本遺産"
+      ],
+      "sourceTitle": "日本遺産パンフレット（2026.10）",
+      "sourceUrl": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+    }
   ]
 }

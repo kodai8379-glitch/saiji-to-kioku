@@ -470891,5 +470891,2867 @@
         "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/028/479/r5.10siteibunnkaaisasikae.pdf"
       }
     ]
+  },
+  {
+    "id": "ed-unesco28-b86902d245",
+    "slug": "unesco28-b86902d245",
+    "name": "能楽",
+    "reading": "能楽",
+    "summary": "ユネスコ無形文化遺産（代表一覧表）に登録された「能楽」。全国を中心に、伝統芸能として受け継がれてきたもの。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（公演・伝承の場で）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "演者や保存団体が型や技を稽古し、公演や祭礼の場で披露してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "我が国の無形文化遺産登録（代表一覧表記載）案件",
+        "author": "外務省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.mofa.go.jp/mofaj/gaiko/culture/kyoryoku/unesco/isan/mukei/kisaibukken.html"
+      },
+      {
+        "type": "academic_paper",
+        "title": "能楽師を運営主体とする近代能楽専用施設における観覧領域の形成過程",
+        "publisherOrJournal": "建築史学",
+        "yearOrEra": "2019年",
+        "url": "https://www.jstage.jst.go.jp/article/jsahj/73/0/73_72/_article/-char/ja/",
+        "doi": "10.24574/jsahj.73.0_72",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-d5223dd72e",
+    "slug": "unesco28-d5223dd72e",
+    "name": "人形浄瑠璃文楽",
+    "reading": "人形浄瑠璃文楽",
+    "summary": "ユネスコ無形文化遺産（代表一覧表）に登録された「人形浄瑠璃文楽」。全国を中心に、伝統芸能として受け継がれてきたもの。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（公演・伝承の場で）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "演者や保存団体が型や技を稽古し、公演や祭礼の場で披露してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "我が国の無形文化遺産登録（代表一覧表記載）案件",
+        "author": "外務省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.mofa.go.jp/mofaj/gaiko/culture/kyoryoku/unesco/isan/mukei/kisaibukken.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-1644cf1d89",
+    "slug": "unesco28-1644cf1d89",
+    "name": "歌舞伎",
+    "reading": "歌舞伎",
+    "summary": "ユネスコ無形文化遺産（代表一覧表）に登録された「歌舞伎」。全国を中心に、伝統芸能として受け継がれてきたもの。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（公演・伝承の場で）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "演者や保存団体が型や技を稽古し、公演や祭礼の場で披露してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "我が国の無形文化遺産登録（代表一覧表記載）案件",
+        "author": "外務省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.mofa.go.jp/mofaj/gaiko/culture/kyoryoku/unesco/isan/mukei/kisaibukken.html"
+      },
+      {
+        "type": "academic_paper",
+        "title": "篠原歌舞伎の地芝居衣裳について",
+        "publisherOrJournal": "神奈川県立博物館研究報告―人文科学―",
+        "yearOrEra": "2019年",
+        "url": "https://www.jstage.jst.go.jp/article/bkpmcs/2019/45/2019_89/_article/-char/ja/",
+        "doi": "10.60211/bkpmcs.2019.45_89",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-e3d6b423c6",
+    "slug": "unesco28-e3d6b423c6",
+    "name": "雅楽",
+    "reading": "雅楽",
+    "summary": "ユネスコ無形文化遺産（代表一覧表）に登録された「雅楽」。全国を中心に、伝統芸能として受け継がれてきたもの。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（公演・伝承の場で）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "演者や保存団体が型や技を稽古し、公演や祭礼の場で披露してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "我が国の無形文化遺産登録（代表一覧表記載）案件",
+        "author": "外務省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.mofa.go.jp/mofaj/gaiko/culture/kyoryoku/unesco/isan/mukei/kisaibukken.html"
+      },
+      {
+        "type": "classical_book",
+        "title": "長井雅楽周旋に関する世論に就いて",
+        "author": "杉敏介 [述]",
+        "publisherOrJournal": "温知会（NDL Lab PDM）",
+        "yearOrEra": "1936年刊",
+        "url": "https://dl.ndl.go.jp/pid/1093866/1/1",
+        "isAutoCollected": true
+      },
+      {
+        "type": "academic_paper",
+        "title": "法会における雅楽の舞曲(遠藤祐純先生吉田宏晢先生古稀記念論文集 慈悲と智慧の世界)",
+        "publisherOrJournal": "智山学報",
+        "yearOrEra": "2005年",
+        "url": "https://www.jstage.jst.go.jp/article/chisangakuho/54/0/54_KJ00009324829/_article/-char/ja/",
+        "doi": "10.18963/chisangakuho.54.0_447",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-e441c9b3ce",
+    "slug": "unesco28-e441c9b3ce",
+    "name": "小千谷縮・越後上布",
+    "reading": "小千谷縮・越後上布",
+    "summary": "ユネスコ無形文化遺産（代表一覧表）に登録された「小千谷縮・越後上布」。新潟県を中心に、暮らしや生業に根ざした風習・技術として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "15"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（暮らしや生業の中で）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "担い手が日常の営みの中で技や作法を受け継いできた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "我が国の無形文化遺産登録（代表一覧表記載）案件",
+        "author": "外務省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.mofa.go.jp/mofaj/gaiko/culture/kyoryoku/unesco/isan/mukei/kisaibukken.html"
+      },
+      {
+        "type": "academic_paper",
+        "title": "伝統織物のイメージの向上と伝達",
+        "publisherOrJournal": "日本デザイン学会研究発表大会概要集",
+        "yearOrEra": "2026年",
+        "url": "https://www.jstage.jst.go.jp/article/jssd/73/0/73_348/_article/-char/ja/",
+        "doi": "10.11247/jssd.73.0_348",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-fb111ccf25",
+    "slug": "unesco28-fb111ccf25",
+    "name": "組踊",
+    "reading": "組踊",
+    "summary": "ユネスコ無形文化遺産（代表一覧表）に登録された「組踊」。沖縄県を中心に、伝統芸能として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "47"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（公演・伝承の場で）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "演者や保存団体が型や技を稽古し、公演や祭礼の場で披露してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "我が国の無形文化遺産登録（代表一覧表記載）案件",
+        "author": "外務省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.mofa.go.jp/mofaj/gaiko/culture/kyoryoku/unesco/isan/mukei/kisaibukken.html"
+      },
+      {
+        "type": "classical_book",
+        "title": "古代研究",
+        "author": "折口信夫 著",
+        "publisherOrJournal": "大岡山書店（NDL Lab PDM）",
+        "yearOrEra": "1930年刊",
+        "url": "https://dl.ndl.go.jp/pid/1449498/1/1",
+        "isAutoCollected": true
+      },
+      {
+        "type": "academic_paper",
+        "title": "組踊「執心鐘入」と国語科(自由研究発表)",
+        "publisherOrJournal": "全国大学国語教育学会国語科教育研究：大会研究発表要旨集",
+        "yearOrEra": "2012年",
+        "url": "https://www.jstage.jst.go.jp/article/jtsjs/122/0/122_155/_article/-char/ja/",
+        "doi": "10.20555/jtsjs.122.0_155",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-4830bf250a",
+    "slug": "unesco28-4830bf250a",
+    "name": "結城紬",
+    "reading": "結城紬",
+    "summary": "ユネスコ無形文化遺産（代表一覧表）に登録された「結城紬」。茨城県・栃木県を中心に、暮らしや生業に根ざした風習・技術として受け継がれてきたもの。",
+    "scope": "regional",
+    "prefectures": [
+      "08",
+      "09"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（暮らしや生業の中で）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "担い手が日常の営みの中で技や作法を受け継いできた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "我が国の無形文化遺産登録（代表一覧表記載）案件",
+        "author": "外務省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.mofa.go.jp/mofaj/gaiko/culture/kyoryoku/unesco/isan/mukei/kisaibukken.html"
+      },
+      {
+        "type": "academic_paper",
+        "title": "結城紬生産にみる家族経営とその変化",
+        "publisherOrJournal": "人文地理",
+        "yearOrEra": "2002年",
+        "url": "https://www.jstage.jst.go.jp/article/jjhg1948/54/2/54_2_131/_article/-char/ja/",
+        "doi": "10.4200/jjhg1948.54.131",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-b903a59906",
+    "slug": "unesco28-b903a59906",
+    "name": "和食：日本人の伝統的な食文化 正月を例として",
+    "reading": "和食：日本人の伝統的な食文化 正月を例として",
+    "summary": "ユネスコ無形文化遺産（代表一覧表）に登録された「和食：日本人の伝統的な食文化 正月を例として」。全国を中心に、食文化として地域に受け継がれてきたもの。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（食文化として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地元の食材や製法を用い、家庭や地域で受け継がれた作り方で供された。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "我が国の無形文化遺産登録（代表一覧表記載）案件",
+        "author": "外務省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.mofa.go.jp/mofaj/gaiko/culture/kyoryoku/unesco/isan/mukei/kisaibukken.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-d22a14a0a8",
+    "slug": "unesco28-d22a14a0a8",
+    "name": "和紙：日本の手漉和紙技術",
+    "reading": "和紙：日本の手漉和紙技術",
+    "summary": "ユネスコ無形文化遺産（代表一覧表）に登録された「和紙：日本の手漉和紙技術」。埼玉県・岐阜県・島根県を中心に、暮らしや生業に根ざした風習・技術として受け継がれてきたもの。",
+    "scope": "regional",
+    "prefectures": [
+      "11",
+      "21",
+      "32"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（暮らしや生業の中で）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "担い手が日常の営みの中で技や作法を受け継いできた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "我が国の無形文化遺産登録（代表一覧表記載）案件",
+        "author": "外務省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.mofa.go.jp/mofaj/gaiko/culture/kyoryoku/unesco/isan/mukei/kisaibukken.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-abc8c3f680",
+    "slug": "unesco28-abc8c3f680",
+    "name": "山・鉾・屋台行事",
+    "reading": "山・鉾・屋台行事",
+    "summary": "ユネスコ無形文化遺産（代表一覧表）に登録された「山・鉾・屋台行事」。全国を中心に、地域の祭礼・行事として受け継がれてきたもの。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "年中行事として（時期は地域により異なる）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が担い手となり、神事や練り歩きなどを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "我が国の無形文化遺産登録（代表一覧表記載）案件",
+        "author": "外務省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.mofa.go.jp/mofaj/gaiko/culture/kyoryoku/unesco/isan/mukei/kisaibukken.html"
+      },
+      {
+        "type": "academic_paper",
+        "title": "都市祭礼の担い手による「本義」の追求",
+        "publisherOrJournal": "日本文化人類学会研究大会発表要旨集",
+        "yearOrEra": "2025年",
+        "url": "https://www.jstage.jst.go.jp/article/jasca/2025/0/2025_C08/_article/-char/ja/",
+        "doi": "10.14890/jasca.2025.0_C08",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-135f333159",
+    "slug": "unesco28-135f333159",
+    "name": "来訪神：仮面・仮装の神々",
+    "reading": "来訪神：仮面・仮装の神々",
+    "summary": "ユネスコ無形文化遺産（代表一覧表）に登録された「来訪神：仮面・仮装の神々」。全国を中心に、神社や地域の信仰に根ざした行事として受け継がれてきたもの。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "faith",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "信仰行事として（時期は地域により異なる）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "神職や地域の人々が神事を営み、祈りを捧げてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "我が国の無形文化遺産登録（代表一覧表記載）案件",
+        "author": "外務省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.mofa.go.jp/mofaj/gaiko/culture/kyoryoku/unesco/isan/mukei/kisaibukken.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-fc354aa6f1",
+    "slug": "unesco28-fc354aa6f1",
+    "name": "風流踊",
+    "reading": "風流踊",
+    "summary": "ユネスコ無形文化遺産（代表一覧表）に登録された「風流踊」。全国を中心に、伝統芸能として受け継がれてきたもの。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（公演・伝承の場で）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "演者や保存団体が型や技を稽古し、公演や祭礼の場で披露してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "我が国の無形文化遺産登録（代表一覧表記載）案件",
+        "author": "外務省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.mofa.go.jp/mofaj/gaiko/culture/kyoryoku/unesco/isan/mukei/kisaibukken.html"
+      },
+      {
+        "type": "classical_book",
+        "title": "江戸時代創始期",
+        "author": "西村真次 著",
+        "publisherOrJournal": "早稲田大学出版部（NDL Lab PDM）",
+        "yearOrEra": "1922年刊",
+        "url": "https://dl.ndl.go.jp/pid/969929/1/1",
+        "isAutoCollected": true
+      },
+      {
+        "type": "academic_paper",
+        "title": "「しのび踊」の展開",
+        "publisherOrJournal": "東洋音楽研究",
+        "yearOrEra": "2021年",
+        "url": "https://www.jstage.jst.go.jp/article/toyoongakukenkyu/2021/86/2021_21/_article/-char/ja/",
+        "doi": "10.11446/toyoongakukenkyu.2021.86_21",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-a904641f56",
+    "slug": "unesco28-a904641f56",
+    "name": "伝統建築工匠の技：木造建造物を受け継ぐための伝統技術",
+    "reading": "伝統建築工匠の技：木造建造物を受け継ぐための伝統技術",
+    "summary": "ユネスコ無形文化遺産（代表一覧表）に登録された「伝統建築工匠の技：木造建造物を受け継ぐための伝統技術」。全国を中心に、暮らしや生業に根ざした風習・技術として受け継がれてきたもの。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（暮らしや生業の中で）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "担い手が日常の営みの中で技や作法を受け継いできた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "我が国の無形文化遺産登録（代表一覧表記載）案件",
+        "author": "外務省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.mofa.go.jp/mofaj/gaiko/culture/kyoryoku/unesco/isan/mukei/kisaibukken.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-e53dabe898",
+    "slug": "unesco28-e53dabe898",
+    "name": "伝統的酒造り",
+    "reading": "伝統的酒造り",
+    "summary": "ユネスコ無形文化遺産（代表一覧表）に登録された「伝統的酒造り」。全国を中心に、食文化として地域に受け継がれてきたもの。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（食文化として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地元の食材や製法を用い、家庭や地域で受け継がれた作り方で供された。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "我が国の無形文化遺産登録（代表一覧表記載）案件",
+        "author": "外務省",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.mofa.go.jp/mofaj/gaiko/culture/kyoryoku/unesco/isan/mukei/kisaibukken.html"
+      },
+      {
+        "type": "academic_paper",
+        "title": "韓国のマッコリ製品と日本の「伝統的酒造り」の関係に関する調査",
+        "publisherOrJournal": "日本酒学ジャーナル",
+        "yearOrEra": "2022年",
+        "url": "https://www.jstage.jst.go.jp/article/sakeology/2022/1/2022_30/_article/-char/ja/",
+        "doi": "10.57517/sakeology.2022.1_30",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-f9fdf164e7",
+    "slug": "unesco28-f9fdf164e7",
+    "name": "書道",
+    "reading": "書道",
+    "summary": "ユネスコ無形文化遺産（代表一覧表）に登録された「書道」。全国を中心に、暮らしや生業に根ざした風習・技術として受け継がれてきたもの。",
+    "scope": "national",
+    "prefectures": [
+      "ALL"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（暮らしや生業の中で）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "担い手が日常の営みの中で技や作法を受け継いできた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "Japan - UNESCO Intangible Cultural Heritage",
+        "author": "UNESCO",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://ich.unesco.org/en/state/japan-JP?cp=JP&topic=en-state"
+      },
+      {
+        "type": "academic_paper",
+        "title": "＜研究ノート＞「書道」実技のための基礎教材に関する 私案と実践報告",
+        "publisherOrJournal": "語文",
+        "yearOrEra": "2020年",
+        "url": "https://www.jstage.jst.go.jp/article/gobun/2020/167/2020_92/_article/-char/ja/",
+        "doi": "10.57478/gobun.2020.167_92",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-87be23719a",
+    "slug": "unesco28-87be23719a",
+    "name": "ひもかわ（桐生うどん）",
+    "reading": "ひもかわ（桐生うどん）",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「ひもかわ（桐生うどん）」（群馬県）。食文化として地域に受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "10"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（食文化として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地元の食材や製法を用い、家庭や地域で受け継がれた作り方で供された。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-a72037d638",
+    "slug": "unesco28-a72037d638",
+    "name": "小浜の祗園祭礼群　放生祭",
+    "reading": "小浜の祗園祭礼群　放生祭",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「小浜の祗園祭礼群　放生祭」（福井県）。地域の祭礼・行事として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "18"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "年中行事として（時期は地域により異なる）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が担い手となり、神事や練り歩きなどを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-9d04ef6172",
+    "slug": "unesco28-9d04ef6172",
+    "name": "石崎奉燈祭",
+    "reading": "石崎奉燈祭",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「石崎奉燈祭」（石川県）。地域の祭礼・行事として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "17"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "年中行事として（時期は地域により異なる）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が担い手となり、神事や練り歩きなどを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-e19a024a34",
+    "slug": "unesco28-e19a024a34",
+    "name": "輪島大祭",
+    "reading": "輪島大祭",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「輪島大祭」（石川県）。地域の祭礼・行事として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "17"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "年中行事として（時期は地域により異なる）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が担い手となり、神事や練り歩きなどを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-a3ad6099c6",
+    "slug": "unesco28-a3ad6099c6",
+    "name": "宝立七夕キリコまつり",
+    "reading": "宝立七夕キリコまつり",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「宝立七夕キリコまつり」（石川県）。地域の祭礼・行事として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "17"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "年中行事として（時期は地域により異なる）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が担い手となり、神事や練り歩きなどを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-34a12e3e18",
+    "slug": "unesco28-34a12e3e18",
+    "name": "西海祭り",
+    "reading": "西海祭り",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「西海祭り」（石川県）。地域の祭礼・行事として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "17"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "年中行事として（時期は地域により異なる）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が担い手となり、神事や練り歩きなどを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-fceb3195eb",
+    "slug": "unesco28-fceb3195eb",
+    "name": "沖波の大漁祭り",
+    "reading": "沖波の大漁祭り",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「沖波の大漁祭り」（石川県）。地域の祭礼・行事として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "17"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "年中行事として（時期は地域により異なる）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が担い手となり、神事や練り歩きなどを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-52821b4d2f",
+    "slug": "unesco28-52821b4d2f",
+    "name": "あばれ祭",
+    "reading": "あばれ祭",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「あばれ祭」（石川県）。地域の祭礼・行事として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "17"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "年中行事として（時期は地域により異なる）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が担い手となり、神事や練り歩きなどを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-ae24b5afdd",
+    "slug": "unesco28-ae24b5afdd",
+    "name": "船上の遊宴文化",
+    "reading": "船上の遊宴文化",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「船上の遊宴文化」（岐阜県）。暮らしや生業に根ざした風習・技術として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "21"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（暮らしや生業の中で）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "担い手が日常の営みの中で技や作法を受け継いできた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-6b055a151b",
+    "slug": "unesco28-6b055a151b",
+    "name": "流れ橋と両岸上津屋・浜台の「浜茶」",
+    "reading": "流れ橋と両岸上津屋・浜台の「浜茶」",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「流れ橋と両岸上津屋・浜台の「浜茶」」（京都府）。食文化として地域に受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（食文化として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地元の食材や製法を用い、家庭や地域で受け継がれた作り方で供された。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-38f84ab2e4",
+    "slug": "unesco28-38f84ab2e4",
+    "name": "デカンショ節",
+    "reading": "デカンショ節",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「デカンショ節」（兵庫県）。伝統芸能として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "28"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（公演・伝承の場で）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "演者や保存団体が型や技を稽古し、公演や祭礼の場で披露してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      },
+      {
+        "type": "classical_book",
+        "title": "郷土事典",
+        "author": "篠山尋常高等小学校郷土教育研究会 編",
+        "publisherOrJournal": "篠山尋常高等小学校郷土教育研究会（NDL Lab PDM）",
+        "yearOrEra": "1936年刊",
+        "url": "https://dl.ndl.go.jp/pid/1228378/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-70da01f200",
+    "slug": "unesco28-70da01f200",
+    "name": "高津川の鮎",
+    "reading": "高津川の鮎",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「高津川の鮎」（島根県）。食文化として地域に受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "32"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（食文化として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地元の食材や製法を用い、家庭や地域で受け継がれた作り方で供された。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      },
+      {
+        "type": "classical_book",
+        "title": "島根県美濃郡案内",
+        "author": "美濃部郡出品協会 編",
+        "publisherOrJournal": "美濃郡出品協会（NDL Lab PDM）",
+        "yearOrEra": "1907年刊",
+        "url": "https://dl.ndl.go.jp/pid/766213/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-6a3132255f",
+    "slug": "unesco28-6a3132255f",
+    "name": "三徳山火渡り神事",
+    "reading": "三徳山火渡り神事",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「三徳山火渡り神事」（鳥取県）。神社や地域の信仰に根ざした行事として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "faith",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "信仰行事として（時期は地域により異なる）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "神職や地域の人々が神事を営み、祈りを捧げてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-82f2b35d17",
+    "slug": "unesco28-82f2b35d17",
+    "name": "精進料理と三徳豆腐",
+    "reading": "精進料理と三徳豆腐",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「精進料理と三徳豆腐」（鳥取県）。食文化として地域に受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（食文化として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地元の食材や製法を用い、家庭や地域で受け継がれた作り方で供された。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-b341fa7dd7",
+    "slug": "unesco28-b341fa7dd7",
+    "name": "住吉祭",
+    "reading": "住吉祭",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「住吉祭」（広島県）。地域の祭礼・行事として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "34"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "年中行事として（時期は地域により異なる）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が担い手となり、神事や練り歩きなどを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-1fcfd22b2f",
+    "slug": "unesco28-1fcfd22b2f",
+    "name": "球磨焼酎",
+    "reading": "球磨焼酎",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「球磨焼酎」（熊本県）。食文化として地域に受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "43"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（食文化として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地元の食材や製法を用い、家庭や地域で受け継がれた作り方で供された。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-972f0b4c37",
+    "slug": "unesco28-972f0b4c37",
+    "name": "大山阿夫利神社の倭舞・巫子舞",
+    "reading": "大山阿夫利神社の倭舞・巫子舞",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「大山阿夫利神社の倭舞・巫子舞」（神奈川県）。神社や地域の信仰に根ざした行事として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "14"
+    ],
+    "category": "faith",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "信仰行事として（時期は地域により異なる）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "神職や地域の人々が神事を営み、祈りを捧げてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-e0fe132d46",
+    "slug": "unesco28-e0fe132d46",
+    "name": "木曽踊りと木曽節",
+    "reading": "木曽踊りと木曽節",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「木曽踊りと木曽節」（長野県・岐阜県）。伝統芸能として受け継がれてきたもの。",
+    "scope": "regional",
+    "prefectures": [
+      "20",
+      "21"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（公演・伝承の場で）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "演者や保存団体が型や技を稽古し、公演や祭礼の場で披露してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-19e0dda0cb",
+    "slug": "unesco28-19e0dda0cb",
+    "name": "民謡安来節",
+    "reading": "民謡安来節",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「民謡安来節」（島根県）。伝統芸能として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "32"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（公演・伝承の場で）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "演者や保存団体が型や技を稽古し、公演や祭礼の場で披露してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      },
+      {
+        "type": "classical_book",
+        "title": "島根県史",
+        "author": "島根県学務部島根県史編纂掛 編",
+        "publisherOrJournal": "島根県（NDL Lab PDM）",
+        "yearOrEra": "1928年刊",
+        "url": "https://dl.ndl.go.jp/pid/1939816/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-15950f275a",
+    "slug": "unesco28-15950f275a",
+    "name": "手力神社と手力の花火",
+    "reading": "手力神社と手力の花火",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「手力神社と手力の花火」（三重県）。地域の祭礼・行事として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "24"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "年中行事として（時期は地域により異なる）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が担い手となり、神事や練り歩きなどを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-5f64ed83a7",
+    "slug": "unesco28-5f64ed83a7",
+    "name": "丹後ばらずし",
+    "reading": "丹後ばらずし",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「丹後ばらずし」（京都府）。食文化として地域に受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "26"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（食文化として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地元の食材や製法を用い、家庭や地域で受け継がれた作り方で供された。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-e11bf546f5",
+    "slug": "unesco28-e11bf546f5",
+    "name": "醤油の製造技術",
+    "reading": "醤油の製造技術",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「醤油の製造技術」（和歌山県）。食文化として地域に受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "30"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（食文化として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地元の食材や製法を用い、家庭や地域で受け継がれた作り方で供された。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-916a975cc2",
+    "slug": "unesco28-916a975cc2",
+    "name": "顯國神社の祭礼",
+    "reading": "顯國神社の祭礼",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「顯國神社の祭礼」（和歌山県）。神社や地域の信仰に根ざした行事として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "30"
+    ],
+    "category": "faith",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "信仰行事として（時期は地域により異なる）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "神職や地域の人々が神事を営み、祈りを捧げてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-c3314ac195",
+    "slug": "unesco28-c3314ac195",
+    "name": "神迎神事",
+    "reading": "神迎神事",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「神迎神事」（島根県）。神社や地域の信仰に根ざした行事として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "32"
+    ],
+    "category": "faith",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "信仰行事として（時期は地域により異なる）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "神職や地域の人々が神事を営み、祈りを捧げてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-0648912508",
+    "slug": "unesco28-0648912508",
+    "name": "神幸神事",
+    "reading": "神幸神事",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「神幸神事」（島根県）。神社や地域の信仰に根ざした行事として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "32"
+    ],
+    "category": "faith",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "信仰行事として（時期は地域により異なる）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "神職や地域の人々が神事を営み、祈りを捧げてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      },
+      {
+        "type": "classical_book",
+        "title": "下総国旧事考",
+        "author": "清宮秀堅 (棠陰) 著",
+        "publisherOrJournal": "清宮利右衛門（NDL Lab PDM）",
+        "yearOrEra": "1905年刊",
+        "url": "https://dl.ndl.go.jp/pid/763901/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-3281ada813",
+    "slug": "unesco28-3281ada813",
+    "name": "ゆずはじまる祭り",
+    "reading": "ゆずはじまる祭り",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「ゆずはじまる祭り」（高知県）。地域の祭礼・行事として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "年中行事として（時期は地域により異なる）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が担い手となり、神事や練り歩きなどを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-878dea434e",
+    "slug": "unesco28-878dea434e",
+    "name": "菊池川流域の酒造り",
+    "reading": "菊池川流域の酒造り",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「菊池川流域の酒造り」（熊本県）。食文化として地域に受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "43"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（食文化として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地元の食材や製法を用い、家庭や地域で受け継がれた作り方で供された。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-d52139d586",
+    "slug": "unesco28-d52139d586",
+    "name": "甲州式棚栽培",
+    "reading": "甲州式棚栽培",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「甲州式棚栽培」（山梨県）。暮らしや生業に根ざした風習・技術として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（暮らしや生業の中で）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "担い手が日常の営みの中で技や作法を受け継いできた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-4f979142fd",
+    "slug": "unesco28-4f979142fd",
+    "name": "甲州ワイン",
+    "reading": "甲州ワイン",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「甲州ワイン」（山梨県）。食文化として地域に受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（食文化として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地元の食材や製法を用い、家庭や地域で受け継がれた作り方で供された。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      },
+      {
+        "type": "academic_paper",
+        "title": "バラ様香気を有する<i>β</i>-ダマセノンを促進させたワイン醸造",
+        "publisherOrJournal": "におい・かおり環境学会誌",
+        "yearOrEra": "2010年",
+        "url": "https://www.jstage.jst.go.jp/article/jao/41/3/41_181/_article/-char/ja/",
+        "doi": "10.2171/jao.41.181",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-45aecb4935",
+    "slug": "unesco28-45aecb4935",
+    "name": "葡萄酒",
+    "reading": "葡萄酒",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「葡萄酒」（山梨県）。食文化として地域に受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "19"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（食文化として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地元の食材や製法を用い、家庭や地域で受け継がれた作り方で供された。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      },
+      {
+        "type": "academic_paper",
+        "title": "ぶどう畑に羊を導入し「サスティナビリティ」を実践",
+        "publisherOrJournal": "畜産技術",
+        "yearOrEra": "2022年",
+        "url": "https://www.jstage.jst.go.jp/article/livestocktechnology/2022/808-Sep./2022_32/_article/-char/ja/",
+        "doi": "10.57546/livestocktechnology.2022.808-Sep._32",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-133b781345",
+    "slug": "unesco28-133b781345",
+    "name": "津浪祭",
+    "reading": "津浪祭",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「津浪祭」（和歌山県）。地域の祭礼・行事として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "30"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "年中行事として（時期は地域により異なる）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が担い手となり、神事や練り歩きなどを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-0c5f92fb6c",
+    "slug": "unesco28-0c5f92fb6c",
+    "name": "金華山詣",
+    "reading": "金華山詣",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「金華山詣」（04）。神社や地域の信仰に根ざした行事として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "04"
+    ],
+    "category": "faith",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "信仰行事として（時期は地域により異なる）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "神職や地域の人々が神事を営み、祈りを捧げてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-7e5772dbc6",
+    "slug": "unesco28-7e5772dbc6",
+    "name": "川魚料理（鯰・鯉・鮒・鰻料理）",
+    "reading": "川魚料理（鯰・鯉・鮒・鰻料理）",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「川魚料理（鯰・鯉・鮒・鰻料理）」（群馬県）。食文化として地域に受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "10"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（食文化として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地元の食材や製法を用い、家庭や地域で受け継がれた作り方で供された。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-21def14e9e",
+    "slug": "unesco28-21def14e9e",
+    "name": "しろんご祭り",
+    "reading": "しろんご祭り",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「しろんご祭り」（三重県）。地域の祭礼・行事として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "24"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "年中行事として（時期は地域により異なる）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が担い手となり、神事や練り歩きなどを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-0584e01663",
+    "slug": "unesco28-0584e01663",
+    "name": "潮かけ祭",
+    "reading": "潮かけ祭",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「潮かけ祭」（三重県）。地域の祭礼・行事として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "24"
+    ],
+    "category": "annual",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "年中行事として（時期は地域により異なる）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が担い手となり、神事や練り歩きなどを行ってきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-f9d7033edd",
+    "slug": "unesco28-f9d7033edd",
+    "name": "小豆島農村歌舞伎及び舞台，石の桟敷席",
+    "reading": "小豆島農村歌舞伎及び舞台，石の桟敷席",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「小豆島農村歌舞伎及び舞台，石の桟敷席」（香川県）。伝統芸能として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "37"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（公演・伝承の場で）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "演者や保存団体が型や技を稽古し、公演や祭礼の場で披露してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-4356309ce4",
+    "slug": "unesco28-4356309ce4",
+    "name": "豆腐よう",
+    "reading": "豆腐よう",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「豆腐よう」（沖縄県）。食文化として地域に受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "47"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（食文化として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地元の食材や製法を用い、家庭や地域で受け継がれた作り方で供された。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      },
+      {
+        "type": "academic_paper",
+        "title": "3.沖縄の伝統発酵食品 : 豆腐ようの歴史と機能成分(&lt;総説特集&gt;伝統食品の科学-ルーツ、おいしさ、機能-3)",
+        "publisherOrJournal": "日本味と匂学会誌",
+        "yearOrEra": "2007年",
+        "url": "https://www.jstage.jst.go.jp/article/tasteandsmell/14/2/14_KJ00004673659/_article/-char/ja/",
+        "doi": "10.18965/tasteandsmell.14.2_105",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-22fe81d6d3",
+    "slug": "unesco28-22fe81d6d3",
+    "name": "琉球泡盛",
+    "reading": "琉球泡盛",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「琉球泡盛」（沖縄県）。食文化として地域に受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "47"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（食文化として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地元の食材や製法を用い、家庭や地域で受け継がれた作り方で供された。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-9a44386e72",
+    "slug": "unesco28-9a44386e72",
+    "name": "八王子車人形および説経浄瑠璃",
+    "reading": "八王子車人形および説経浄瑠璃",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「八王子車人形および説経浄瑠璃」（東京都）。伝統芸能として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "13"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（公演・伝承の場で）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "演者や保存団体が型や技を稽古し、公演や祭礼の場で披露してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-54a2cbc2f1",
+    "slug": "unesco28-54a2cbc2f1",
+    "name": "菰樽づくり技術",
+    "reading": "菰樽づくり技術",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「菰樽づくり技術」（兵庫県）。暮らしや生業に根ざした風習・技術として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "28"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（暮らしや生業の中で）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "担い手が日常の営みの中で技や作法を受け継いできた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-a904e2a33f",
+    "slug": "unesco28-a904e2a33f",
+    "name": "佐比賣山神社と多根神楽",
+    "reading": "佐比賣山神社と多根神楽",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「佐比賣山神社と多根神楽」（島根県）。神社や地域の信仰に根ざした行事として受け継がれてきたもの。",
+    "scope": "local",
+    "prefectures": [
+      "32"
+    ],
+    "category": "faith",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "信仰行事として（時期は地域により異なる）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "神職や地域の人々が神事を営み、祈りを捧げてきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-994cd17e64",
+    "slug": "unesco28-994cd17e64",
+    "name": "カステラ",
+    "reading": "カステラ",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「カステラ」（福岡県・佐賀県・長崎県）。食文化として地域に受け継がれてきたもの。",
+    "scope": "regional",
+    "prefectures": [
+      "40",
+      "41",
+      "42"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（食文化として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地元の食材や製法を用い、家庭や地域で受け継がれた作り方で供された。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      },
+      {
+        "type": "academic_paper",
+        "title": "市販カステラの特徴とその嗜好性",
+        "publisherOrJournal": "日本調理科学会大会研究発表要旨集",
+        "yearOrEra": "2009年",
+        "url": "https://www.jstage.jst.go.jp/article/ajscs/21/0/21_0_2043/_article/-char/ja/",
+        "doi": "10.11402/ajscs.21.0.2043.0",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-cb8f258ab7",
+    "slug": "unesco28-cb8f258ab7",
+    "name": "諫早おこし",
+    "reading": "諫早おこし",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「諫早おこし」（福岡県・佐賀県・長崎県）。食文化として地域に受け継がれてきたもの。",
+    "scope": "regional",
+    "prefectures": [
+      "40",
+      "41",
+      "42"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（食文化として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地元の食材や製法を用い、家庭や地域で受け継がれた作り方で供された。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-a2bf759141",
+    "slug": "unesco28-a2bf759141",
+    "name": "逸口香",
+    "reading": "逸口香",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「逸口香」（福岡県・佐賀県・長崎県）。食文化として地域に受け継がれてきたもの。",
+    "scope": "regional",
+    "prefectures": [
+      "40",
+      "41",
+      "42"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（食文化として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地元の食材や製法を用い、家庭や地域で受け継がれた作り方で供された。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-cd12893cb9",
+    "slug": "unesco28-cd12893cb9",
+    "name": "小城羊羹",
+    "reading": "小城羊羹",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「小城羊羹」（福岡県・佐賀県・長崎県）。食文化として地域に受け継がれてきたもの。",
+    "scope": "regional",
+    "prefectures": [
+      "40",
+      "41",
+      "42"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（食文化として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地元の食材や製法を用い、家庭や地域で受け継がれた作り方で供された。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-2d62cbe2a7",
+    "slug": "unesco28-2d62cbe2a7",
+    "name": "丸ぼうろ",
+    "reading": "丸ぼうろ",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「丸ぼうろ」（福岡県・佐賀県・長崎県）。食文化として地域に受け継がれてきたもの。",
+    "scope": "regional",
+    "prefectures": [
+      "40",
+      "41",
+      "42"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（食文化として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地元の食材や製法を用い、家庭や地域で受け継がれた作り方で供された。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-94dcbb5ea7",
+    "slug": "unesco28-94dcbb5ea7",
+    "name": "千鳥饅頭",
+    "reading": "千鳥饅頭",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「千鳥饅頭」（福岡県・佐賀県・長崎県）。食文化として地域に受け継がれてきたもの。",
+    "scope": "regional",
+    "prefectures": [
+      "40",
+      "41",
+      "42"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（食文化として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地元の食材や製法を用い、家庭や地域で受け継がれた作り方で供された。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-unesco28-0454068d05",
+    "slug": "unesco28-0454068d05",
+    "name": "金平糖",
+    "reading": "金平糖",
+    "summary": "文化庁「日本遺産」認定ストーリーの主な構成文化財の一つ「金平糖」（福岡県・佐賀県・長崎県）。食文化として地域に受け継がれてきたもの。",
+    "scope": "regional",
+    "prefectures": [
+      "40",
+      "41",
+      "42"
+    ],
+    "category": "local_folk",
+    "originYear": 1800,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "通年（食文化として）",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 50,
+    "awarenessScore": 60,
+    "generationalScore": 50,
+    "trend": "flat",
+    "howItWasDone": "地元の食材や製法を用い、家庭や地域で受け継がれた作り方で供された。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "日本遺産パンフレット（2026.10）",
+        "author": "文化庁",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf"
+      },
+      {
+        "type": "academic_paper",
+        "title": "変成作用における金平糖様鉱物の成長と流体移動速度",
+        "publisherOrJournal": "日本地質学会学術大会講演要旨",
+        "yearOrEra": "2021年",
+        "url": "https://www.jstage.jst.go.jp/article/geosocabst/2021/0/2021_080/_article/-char/ja/",
+        "doi": "10.14863/geosocabst.2021.0_080",
+        "isAutoCollected": true
+      }
+    ]
   }
 ]
