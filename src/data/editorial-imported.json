@@ -462391,5 +462391,1568 @@
         "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/094/535/02kaigisiryo.pdf"
       }
     ]
+  },
+  {
+    "id": "ed-prefdes23-08-f8f9038e96",
+    "slug": "prefdes23-08-f8f9038e96",
+    "name": "中田永代太々神楽",
+    "reading": "なかだえいたいだいだいかぐら",
+    "summary": "茨城県古河市に伝わる「中田永代太々神楽」。茨城県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "08"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "茨城県教育委員会「いばらきの文化財一覧」",
+        "author": "茨城県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kyoiku.pref.ibaraki.jp/art-and-culture/ibaraki-bunkazai/list/?kubun=kubun_3_2"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-08-f664ea95f9",
+    "slug": "prefdes23-08-f664ea95f9",
+    "name": "大野のみろくばやし",
+    "reading": "おおののみろくばやし",
+    "summary": "茨城県水戸市に伝わる「大野のみろくばやし」。茨城県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "08"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "茨城県教育委員会「いばらきの文化財一覧」",
+        "author": "茨城県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kyoiku.pref.ibaraki.jp/art-and-culture/ibaraki-bunkazai/list/?kubun=kubun_3_2"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-08-eb23f027ff",
+    "slug": "prefdes23-08-eb23f027ff",
+    "name": "小栗内外大神宮太々神楽",
+    "reading": "おぐりないげだいじんぐうだいだいかぐら",
+    "summary": "茨城県筑西市に伝わる「小栗内外大神宮太々神楽」。茨城県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "08"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "茨城県教育委員会「いばらきの文化財一覧」",
+        "author": "茨城県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kyoiku.pref.ibaraki.jp/art-and-culture/ibaraki-bunkazai/list/?kubun=kubun_3_2"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-08-70d00846c2",
+    "slug": "prefdes23-08-70d00846c2",
+    "name": "田宮ばやし",
+    "reading": "田宮ばやし",
+    "summary": "茨城県土浦市に伝わる「田宮ばやし」。茨城県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "08"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "茨城県教育委員会「いばらきの文化財一覧」",
+        "author": "茨城県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kyoiku.pref.ibaraki.jp/art-and-culture/ibaraki-bunkazai/list/?kubun=kubun_3_2"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-08-38381db3d9",
+    "slug": "prefdes23-08-38381db3d9",
+    "name": "三和祇園ばやし",
+    "reading": "三和祇園ばやし",
+    "summary": "茨城県古河市に伝わる「三和祇園ばやし」。茨城県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "08"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "茨城県教育委員会「いばらきの文化財一覧」",
+        "author": "茨城県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kyoiku.pref.ibaraki.jp/art-and-culture/ibaraki-bunkazai/list/?kubun=kubun_3_2"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-08-a786aaeb99",
+    "slug": "prefdes23-08-a786aaeb99",
+    "name": "石岡ばやし",
+    "reading": "石岡ばやし",
+    "summary": "茨城県石岡市に伝わる「石岡ばやし」。茨城県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "08"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "茨城県教育委員会「いばらきの文化財一覧」",
+        "author": "茨城県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kyoiku.pref.ibaraki.jp/art-and-culture/ibaraki-bunkazai/list/?kubun=kubun_3_2"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-08-ef41343d80",
+    "slug": "prefdes23-08-ef41343d80",
+    "name": "磐戸神楽",
+    "reading": "磐戸神楽",
+    "summary": "茨城県古河市に伝わる「磐戸神楽」。茨城県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "08"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "茨城県教育委員会「いばらきの文化財一覧」",
+        "author": "茨城県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kyoiku.pref.ibaraki.jp/art-and-culture/ibaraki-bunkazai/list/?kubun=kubun_3_2"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-08-b89ad3aaf4",
+    "slug": "prefdes23-08-b89ad3aaf4",
+    "name": "大塚戸の綱火",
+    "reading": "大塚戸の綱火",
+    "summary": "茨城県常総市に伝わる「大塚戸の綱火」。茨城県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "08"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "茨城県教育委員会「いばらきの文化財一覧」",
+        "author": "茨城県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kyoiku.pref.ibaraki.jp/art-and-culture/ibaraki-bunkazai/list/?kubun=kubun_3_2"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-08-b5fbb2bde1",
+    "slug": "prefdes23-08-b5fbb2bde1",
+    "name": "利根地固め唄",
+    "reading": "利根地固め唄",
+    "summary": "茨城県北相馬郡利根町に伝わる「利根地固め唄」。茨城県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "08"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "茨城県教育委員会「いばらきの文化財一覧」",
+        "author": "茨城県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kyoiku.pref.ibaraki.jp/art-and-culture/ibaraki-bunkazai/list/?kubun=kubun_3_2"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-08-579edd14f1",
+    "slug": "prefdes23-08-579edd14f1",
+    "name": "上山川諏訪神社太々神楽",
+    "reading": "上山川諏訪神社太々神楽",
+    "summary": "茨城県結城市に伝わる「上山川諏訪神社太々神楽」。茨城県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "08"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "茨城県教育委員会「いばらきの文化財一覧」",
+        "author": "茨城県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kyoiku.pref.ibaraki.jp/art-and-culture/ibaraki-bunkazai/list/?kubun=kubun_3_2"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-08-4c904f20e8",
+    "slug": "prefdes23-08-4c904f20e8",
+    "name": "塚崎の獅子舞",
+    "reading": "つかざきのししまい",
+    "summary": "茨城県猿島郡境町に伝わる「塚崎の獅子舞」。茨城県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "08"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "茨城県教育委員会「いばらきの文化財一覧」",
+        "author": "茨城県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kyoiku.pref.ibaraki.jp/art-and-culture/ibaraki-bunkazai/list/?kubun=kubun_3_2"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-08-c0fed13125",
+    "slug": "prefdes23-08-c0fed13125",
+    "name": "猿島ばやし",
+    "reading": "さしまばやし",
+    "summary": "茨城県坂東市に伝わる「猿島ばやし」。茨城県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "08"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "茨城県教育委員会「いばらきの文化財一覧」",
+        "author": "茨城県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kyoiku.pref.ibaraki.jp/art-and-culture/ibaraki-bunkazai/list/?kubun=kubun_3_2"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-08-84d852aaf7",
+    "slug": "prefdes23-08-84d852aaf7",
+    "name": "排禍ばやし",
+    "reading": "はいかばやし",
+    "summary": "茨城県石岡市に伝わる「排禍ばやし」。茨城県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "08"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "茨城県教育委員会「いばらきの文化財一覧」",
+        "author": "茨城県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kyoiku.pref.ibaraki.jp/art-and-culture/ibaraki-bunkazai/list/?kubun=kubun_3_2"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-08-66132b2e0c",
+    "slug": "prefdes23-08-66132b2e0c",
+    "name": "西丸山祈祷ばやし",
+    "reading": "にしまるやまきとうばやし",
+    "summary": "茨城県つくばみらい市に伝わる「西丸山祈祷ばやし」。茨城県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "08"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "茨城県教育委員会「いばらきの文化財一覧」",
+        "author": "茨城県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kyoiku.pref.ibaraki.jp/art-and-culture/ibaraki-bunkazai/list/?kubun=kubun_3_2"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-08-9e1422010f",
+    "slug": "prefdes23-08-9e1422010f",
+    "name": "潮来ばやし",
+    "reading": "潮来ばやし",
+    "summary": "茨城県潮来市に伝わる「潮来ばやし」。茨城県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "08"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "茨城県教育委員会「いばらきの文化財一覧」",
+        "author": "茨城県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://kyoiku.pref.ibaraki.jp/art-and-culture/ibaraki-bunkazai/list/?kubun=kubun_3_2"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-09-2248cb7294",
+    "slug": "prefdes23-09-2248cb7294",
+    "name": "正浄寺の雅楽",
+    "reading": "しょうじょうじのががく",
+    "summary": "栃木県大田原市に伝わる「正浄寺の雅楽」。栃木県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "09"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "栃木県教育委員会「とちぎの文化財」",
+        "author": "栃木県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://bunkazai.pref.tochigi.lg.jp/download/"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-10-ee01a4459b",
+    "slug": "prefdes23-10-ee01a4459b",
+    "name": "春日神社太々神楽の蚕の舞",
+    "reading": "春日神社太々神楽の蚕の舞",
+    "summary": "群馬県前橋市に伝わる「春日神社太々神楽の蚕の舞」。群馬県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "10"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "群馬県「群馬の文化財」県指定文化財一覧",
+        "author": "群馬県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.gunma.jp/uploaded/attachment/677574.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-11-cd90e2fbbe",
+    "slug": "prefdes23-11-cd90e2fbbe",
+    "name": "石原の獅子舞",
+    "reading": "石原の獅子舞",
+    "summary": "埼玉県川越市に伝わる「石原の獅子舞」。埼玉県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "11"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "埼玉県教育委員会『埼玉県文化財目録』無形民俗文化財",
+        "author": "埼玉県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-11-17aacb2650",
+    "slug": "prefdes23-11-17aacb2650",
+    "name": "おひなげえ",
+    "reading": "おひなげえ",
+    "summary": "埼玉県小鹿野町に伝わる「おひなげえ」。埼玉県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "11"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "埼玉県教育委員会『埼玉県文化財目録』無形民俗文化財",
+        "author": "埼玉県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-11-583f7097a8",
+    "slug": "prefdes23-11-583f7097a8",
+    "name": "平方祗園祭のどろいんきょ行事",
+    "reading": "平方祗園祭のどろいんきょ行事",
+    "summary": "埼玉県上尾市に伝わる「平方祗園祭のどろいんきょ行事」。埼玉県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "11"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "埼玉県教育委員会『埼玉県文化財目録』無形民俗文化財",
+        "author": "埼玉県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-11-28066e70a7",
+    "slug": "prefdes23-11-28066e70a7",
+    "name": "秩父川瀬祭の川瀬と屋台の行事",
+    "reading": "秩父川瀬祭の川瀬と屋台の行事",
+    "summary": "埼玉県秩父市に伝わる「秩父川瀬祭の川瀬と屋台の行事」。埼玉県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "11"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "埼玉県教育委員会『埼玉県文化財目録』無形民俗文化財",
+        "author": "埼玉県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.saitama.lg.jp/documents/27121/17_r7mukeminzokubunkazai.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-12-33a59854ac",
+    "slug": "prefdes23-12-33a59854ac",
+    "name": "鹿野山のさんちょこ節",
+    "reading": "鹿野山のさんちょこ節",
+    "summary": "千葉県君津市に伝わる「鹿野山のさんちょこ節」。千葉県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "12"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "千葉県教育委員会「県指定無形民俗文化財」",
+        "author": "千葉県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.chiba.lg.jp/kyouiku/bunkazai/shitei/ken/m03-mumin.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-12-fab782b1d4",
+    "slug": "prefdes23-12-fab782b1d4",
+    "name": "木更津ばやし",
+    "reading": "木更津ばやし",
+    "summary": "千葉県木更津市に伝わる「木更津ばやし」。千葉県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "12"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "千葉県教育委員会「県指定無形民俗文化財」",
+        "author": "千葉県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.chiba.lg.jp/kyouiku/bunkazai/shitei/ken/m03-mumin.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-12-68fe49e364",
+    "slug": "prefdes23-12-68fe49e364",
+    "name": "九十九里大漁節",
+    "reading": "九十九里大漁節",
+    "summary": "千葉県九十九里町に伝わる「九十九里大漁節」。千葉県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "12"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "千葉県教育委員会「県指定無形民俗文化財」",
+        "author": "千葉県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.chiba.lg.jp/kyouiku/bunkazai/shitei/ken/m03-mumin.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-12-fc5741df64",
+    "slug": "prefdes23-12-fc5741df64",
+    "name": "東金ばやし",
+    "reading": "東金ばやし",
+    "summary": "千葉県東金市に伝わる「東金ばやし」。千葉県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "12"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "千葉県教育委員会「県指定無形民俗文化財」",
+        "author": "千葉県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.chiba.lg.jp/kyouiku/bunkazai/shitei/ken/m03-mumin.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-12-bd469c05e6",
+    "slug": "prefdes23-12-bd469c05e6",
+    "name": "おらんだ楽隊",
+    "reading": "おらんだ楽隊",
+    "summary": "千葉県香取市に伝わる「おらんだ楽隊」。千葉県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "12"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "千葉県教育委員会「県指定無形民俗文化財」",
+        "author": "千葉県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.chiba.lg.jp/kyouiku/bunkazai/shitei/ken/m03-mumin.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-12-92ffe01d8e",
+    "slug": "prefdes23-12-92ffe01d8e",
+    "name": "東浪見甚句",
+    "reading": "東浪見甚句",
+    "summary": "千葉県一宮町に伝わる「東浪見甚句」。千葉県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "12"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "千葉県教育委員会「県指定無形民俗文化財」",
+        "author": "千葉県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.chiba.lg.jp/kyouiku/bunkazai/shitei/ken/m03-mumin.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-12-413e2b755f",
+    "slug": "prefdes23-12-413e2b755f",
+    "name": "大塚ばやし",
+    "reading": "大塚ばやし",
+    "summary": "千葉県市原市に伝わる「大塚ばやし」。千葉県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "12"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "千葉県教育委員会「県指定無形民俗文化財」",
+        "author": "千葉県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.chiba.lg.jp/kyouiku/bunkazai/shitei/ken/m03-mumin.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-13-98727b4fd3",
+    "slug": "prefdes23-13-98727b4fd3",
+    "name": "木場の木遣",
+    "reading": "きばのきやり",
+    "summary": "東京都江東区に伝わる「木場の木遣」。東京都指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "13"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "東京都指定無形民俗文化財（公式・準公式ソース確認分）",
+        "author": "東京都教育委員会ほか",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/english/policy/cultural_properties/introduction/local/prefecture.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-13-8eea9cab9a",
+    "slug": "prefdes23-13-8eea9cab9a",
+    "name": "相模流里神楽",
+    "reading": "さがみりゅうさとかぐら",
+    "summary": "東京都板橋区に伝わる「相模流里神楽」。東京都指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "13"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "東京都指定無形民俗文化財（公式・準公式ソース確認分）",
+        "author": "東京都教育委員会ほか",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/english/policy/cultural_properties/introduction/local/prefecture.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-13-ed13747f79",
+    "slug": "prefdes23-13-ed13747f79",
+    "name": "武蔵御嶽神社太々神楽",
+    "reading": "むさしみたけじんじゃだいだいかぐら",
+    "summary": "東京都青梅市に伝わる「武蔵御嶽神社太々神楽」。東京都指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "13"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "東京都指定無形民俗文化財（公式・準公式ソース確認分）",
+        "author": "東京都教育委員会ほか",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/english/policy/cultural_properties/introduction/local/prefecture.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-13-81293be213",
+    "slug": "prefdes23-13-81293be213",
+    "name": "南多摩のメカイ製作技術",
+    "reading": "南多摩のメカイ製作技術",
+    "summary": "東京都八王子市・多摩市に伝わる「南多摩のメカイ製作技術」。東京都指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "13"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "東京都指定無形民俗文化財（公式・準公式ソース確認分）",
+        "author": "東京都教育委員会ほか",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/english/policy/cultural_properties/introduction/local/prefecture.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-13-11de00e615",
+    "slug": "prefdes23-13-11de00e615",
+    "name": "八丈島の民謡（ショメ節・太鼓節・春山節）",
+    "reading": "八丈島の民謡（ショメ節・太鼓節・春山節）",
+    "summary": "東京都八丈町に伝わる「八丈島の民謡（ショメ節・太鼓節・春山節）」。東京都指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "13"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "東京都指定無形民俗文化財（公式・準公式ソース確認分）",
+        "author": "東京都教育委員会ほか",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/english/policy/cultural_properties/introduction/local/prefecture.html"
+      },
+      {
+        "type": "classical_book",
+        "title": "日本名勝風俗大写真帖",
+        "author": "忠誠堂編輯部 編",
+        "publisherOrJournal": "忠誠堂（NDL Lab PDM）",
+        "yearOrEra": "1931年刊",
+        "url": "https://dl.ndl.go.jp/pid/1112143/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-13-308ca4003d",
+    "slug": "prefdes23-13-308ca4003d",
+    "name": "小笠原の民謡",
+    "reading": "小笠原の民謡",
+    "summary": "東京都小笠原村に伝わる「小笠原の民謡」。東京都指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "13"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "東京都指定無形民俗文化財（公式・準公式ソース確認分）",
+        "author": "東京都教育委員会ほか",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.bunka.go.jp/english/policy/cultural_properties/introduction/local/prefecture.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-14-a545d4e6be",
+    "slug": "prefdes23-14-a545d4e6be",
+    "name": "善部妙蓮寺の曲題目",
+    "reading": "善部妙蓮寺の曲題目",
+    "summary": "神奈川県横浜市に伝わる「善部妙蓮寺の曲題目」。神奈川県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "14"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "神奈川県「県指定等無形民俗文化財」",
+        "author": "神奈川県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "http://www.pref.kanagawa.jp/docs/ar3/ken_mukeiminzoku.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-14-7caa37e239",
+    "slug": "prefdes23-14-7caa37e239",
+    "name": "相模人形芝居［前鳥座・足柄座］",
+    "reading": "相模人形芝居［前鳥座・足柄座］",
+    "summary": "神奈川県平塚市・南足柄市に伝わる「相模人形芝居［前鳥座・足柄座］」。神奈川県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "14"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "神奈川県「県指定等無形民俗文化財」",
+        "author": "神奈川県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "http://www.pref.kanagawa.jp/docs/ar3/ken_mukeiminzoku.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes23-14-83c45c8cbb",
+    "slug": "prefdes23-14-83c45c8cbb",
+    "name": "鍛冶屋鹿島踊り",
+    "reading": "鍛冶屋鹿島踊り",
+    "summary": "神奈川県湯河原町に伝わる「鍛冶屋鹿島踊り」。神奈川県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "14"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "神奈川県「県指定等無形民俗文化財」",
+        "author": "神奈川県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "http://www.pref.kanagawa.jp/docs/ar3/ken_mukeiminzoku.html"
+      }
+    ]
   }
 ]
