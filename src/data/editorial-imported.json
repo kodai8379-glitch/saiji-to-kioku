@@ -467082,5 +467082,1930 @@
         "url": "http://ja.wikipedia.org/wiki/和歌山県指定文化財一覧"
       }
     ]
+  },
+  {
+    "id": "ed-prefdes26-33-9bc10dded6",
+    "slug": "prefdes26-33-9bc10dded6",
+    "name": "矢戸の蛇神楽",
+    "reading": "矢戸の蛇神楽",
+    "summary": "岡山県新見市哲多町矢戸に伝わる「矢戸の蛇神楽」。岡山県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "33"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県指定文化財一覧（その７）重要無形民俗文化財",
+        "author": "岡山県文化財課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.okayama.lg.jp/page/detail-50802.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-33-98821c3a49",
+    "slug": "prefdes26-33-98821c3a49",
+    "name": "太刀踊（御霊神社）",
+    "reading": "太刀踊（御霊神社）",
+    "summary": "岡山県瀬戸内市牛窓町牛窓綾浦に伝わる「太刀踊（御霊神社）」。岡山県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "33"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県指定文化財一覧（その７）重要無形民俗文化財",
+        "author": "岡山県文化財課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.okayama.lg.jp/page/detail-50802.html"
+      },
+      {
+        "type": "classical_book",
+        "title": "土佐民間年中行事に関する調査",
+        "author": "高知県女子師範学校郷土室 編",
+        "publisherOrJournal": "高知県女子師範学校（NDL Lab PDM）",
+        "yearOrEra": "1936年刊",
+        "url": "https://dl.ndl.go.jp/pid/1463247/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-33-6abfccfd69",
+    "slug": "prefdes26-33-6abfccfd69",
+    "name": "太刀踊（粟利郷天神社）",
+    "reading": "太刀踊（粟利郷天神社）",
+    "summary": "岡山県瀬戸内市牛窓町長浜に伝わる「太刀踊（粟利郷天神社）」。岡山県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "33"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "県指定文化財一覧（その７）重要無形民俗文化財",
+        "author": "岡山県文化財課",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.okayama.lg.jp/page/detail-50802.html"
+      },
+      {
+        "type": "classical_book",
+        "title": "土佐民間年中行事に関する調査",
+        "author": "高知県女子師範学校郷土室 編",
+        "publisherOrJournal": "高知県女子師範学校（NDL Lab PDM）",
+        "yearOrEra": "1936年刊",
+        "url": "https://dl.ndl.go.jp/pid/1463247/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-31-b3141958a1",
+    "slug": "prefdes26-31-b3141958a1",
+    "name": "越路雨乞踊",
+    "reading": "越路雨乞踊",
+    "summary": "鳥取県鳥取市（越路）に伝わる「越路雨乞踊」。鳥取県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "鳥取県指定文化財一覧（補助）／鳥取市公式一覧",
+        "author": "鳥取県教育委員会ほか",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E7%9C%8C%E6%8C%87%E5%AE%9A%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-31-63fcd7f143",
+    "slug": "prefdes26-31-63fcd7f143",
+    "name": "虫井神社の麒麟獅子舞",
+    "reading": "虫井神社の麒麟獅子舞",
+    "summary": "鳥取県智頭町（芦津）に伝わる「虫井神社の麒麟獅子舞」。鳥取県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "31"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "鳥取県指定文化財一覧（補助）／鳥取市公式一覧",
+        "author": "鳥取県教育委員会ほか",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E7%9C%8C%E6%8C%87%E5%AE%9A%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-34-d7ff4c6018",
+    "slug": "prefdes26-34-d7ff4c6018",
+    "name": "本郷神楽",
+    "reading": "ほんごうかぐら",
+    "summary": "広島県福山市本郷町に伝わる「本郷神楽」。広島県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "34"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形民俗文化財一覧",
+        "author": "広島県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-34-b141c32009",
+    "slug": "prefdes26-34-b141c32009",
+    "name": "原神楽",
+    "reading": "はらかぐら",
+    "summary": "広島県廿日市市原に伝わる「原神楽」。広島県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "34"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形民俗文化財一覧",
+        "author": "広島県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-34-294cebee32",
+    "slug": "prefdes26-34-294cebee32",
+    "name": "熊野地域の筆製作技術",
+    "reading": "くまのちいきのふでせいさくぎじゅつ",
+    "summary": "広島県安芸郡熊野町に伝わる「熊野地域の筆製作技術」。広島県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "34"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "無形民俗文化財一覧",
+        "author": "広島県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/621680.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-35-785ef83a61",
+    "slug": "prefdes26-35-785ef83a61",
+    "name": "岩戸神楽舞",
+    "reading": "岩戸神楽舞",
+    "summary": "山口県宇部市に伝わる「岩戸神楽舞」。山口県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "35"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "山口県文化財保存活用大綱 資料編 県指定等文化財一覧",
+        "author": "山口県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/86582.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-35-e64ec470af",
+    "slug": "prefdes26-35-e64ec470af",
+    "name": "花笠踊",
+    "reading": "花笠踊",
+    "summary": "山口県周南市に伝わる「花笠踊」。山口県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "35"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "山口県文化財保存活用大綱 資料編 県指定等文化財一覧",
+        "author": "山口県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/86582.pdf"
+      },
+      {
+        "type": "classical_book",
+        "title": "郷土民謡舞踊辞典",
+        "author": "小寺融吉 著",
+        "publisherOrJournal": "富山房（NDL Lab PDM）",
+        "yearOrEra": "1941年刊",
+        "url": "https://dl.ndl.go.jp/pid/1460789/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-37-85625de413",
+    "slug": "prefdes26-37-85625de413",
+    "name": "北条念仏踊",
+    "reading": "北条念仏踊",
+    "summary": "香川県坂出市大屋富町に伝わる「北条念仏踊」。香川県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "37"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国・県指定無形民俗文化財",
+        "author": "香川県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.kagawa.lg.jp/kenkyoui/shogaigakushu/bunkazai/culturalassets/culturalassets_11.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-37-f9725b5a9a",
+    "slug": "prefdes26-37-f9725b5a9a",
+    "name": "南川太鼓",
+    "reading": "南川太鼓",
+    "summary": "香川県さぬき市大川町南川に伝わる「南川太鼓」。香川県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "37"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国・県指定無形民俗文化財",
+        "author": "香川県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.kagawa.lg.jp/kenkyoui/shogaigakushu/bunkazai/culturalassets/culturalassets_11.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-37-14667f3b44",
+    "slug": "prefdes26-37-14667f3b44",
+    "name": "庵治締太鼓",
+    "reading": "庵治締太鼓",
+    "summary": "香川県高松市庵治町丸山に伝わる「庵治締太鼓」。香川県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "37"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "国・県指定無形民俗文化財",
+        "author": "香川県教育委員会",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.kagawa.lg.jp/kenkyoui/shogaigakushu/bunkazai/culturalassets/culturalassets_11.html"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-38-869851780b",
+    "slug": "prefdes26-38-869851780b",
+    "name": "一人角力",
+    "reading": "一人角力",
+    "summary": "愛媛県今治市大三島町宮浦に伝わる「一人角力」。愛媛県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県指定文化財一覧（補助）",
+        "author": "愛媛県教育委員会ほか",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://ja.wikipedia.org/wiki/%E6%84%9B%E5%AA%9B%E7%9C%8C%E6%8C%87%E5%AE%9A%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-38-2478172439",
+    "slug": "prefdes26-38-2478172439",
+    "name": "お簾踊り",
+    "reading": "お簾踊り",
+    "summary": "愛媛県西条市丹原町田滝に伝わる「お簾踊り」。愛媛県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県指定文化財一覧（補助）",
+        "author": "愛媛県教育委員会ほか",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://ja.wikipedia.org/wiki/%E6%84%9B%E5%AA%9B%E7%9C%8C%E6%8C%87%E5%AE%9A%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-38-78b700af9c",
+    "slug": "prefdes26-38-78b700af9c",
+    "name": "青島の盆踊り",
+    "reading": "青島の盆踊り",
+    "summary": "愛媛県大洲市長浜町青島に伝わる「青島の盆踊り」。愛媛県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県指定文化財一覧（補助）",
+        "author": "愛媛県教育委員会ほか",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://ja.wikipedia.org/wiki/%E6%84%9B%E5%AA%9B%E7%9C%8C%E6%8C%87%E5%AE%9A%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-38-ca09ef418a",
+    "slug": "prefdes26-38-ca09ef418a",
+    "name": "花踊り",
+    "reading": "花踊り",
+    "summary": "愛媛県宇和島市三間町曽根に伝わる「花踊り」。愛媛県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県指定文化財一覧（補助）",
+        "author": "愛媛県教育委員会ほか",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://ja.wikipedia.org/wiki/%E6%84%9B%E5%AA%9B%E7%9C%8C%E6%8C%87%E5%AE%9A%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7"
+      },
+      {
+        "type": "classical_book",
+        "title": "浅草女裏譚",
+        "author": "石角春之助 著",
+        "publisherOrJournal": "文人社出版部（NDL Lab PDM）",
+        "yearOrEra": "1930年刊",
+        "url": "https://dl.ndl.go.jp/pid/1459045/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-38-d218ab4aef",
+    "slug": "prefdes26-38-d218ab4aef",
+    "name": "清水の五つ鹿踊り",
+    "reading": "清水の五つ鹿踊り",
+    "summary": "愛媛県鬼北町清水に伝わる「清水の五つ鹿踊り」。愛媛県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県指定文化財一覧（補助）",
+        "author": "愛媛県教育委員会ほか",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://ja.wikipedia.org/wiki/%E6%84%9B%E5%AA%9B%E7%9C%8C%E6%8C%87%E5%AE%9A%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-38-a1d53c5a4c",
+    "slug": "prefdes26-38-a1d53c5a4c",
+    "name": "鐘踊り",
+    "reading": "鐘踊り",
+    "summary": "愛媛県四国中央市新宮町に伝わる「鐘踊り」。愛媛県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県指定文化財一覧（補助）",
+        "author": "愛媛県教育委員会ほか",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://ja.wikipedia.org/wiki/%E6%84%9B%E5%AA%9B%E7%9C%8C%E6%8C%87%E5%AE%9A%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7"
+      },
+      {
+        "type": "classical_book",
+        "title": "江戸時代創始期",
+        "author": "西村真次 著",
+        "publisherOrJournal": "早稲田大学出版部（NDL Lab PDM）",
+        "yearOrEra": "1922年刊",
+        "url": "https://dl.ndl.go.jp/pid/969929/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-38-5e0f7e3350",
+    "slug": "prefdes26-38-5e0f7e3350",
+    "name": "遊子谷の七鹿踊り",
+    "reading": "遊子谷の七鹿踊り",
+    "summary": "愛媛県西予市城川町遊子谷に伝わる「遊子谷の七鹿踊り」。愛媛県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "38"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "愛媛県指定文化財一覧（補助）",
+        "author": "愛媛県教育委員会ほか",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://ja.wikipedia.org/wiki/%E6%84%9B%E5%AA%9B%E7%9C%8C%E6%8C%87%E5%AE%9A%E6%96%87%E5%8C%96%E8%B2%A1%E4%B8%80%E8%A6%A7"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-39-d335feb4d6",
+    "slug": "prefdes26-39-d335feb4d6",
+    "name": "土佐の太刀踊（椎名太刀踊）",
+    "reading": "土佐の太刀踊（椎名太刀踊）",
+    "summary": "高知県室戸市室戸岬町椎名・椎名八王子宮に伝わる「土佐の太刀踊（椎名太刀踊）」。高知県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "高知県の無形民俗文化財一覧表",
+        "author": "高知県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.kochi.lg.jp/doc/2024090200209/file_contents/file_202492120316_1.pdf"
+      },
+      {
+        "type": "classical_book",
+        "title": "日本民謡辞典",
+        "author": "小寺融吉 著",
+        "publisherOrJournal": "壬生書院（NDL Lab PDM）",
+        "yearOrEra": "1935年刊",
+        "url": "https://dl.ndl.go.jp/pid/1466431/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-39-2a7be6d0ef",
+    "slug": "prefdes26-39-2a7be6d0ef",
+    "name": "土佐の獅子踊（中川内獅子舞）",
+    "reading": "土佐の獅子踊（中川内獅子舞）",
+    "summary": "高知県室戸市羽根町・羽根八幡宮に伝わる「土佐の獅子踊（中川内獅子舞）」。高知県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "高知県の無形民俗文化財一覧表",
+        "author": "高知県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.kochi.lg.jp/doc/2024090200209/file_contents/file_202492120316_1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-39-7aec257826",
+    "slug": "prefdes26-39-7aec257826",
+    "name": "土佐の獅子踊（加領郷獅子舞）",
+    "reading": "土佐の獅子踊（加領郷獅子舞）",
+    "summary": "高知県安芸郡奈半利町加領郷・信守神社に伝わる「土佐の獅子踊（加領郷獅子舞）」。高知県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "高知県の無形民俗文化財一覧表",
+        "author": "高知県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.kochi.lg.jp/doc/2024090200209/file_contents/file_202492120316_1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-39-2d558a31bc",
+    "slug": "prefdes26-39-2d558a31bc",
+    "name": "土佐の獅子踊（赤野獅子舞）",
+    "reading": "土佐の獅子踊（赤野獅子舞）",
+    "summary": "高知県安芸市赤野に伝わる「土佐の獅子踊（赤野獅子舞）」。高知県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "高知県の無形民俗文化財一覧表",
+        "author": "高知県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.kochi.lg.jp/doc/2024090200209/file_contents/file_202492120316_1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-39-98285a84e7",
+    "slug": "prefdes26-39-98285a84e7",
+    "name": "棒踊",
+    "reading": "棒踊",
+    "summary": "高知県香南市香我美町山北・浅上王子宮に伝わる「棒踊」。高知県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "高知県の無形民俗文化財一覧表",
+        "author": "高知県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.kochi.lg.jp/doc/2024090200209/file_contents/file_202492120316_1.pdf"
+      },
+      {
+        "type": "classical_book",
+        "title": "郷土舞踊と民謡",
+        "publisherOrJournal": "日本青年館（NDL Lab PDM）",
+        "yearOrEra": "1934年刊",
+        "url": "https://dl.ndl.go.jp/pid/1456729/1/1",
+        "isAutoCollected": true
+      },
+      {
+        "type": "academic_paper",
+        "title": "【研究ノート】宮崎県の棒踊りの特色について　―　調査報告①　―",
+        "publisherOrJournal": "宮崎県総合博物館研究紀要",
+        "yearOrEra": "2026年",
+        "url": "https://www.jstage.jst.go.jp/article/mpmnh/46/0/46_27/_article/-char/ja/",
+        "doi": "10.60322/mpmnh.46.0_27",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-39-30d26e7af5",
+    "slug": "prefdes26-39-30d26e7af5",
+    "name": "土佐の獅子踊（若一王子獅子舞）",
+    "reading": "土佐の獅子踊（若一王子獅子舞）",
+    "summary": "高知県香南市香我美町徳王子・若一王子宮に伝わる「土佐の獅子踊（若一王子獅子舞）」。高知県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "高知県の無形民俗文化財一覧表",
+        "author": "高知県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.kochi.lg.jp/doc/2024090200209/file_contents/file_202492120316_1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-39-786fcf88b3",
+    "slug": "prefdes26-39-786fcf88b3",
+    "name": "土佐の太刀踊（大利太刀踊）",
+    "reading": "土佐の太刀踊（大利太刀踊）",
+    "summary": "高知県高知市鏡大利・新宮神社に伝わる「土佐の太刀踊（大利太刀踊）」。高知県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "高知県の無形民俗文化財一覧表",
+        "author": "高知県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.kochi.lg.jp/doc/2024090200209/file_contents/file_202492120316_1.pdf"
+      },
+      {
+        "type": "classical_book",
+        "title": "日本民謡辞典",
+        "author": "小寺融吉 著",
+        "publisherOrJournal": "壬生書院（NDL Lab PDM）",
+        "yearOrEra": "1935年刊",
+        "url": "https://dl.ndl.go.jp/pid/1466431/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-39-ad86b6944d",
+    "slug": "prefdes26-39-ad86b6944d",
+    "name": "土佐の獅子踊（津賀之谷獅子舞）",
+    "reading": "土佐の獅子踊（津賀之谷獅子舞）",
+    "summary": "高知県吾川郡いの町津賀ノ谷に伝わる「土佐の獅子踊（津賀之谷獅子舞）」。高知県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "高知県の無形民俗文化財一覧表",
+        "author": "高知県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.kochi.lg.jp/doc/2024090200209/file_contents/file_202492120316_1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-39-526f66327d",
+    "slug": "prefdes26-39-526f66327d",
+    "name": "土佐の太刀踊（川又花取踊）",
+    "reading": "土佐の太刀踊（川又花取踊）",
+    "summary": "高知県吾川郡仁淀川町大植・八所神社に伝わる「土佐の太刀踊（川又花取踊）」。高知県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "高知県の無形民俗文化財一覧表",
+        "author": "高知県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.kochi.lg.jp/doc/2024090200209/file_contents/file_202492120316_1.pdf"
+      },
+      {
+        "type": "classical_book",
+        "title": "日本民謡辞典",
+        "author": "小寺融吉 著",
+        "publisherOrJournal": "壬生書院（NDL Lab PDM）",
+        "yearOrEra": "1935年刊",
+        "url": "https://dl.ndl.go.jp/pid/1466431/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-39-28b2cd65cc",
+    "slug": "prefdes26-39-28b2cd65cc",
+    "name": "土佐の太刀踊（花採太刀踊）",
+    "reading": "土佐の太刀踊（花採太刀踊）",
+    "summary": "高知県高岡郡日高村沖名・城八幡宮に伝わる「土佐の太刀踊（花採太刀踊）」。高知県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "高知県の無形民俗文化財一覧表",
+        "author": "高知県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.kochi.lg.jp/doc/2024090200209/file_contents/file_202492120316_1.pdf"
+      },
+      {
+        "type": "classical_book",
+        "title": "日本民謡辞典",
+        "author": "小寺融吉 著",
+        "publisherOrJournal": "壬生書院（NDL Lab PDM）",
+        "yearOrEra": "1935年刊",
+        "url": "https://dl.ndl.go.jp/pid/1466431/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-39-acfe05904e",
+    "slug": "prefdes26-39-acfe05904e",
+    "name": "瑞応の盆踊",
+    "reading": "瑞応の盆踊",
+    "summary": "高知県高岡郡佐川町瑞応・瑞応寺に伝わる「瑞応の盆踊」。高知県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "高知県の無形民俗文化財一覧表",
+        "author": "高知県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.kochi.lg.jp/doc/2024090200209/file_contents/file_202492120316_1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-39-7a0feb7970",
+    "slug": "prefdes26-39-7a0feb7970",
+    "name": "土佐の太刀踊（佐川町太刀踊）",
+    "reading": "土佐の太刀踊（佐川町太刀踊）",
+    "summary": "高知県高岡郡佐川町四ツ白・仁井田神社に伝わる「土佐の太刀踊（佐川町太刀踊）」。高知県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "高知県の無形民俗文化財一覧表",
+        "author": "高知県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.kochi.lg.jp/doc/2024090200209/file_contents/file_202492120316_1.pdf"
+      },
+      {
+        "type": "classical_book",
+        "title": "日本民謡辞典",
+        "author": "小寺融吉 著",
+        "publisherOrJournal": "壬生書院（NDL Lab PDM）",
+        "yearOrEra": "1935年刊",
+        "url": "https://dl.ndl.go.jp/pid/1466431/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-39-db47f38302",
+    "slug": "prefdes26-39-db47f38302",
+    "name": "土佐の太刀踊（蓮池太刀踊）",
+    "reading": "土佐の太刀踊（蓮池太刀踊）",
+    "summary": "高知県土佐市蓮池・西宮八幡宮に伝わる「土佐の太刀踊（蓮池太刀踊）」。高知県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "高知県の無形民俗文化財一覧表",
+        "author": "高知県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.kochi.lg.jp/doc/2024090200209/file_contents/file_202492120316_1.pdf"
+      },
+      {
+        "type": "classical_book",
+        "title": "日本民謡辞典",
+        "author": "小寺融吉 著",
+        "publisherOrJournal": "壬生書院（NDL Lab PDM）",
+        "yearOrEra": "1935年刊",
+        "url": "https://dl.ndl.go.jp/pid/1466431/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-39-85e1fc013e",
+    "slug": "prefdes26-39-85e1fc013e",
+    "name": "土佐の太刀踊（多ノ郷の太刀踊）",
+    "reading": "土佐の太刀踊（多ノ郷の太刀踊）",
+    "summary": "高知県須崎市多ノ郷・賀茂神社に伝わる「土佐の太刀踊（多ノ郷の太刀踊）」。高知県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "高知県の無形民俗文化財一覧表",
+        "author": "高知県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.kochi.lg.jp/doc/2024090200209/file_contents/file_202492120316_1.pdf"
+      },
+      {
+        "type": "classical_book",
+        "title": "日本民謡辞典",
+        "author": "小寺融吉 著",
+        "publisherOrJournal": "壬生書院（NDL Lab PDM）",
+        "yearOrEra": "1935年刊",
+        "url": "https://dl.ndl.go.jp/pid/1466431/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-39-b6fee2064d",
+    "slug": "prefdes26-39-b6fee2064d",
+    "name": "土佐の太刀踊（大谷花取踊）",
+    "reading": "土佐の太刀踊（大谷花取踊）",
+    "summary": "高知県須崎市大谷・須賀神社に伝わる「土佐の太刀踊（大谷花取踊）」。高知県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "高知県の無形民俗文化財一覧表",
+        "author": "高知県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.kochi.lg.jp/doc/2024090200209/file_contents/file_202492120316_1.pdf"
+      },
+      {
+        "type": "classical_book",
+        "title": "日本民謡辞典",
+        "author": "小寺融吉 著",
+        "publisherOrJournal": "壬生書院（NDL Lab PDM）",
+        "yearOrEra": "1935年刊",
+        "url": "https://dl.ndl.go.jp/pid/1466431/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-39-b6c48a5cf0",
+    "slug": "prefdes26-39-b6c48a5cf0",
+    "name": "野見のしおばかり",
+    "reading": "野見のしおばかり",
+    "summary": "高知県須崎市野見に伝わる「野見のしおばかり」。高知県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "高知県の無形民俗文化財一覧表",
+        "author": "高知県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.kochi.lg.jp/doc/2024090200209/file_contents/file_202492120316_1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-39-41dc593115",
+    "slug": "prefdes26-39-41dc593115",
+    "name": "土佐の太刀踊（葉山村花取踊）",
+    "reading": "土佐の太刀踊（葉山村花取踊）",
+    "summary": "高知県高岡郡津野町葉山地区に伝わる「土佐の太刀踊（葉山村花取踊）」。高知県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "高知県の無形民俗文化財一覧表",
+        "author": "高知県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.kochi.lg.jp/doc/2024090200209/file_contents/file_202492120316_1.pdf"
+      },
+      {
+        "type": "classical_book",
+        "title": "日本民謡辞典",
+        "author": "小寺融吉 著",
+        "publisherOrJournal": "壬生書院（NDL Lab PDM）",
+        "yearOrEra": "1935年刊",
+        "url": "https://dl.ndl.go.jp/pid/1466431/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-39-e2440337b2",
+    "slug": "prefdes26-39-e2440337b2",
+    "name": "土佐の太刀踊（川奥ノ花取踊）",
+    "reading": "土佐の太刀踊（川奥ノ花取踊）",
+    "summary": "高知県高岡郡四万十町米奥・白河神社に伝わる「土佐の太刀踊（川奥ノ花取踊）」。高知県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "高知県の無形民俗文化財一覧表",
+        "author": "高知県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.kochi.lg.jp/doc/2024090200209/file_contents/file_202492120316_1.pdf"
+      },
+      {
+        "type": "classical_book",
+        "title": "日本民謡辞典",
+        "author": "小寺融吉 著",
+        "publisherOrJournal": "壬生書院（NDL Lab PDM）",
+        "yearOrEra": "1935年刊",
+        "url": "https://dl.ndl.go.jp/pid/1466431/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-39-386ffa3fdb",
+    "slug": "prefdes26-39-386ffa3fdb",
+    "name": "土佐の太刀踊（磯ノ川太刀踊）",
+    "reading": "土佐の太刀踊（磯ノ川太刀踊）",
+    "summary": "高知県四万十市磯ノ川・天満宮に伝わる「土佐の太刀踊（磯ノ川太刀踊）」。高知県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "高知県の無形民俗文化財一覧表",
+        "author": "高知県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.kochi.lg.jp/doc/2024090200209/file_contents/file_202492120316_1.pdf"
+      },
+      {
+        "type": "classical_book",
+        "title": "日本民謡辞典",
+        "author": "小寺融吉 著",
+        "publisherOrJournal": "壬生書院（NDL Lab PDM）",
+        "yearOrEra": "1935年刊",
+        "url": "https://dl.ndl.go.jp/pid/1466431/1/1",
+        "isAutoCollected": true
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-39-e63b6be126",
+    "slug": "prefdes26-39-e63b6be126",
+    "name": "土佐の獅子踊（竜ケ迫唐獅子おどり）",
+    "reading": "土佐の獅子踊（竜ケ迫唐獅子おどり）",
+    "summary": "高知県幡多郡大月町竜ケ迫に伝わる「土佐の獅子踊（竜ケ迫唐獅子おどり）」。高知県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "高知県の無形民俗文化財一覧表",
+        "author": "高知県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.kochi.lg.jp/doc/2024090200209/file_contents/file_202492120316_1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-39-744b9d31db",
+    "slug": "prefdes26-39-744b9d31db",
+    "name": "越智面二十日念仏",
+    "reading": "越智面二十日念仏",
+    "summary": "高知県高岡郡梼原町に伝わる「越智面二十日念仏」。高知県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "faith",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "高知県の無形民俗文化財一覧表",
+        "author": "高知県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.kochi.lg.jp/doc/2024090200209/file_contents/file_202492120316_1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ed-prefdes26-39-702b9c0fe2",
+    "slug": "prefdes26-39-702b9c0fe2",
+    "name": "久保川お伊勢踊り",
+    "reading": "久保川お伊勢踊り",
+    "summary": "高知県高岡郡津野町に伝わる「久保川お伊勢踊り」。高知県指定無形民俗文化財に指定されている。",
+    "scope": "local",
+    "prefectures": [
+      "39"
+    ],
+    "category": "local_folk",
+    "originYear": 1700,
+    "originEra": "江戸時代",
+    "originType": "native",
+    "season": "all",
+    "typicalDate": "10月頃",
+    "months": [
+      10
+    ],
+    "wikipediaTitle": "",
+    "practiceScore": 45,
+    "awarenessScore": 50,
+    "generationalScore": 40,
+    "trend": "flat",
+    "howItWasDone": "地域の人々が集まり、芸能や行事を披露・継承してきた。",
+    "declineReasons": [
+      "depopulation_aging"
+    ],
+    "scoreRationale": "推定値。要現地確認。起源年は概算。",
+    "media": null,
+    "wikiPageviews": null,
+    "sources": [
+      {
+        "type": "published_book",
+        "title": "高知県の無形民俗文化財一覧表",
+        "author": "高知県",
+        "publisherOrJournal": "市販書籍・参考資料",
+        "yearOrEra": "2026",
+        "url": "https://www.pref.kochi.lg.jp/doc/2024090200209/file_contents/file_202492120316_1.pdf"
+      }
+    ]
   }
 ]
