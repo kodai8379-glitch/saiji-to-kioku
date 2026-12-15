@@ -39,6 +39,10 @@ import folkGlossaryEnrichmentRaw from '@/data/folk-glossary-enrichment.json';
 import folkZokushinEnrichmentRaw from '@/data/folk-zokushin-enrichment.json';
 import rekihakuGlossaryStatsRaw from '@/data/rekihaku-glossary-stats.json';
 import rekihakuZokushinStatsRaw from '@/data/rekihaku-zokushin-stats.json';
+import editorialMergeMapRaw from '@/data/editorial-merge-map.json';
+
+/** editorial slug -> featured slug (同一行事の表記ゆれ重複。editorial側を特集側へマージ) */
+export const EDITORIAL_MERGE_MAP = editorialMergeMapRaw as Record<string, string>;
 
 const FOLK_GLOSSARY_ENRICHMENT = folkGlossaryEnrichmentRaw as unknown as Record<
   string,
@@ -67,7 +71,7 @@ export const ALL_SEEDS: CustomSeed[] = [
   ...LOCAL_CUSTOMS_WEST,
 ];
 
-const FEATURED_ITEMS: CustomItem[] = ALL_SEEDS.map((seed) =>
+const FEATURED_BASE: CustomItem[] = ALL_SEEDS.map((seed) =>
   buildCustomItem(
     seed,
     ENRICHED_CACHE[seed.slug],
@@ -94,10 +98,58 @@ const NDL_PDM_BY_CORE_NAME = new Map(
   NDL_PDM_HARVESTED.map((p) => [normCoreName(p.name), p]),
 );
 
+const MERGED_DUPS_BY_FEATURED = new Map<string, EditorialImportedItem[]>();
+for (const [eSlug, fSlug] of Object.entries(EDITORIAL_MERGE_MAP)) {
+  const raw = EDITORIAL_IMPORTED.find((e) => e.slug === eSlug);
+  if (!raw) continue;
+  const list = MERGED_DUPS_BY_FEATURED.get(fSlug) ?? [];
+  list.push(raw);
+  MERGED_DUPS_BY_FEATURED.set(fSlug, list);
+}
+
+function mergeEditorialDuplicates(item: CustomItem): CustomItem {
+  const dups = MERGED_DUPS_BY_FEATURED.get(item.slug);
+  if (!dups || dups.length === 0) return item;
+  const sources = [...item.sources];
+  const urls = new Set(sources.map((s) => s.url).filter(Boolean));
+  const titles = new Set(sources.map((s) => s.title));
+  const addSrc = (s: SourceReference) => {
+    if ((s.url && urls.has(s.url)) || titles.has(s.title)) return;
+    sources.push(s);
+    if (s.url) urls.add(s.url);
+    titles.add(s.title);
+  };
+  const prefs = new Set(item.prefectures);
+  let howItWasDone = item.howItWasDone;
+  let rootsSummary = item.rootsSummary;
+  let important = item.isImportantIntangibleFolk;
+  for (const d of dups) {
+    d.sources.forEach(addSrc);
+    (NDL_LAB_CITATIONS[d.slug] ?? []).forEach(addSrc);
+    if (item.scope !== 'national') d.prefectures.forEach((p) => prefs.add(p));
+    if (!howItWasDone && d.howItWasDone) howItWasDone = d.howItWasDone;
+    if (d.summary && !rootsSummary.includes(d.summary)) {
+      rootsSummary = `${rootsSummary} ${d.summary}`;
+    }
+    if (IMPORTANT_FOLK_NAMES.has(normCoreName(d.name))) important = true;
+  }
+  return {
+    ...item,
+    sources,
+    prefectures: [...prefs],
+    howItWasDone,
+    rootsSummary,
+    isImportantIntangibleFolk: important,
+  };
+}
+
+const FEATURED_ITEMS: CustomItem[] = FEATURED_BASE.map(mergeEditorialDuplicates);
+
 const SEEN_SLUGS = new Set(FEATURED_ITEMS.map((i) => i.slug));
 const SEEN_CORE_NAMES = new Set(FEATURED_ITEMS.map((i) => normCoreName(i.name)));
 
 const EDITORIAL_ITEMS: CustomItem[] = EDITORIAL_IMPORTED.filter((i) => {
+  if (EDITORIAL_MERGE_MAP[i.slug]) return false;
   if (SEEN_SLUGS.has(i.slug)) return false;
   SEEN_SLUGS.add(i.slug);
   SEEN_CORE_NAMES.add(normCoreName(i.name));
@@ -161,13 +213,34 @@ function applyGeneratedImage(item: CustomItem): CustomItem {
   };
 }
 
+function collectNotes<T extends { ti?: number; id?: string }>(
+  map: Record<string, T[]>,
+  slug: string,
+): T[] | undefined {
+  const slugs = [
+    slug,
+    ...(MERGED_DUPS_BY_FEATURED.get(slug) ?? []).map((d) => d.slug),
+  ];
+  const out: T[] = [];
+  const seen = new Set<string>();
+  for (const s of slugs) {
+    for (const n of map[s] ?? []) {
+      const key = String(n.ti ?? n.id);
+      if (seen.has(key)) continue;
+      seen.add(key);
+      out.push(n);
+    }
+  }
+  return out.length > 0 ? out.slice(0, 8) : undefined;
+}
+
 function applyEnrichmentAndImage(item: CustomItem): CustomItem {
   const extraCitations =
     item.tier !== 'featured' && item.tier !== 'editorial'
       ? NDL_LAB_CITATIONS[item.slug]
       : undefined;
-  const folkNotes = FOLK_GLOSSARY_ENRICHMENT[item.slug];
-  const zokushinNotes = FOLK_ZOKUSHIN_ENRICHMENT[item.slug];
+  const folkNotes = collectNotes(FOLK_GLOSSARY_ENRICHMENT, item.slug);
+  const zokushinNotes = collectNotes(FOLK_ZOKUSHIN_ENRICHMENT, item.slug);
   let updated = item;
 
   if (extraCitations && extraCitations.length > 0) {

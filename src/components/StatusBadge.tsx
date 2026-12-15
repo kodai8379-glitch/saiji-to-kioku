@@ -22,10 +22,10 @@ export function EndangermentBadge({
     return (
       <span
         className="inline-flex items-center gap-1.5 border border-[#5A544B]/40 bg-[#EBE4D4]/65 px-2 py-0.5 text-[11px] font-semibold tracking-wide text-[#5A544B]"
-        title="地域の実施状況は未調査のため不明です（推定・非公式）"
+        title="地域の実施状況は未調査のため不明です"
       >
         <span className="font-mono text-[10px] font-bold">不明</span>
-        <span>実施状況不明（推定・非公式）</span>
+        <span>実施状況不明</span>
       </span>
     );
   }

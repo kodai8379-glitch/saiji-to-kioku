@@ -1,8 +1,24 @@
 import type { NextConfig } from 'next';
+import fs from 'node:fs';
+import path from 'node:path';
+
+const mergeMap = JSON.parse(
+  fs.readFileSync(
+    path.join(process.cwd(), 'src', 'data', 'editorial-merge-map.json'),
+    'utf8',
+  ),
+) as Record<string, string>;
 
 const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
+  },
+  async redirects() {
+    return Object.entries(mergeMap).map(([from, to]) => ({
+      source: `/customs/${from}`,
+      destination: `/customs/${to}`,
+      permanent: true,
+    }));
   },
   outputFileTracingExcludes: {
     '/*': [

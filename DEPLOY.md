@@ -36,7 +36,7 @@ git push -u origin main
 2. `https://<あなたのドメイン>/glossary` および `/zokushin`
    - 歴博『民俗語彙データベース』（**35,235語**）および『俗信データベース』（**48,005件**）が分類・編別・都道府県・50音・フリーワードで検索できること
 3. `https://<あなたのドメイン>/sources#policy`
-   - 出典カタログと「検証状況つきアーカイブ」の免責・推定（非公式）方針が表示されること
+   - 出典カタログと「検証状況つきアーカイブ」の免責方針が表示されること
 4. `https://<あなたのドメイン>/sitemap.xml` および `https://<あなたのドメイン>/robots.txt`
    - `sitemap.xml` に index 対象ページ（特集108件＋精査済みeditorial＋主要一覧ページ）のみが出力されること
    - `robots.txt` で `/customs/` がブロックされておらず、未精査・スタブページには HTML の `<meta name="robots" content="noindex, follow">` が出力されること

@@ -111,7 +111,7 @@ export default async function CustomOgImage({
               : `実施 ${item.metrics.practiceScore} ／ 認知 ${item.metrics.awarenessScore} ／ 出典 ${item.sources.length}件`}
           </span>
           <span style={{ display: 'flex', fontSize: 34, fontWeight: 700 }}>
-            {`推定 ${item.metrics.totalScore}点（非公式）`}
+            {`活力 ${item.metrics.totalScore}点`}
           </span>
         </div>
       </div>

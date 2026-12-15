@@ -659,7 +659,7 @@ export function DashboardClient({
                             <div className="font-editorial text-xl font-bold text-[#1C1A17]">
                               {item.metrics.totalScore}
                               <span className="ml-0.5 text-[10px] font-normal text-[#5A544B]">
-                                点（推定）
+                                点
                               </span>
                             </div>
                           </div>

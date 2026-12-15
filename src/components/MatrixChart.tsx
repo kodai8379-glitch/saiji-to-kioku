@@ -53,7 +53,7 @@ export function MatrixChart({ items }: { items: CustomSummary[] }) {
               歴史の深さ × 現在の活力マトリクス
             </h3>
             <p className="text-xs text-[#5A544B]">
-              現在 {items.length} 件を配置（点を選択すると右に詳細が表示されます／各指標は推定・非公式）
+              現在 {items.length} 件を配置（点を選択すると右に詳細が表示されます）
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-3 text-[11px] text-[#5A544B]">
@@ -199,7 +199,7 @@ export function MatrixChart({ items }: { items: CustomSummary[] }) {
 
             <div className="grid grid-cols-3 border border-[#D5CCB8] bg-[#F5F1E6] text-center divide-x divide-[#D5CCB8]">
               <div className="p-2.5">
-                <div className="text-[10px] text-[#5A544B]">活力（推定）</div>
+                <div className="text-[10px] text-[#5A544B]">活力</div>
                 <div className="font-editorial text-xl font-bold text-[#1C1A17]">
                   {hovered.metrics.totalScore}
                 </div>

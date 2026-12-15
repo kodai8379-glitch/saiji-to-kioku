@@ -114,7 +114,7 @@ export default async function CustomDetailPage({
       {/* Archive Verification Status Notice */}
       <div className="border border-[#D5CCB8] bg-[#F5F1E6]/80 px-4 py-2.5 text-[11px] leading-relaxed text-[#5A544B]">
         <strong className="text-[#1C1A17]">検証状況つきアーカイブについて：</strong>
-        本サイトは検証済みデータベースではなく、各収録項目の検証状況・完成度（特集／精査済み／未精査／スタブ）を明示した編纂中のアーカイブです。活力スコアおよび存続区分は運営による<strong className="text-[#1C1A17]">推定（非公式）</strong>であり、未精査・スタブ項目では地域の実施状況を「不明」としています。
+        本サイトは検証済みデータベースではなく、各収録項目の検証状況・完成度（特集／精査済み／未精査／スタブ）を明示した編纂中のアーカイブです。活力スコアおよび存続区分は運営の算出による参考指標であり、未精査・スタブ項目では地域の実施状況を「不明」としています。
       </div>
 
       {/* Monograph Hero */}
@@ -206,7 +206,7 @@ export default async function CustomDetailPage({
             <div className="border-t border-[#D5CCB8] pt-3">
               <ShareButtons
                 title={item.name.replace(/（.*?）/g, '')}
-                text={`${item.name}（推定スコア（非公式） ${item.metrics.totalScore}点）｜日本の風習アーカイブ「歳時と記憶」`}
+                text={`${item.name}（活力スコア ${item.metrics.totalScore}点）｜日本の風習アーカイブ「歳時と記憶」`}
               />
             </div>
           </div>
@@ -218,7 +218,7 @@ export default async function CustomDetailPage({
         <div className="paper-panel p-5 flex flex-col justify-between space-y-4">
           <div className="space-y-2">
             <div className="text-xs text-[#5A544B]">
-              総合活力スコア（{SCOPE_LABELS[item.scope]}基準・推定（非公式））
+              総合活力スコア（{SCOPE_LABELS[item.scope]}基準）
             </div>
             <div className="mt-1 flex items-baseline gap-2">
               <span className="font-editorial text-5xl font-bold text-[#1C1A17]">
@@ -227,9 +227,6 @@ export default async function CustomDetailPage({
               <span className="text-sm text-[#5A544B]">/ 100点</span>
             </div>
             <div className="flex flex-wrap gap-1.5">
-              <span className="inline-block border border-[#9E6A12]/40 bg-[#9E6A12]/10 px-2 py-0.5 text-[10px] font-semibold text-[#7D5209]">
-                推定（非公式）
-              </span>
               {item.practiceStatusUnknown && (
                 <span className="inline-block border border-[#5A544B]/40 bg-[#EBE4D4] px-2 py-0.5 text-[10px] font-semibold text-[#5A544B]">
                   実施状況：不明
@@ -268,7 +265,7 @@ export default async function CustomDetailPage({
                 </span>
                 <span className="font-bold text-[#1C1A17]">
                   {item.practiceStatusUnknown
-                    ? `不明（暫定推定 ${item.metrics.practiceScore} / 100）`
+                    ? `不明（参考値 ${item.metrics.practiceScore} / 100）`
                     : `${item.metrics.practiceScore} / 100`}
                 </span>
               </div>
