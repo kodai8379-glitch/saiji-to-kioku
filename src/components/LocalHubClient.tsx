@@ -1,21 +1,50 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { Search } from 'lucide-react';
 import type { CustomSummary, PrefectureInfo } from '@/types/custom';
 import { REGIONS } from '@/data/prefectures';
 import { JapanMap } from '@/components/JapanMap';
+import {
+  decodeCustomsIndex,
+  type CompactCustomsIndexPayload,
+} from '@/lib/customs-index-codec';
 
 export function LocalHubClient({
-  allCustoms,
+  initialCustoms,
+  prefectureCounts,
   prefectures,
 }: {
-  allCustoms: CustomSummary[];
+  initialCustoms: CustomSummary[];
+  prefectureCounts: Record<string, number>;
   prefectures: PrefectureInfo[];
 }) {
+  const [allCustoms, setAllCustoms] = useState<CustomSummary[]>(initialCustoms);
   const [selectedPrefCode, setSelectedPrefCode] = useState('05');
   const [search, setSearch] = useState('');
+
+  useEffect(() => {
+    let cancelled = false;
+    fetch('/data/customs-index.json')
+      .then((res) =>
+        res.ok
+          ? (res.json() as Promise<CompactCustomsIndexPayload | CustomSummary[]>)
+          : null,
+      )
+      .then((data) => {
+        if (!cancelled && data) {
+          const decoded = decodeCustomsIndex(data);
+          if (decoded.length > 0) setAllCustoms(decoded);
+        }
+      })
+      .catch(() => {
+        // Keep initialCustoms fallback
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const q = search.trim();
   const filteredPrefs = prefectures.filter(
@@ -38,6 +67,7 @@ export function LocalHubClient({
 
       <JapanMap
         allCustoms={allCustoms}
+        prefectureCounts={prefectureCounts}
         selectedPrefCode={selectedPrefCode}
         onSelectPref={setSelectedPrefCode}
       />
@@ -99,7 +129,7 @@ export function LocalHubClient({
                                 : 'border-[#275E43]/35 bg-[#275E43]/10 text-[#1F4D36]'
                             }`}
                           >
-                            {locals.length}件
+                            {prefectureCounts[pref.code] ?? locals.length}件
                           </span>
                         </div>
                         <p className="mt-1.5 line-clamp-2 text-xs text-[#5A544B]">

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { ALL_CUSTOMS } from '@/data';
+import { ALL_CUSTOMS, toCustomSummary } from '@/data';
 import { CalendarClient } from '@/components/CalendarClient';
 
 export const metadata: Metadata = {
@@ -9,5 +9,8 @@ export const metadata: Metadata = {
 };
 
 export default function CalendarPage() {
-  return <CalendarClient allCustoms={ALL_CUSTOMS} initialMonth={12} />;
+  const initialCustoms = ALL_CUSTOMS.filter((c) => c.tier === 'featured').map(
+    toCustomSummary,
+  );
+  return <CalendarClient initialCustoms={initialCustoms} initialMonth={12} />;
 }

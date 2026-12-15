@@ -53,7 +53,7 @@ const DECLINES: DeclineReason[] = [
 //  6:shortSummary, 7:scopeIdx, 8:prefIdxList(or codes), 9:catIdx, 10:originYear,
 //  11:eraIdx, 12:seasonIdx, 13:typicalDate, 14:declineMask, 15:sourceCount,
 //  16:imgIdx(-1 if null), 17:totalScore, 18:practiceScore, 19:awarenessScore,
-//  20:gap, 21:endangerIdx, 22:pv(0 if null)]
+//  20:gap, 21:endangerIdx, 22:pv(0 if null), 23:monthsMask]
 export type CompactCustomRow = [
   string,
   number,
@@ -69,6 +69,7 @@ export type CompactCustomRow = [
   number,
   number,
   string,
+  number,
   number,
   number,
   number,
@@ -128,6 +129,11 @@ export function encodeCustomsIndex(items: CustomSummary[]): CompactCustomsIndexP
       if (bit >= 0) declineMask |= 1 << bit;
     }
 
+    let monthsMask = 0;
+    for (const m of item.months) {
+      if (m >= 1 && m <= 12) monthsMask |= 1 << (m - 1);
+    }
+
     const shortSummary =
       item.summary.length > 56 ? `${item.summary.slice(0, 54)}…` : item.summary;
 
@@ -155,6 +161,7 @@ export function encodeCustomsIndex(items: CustomSummary[]): CompactCustomsIndexP
       item.metrics.awarenessPracticeGap,
       Math.max(0, ENDANGER.indexOf(item.metrics.endangerment)),
       item.metrics.wikiViews2025 ?? 0,
+      monthsMask,
     ];
   });
 
@@ -173,6 +180,11 @@ export function decodeCustomsIndex(
     for (let i = 0; i < DECLINES.length; i++) {
       if (declineMask & (1 << i)) declineReasons.push(DECLINES[i]);
     }
+    const monthsMask = r[23] ?? 0;
+    const months: number[] = [];
+    for (let m = 1; m <= 12; m++) {
+      if (monthsMask & (1 << (m - 1))) months.push(m);
+    }
     const imgUrl = r[16] >= 0 ? imgs[r[16]] : undefined;
     return {
       id: r[0],
@@ -190,6 +202,7 @@ export function decodeCustomsIndex(
       originEra: eras[r[11]] ?? '',
       season: SEASONS[r[12]] ?? 'all',
       typicalDate: r[13],
+      months,
       isImportantIntangibleFolk: Boolean(flags & 2),
       isUndocumentedOnWiki: Boolean(flags & 4),
       isCopyrightedSourceInterpreted: Boolean(flags & 8),

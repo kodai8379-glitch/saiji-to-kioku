@@ -353,6 +353,7 @@ export interface CustomSummary {
   originEra: string;
   season: Season;
   typicalDate: string;
+  months: number[];
   isImportantIntangibleFolk: boolean;
   isUndocumentedOnWiki?: boolean;
   isCopyrightedSourceInterpreted?: boolean;

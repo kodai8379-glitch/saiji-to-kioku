@@ -1,22 +1,49 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
-import type { CustomItem } from '@/types/custom';
+import type { CustomSummary } from '@/types/custom';
 import { LUNAR_MONTH_NAMES, SCOPE_LABELS } from '@/lib/labels';
 import { PREFECTURES, getPrefectureByCode } from '@/data/prefectures';
 import { EndangermentBadge } from '@/components/StatusBadge';
 import { CustomThumbnail } from '@/components/CustomThumbnail';
+import {
+  decodeCustomsIndex,
+  type CompactCustomsIndexPayload,
+} from '@/lib/customs-index-codec';
 
 export function CalendarClient({
-  allCustoms,
+  initialCustoms,
   initialMonth = 12,
 }: {
-  allCustoms: CustomItem[];
+  initialCustoms: CustomSummary[];
   initialMonth?: number;
 }) {
+  const [allCustoms, setAllCustoms] = useState<CustomSummary[]>(initialCustoms);
   const [month, setMonth] = useState(initialMonth);
   const [prefFilter, setPrefFilter] = useState<'ALL' | 'NATIONAL' | string>('ALL');
+
+  useEffect(() => {
+    let cancelled = false;
+    fetch('/data/customs-index.json')
+      .then((res) =>
+        res.ok
+          ? (res.json() as Promise<CompactCustomsIndexPayload | CustomSummary[]>)
+          : null,
+      )
+      .then((data) => {
+        if (!cancelled && data) {
+          const decoded = decodeCustomsIndex(data);
+          if (decoded.length > 0) setAllCustoms(decoded);
+        }
+      })
+      .catch(() => {
+        // Keep initialCustoms fallback
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const monthCustoms = useMemo(() => {
     return allCustoms
@@ -134,7 +161,10 @@ export function CalendarClient({
                 <div className="flex flex-1 flex-col justify-between p-4 space-y-2">
                   <div className="space-y-1">
                     <div className="flex items-center justify-between gap-2">
-                      <EndangermentBadge level={item.metrics.endangerment} />
+                      <EndangermentBadge
+                        level={item.metrics.endangerment}
+                        unknown={item.practiceStatusUnknown}
+                      />
                       <span className="font-editorial text-sm font-bold text-[#1C1A17]">
                         {item.metrics.totalScore}点
                       </span>
@@ -187,7 +217,10 @@ export function CalendarClient({
               <div className="flex flex-1 flex-col justify-between p-4 space-y-2">
                 <div className="space-y-1">
                   <div className="flex items-center justify-between gap-2">
-                    <EndangermentBadge level={item.metrics.endangerment} />
+                    <EndangermentBadge
+                      level={item.metrics.endangerment}
+                      unknown={item.practiceStatusUnknown}
+                    />
                     <span className="font-editorial text-sm font-bold text-[#1C1A17]">
                       {item.metrics.totalScore}点
                     </span>

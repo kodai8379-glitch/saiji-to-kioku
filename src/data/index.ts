@@ -226,6 +226,7 @@ export function toCustomSummary(item: CustomItem): CustomSummary {
     originEra: item.originEra,
     season: item.season,
     typicalDate: item.typicalDate,
+    months: item.months,
     isImportantIntangibleFolk: item.isImportantIntangibleFolk,
     isUndocumentedOnWiki: item.isUndocumentedOnWiki,
     isCopyrightedSourceInterpreted: item.isCopyrightedSourceInterpreted,

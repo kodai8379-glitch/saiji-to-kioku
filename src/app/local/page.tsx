@@ -1,4 +1,9 @@
-import { ALL_CUSTOMS, PREFECTURES, toCustomSummary } from '@/data';
+import {
+  ALL_CUSTOMS,
+  PREFECTURES,
+  getPrefectureCustomCounts,
+  toCustomSummary,
+} from '@/data';
 import { LocalHubClient } from '@/components/LocalHubClient';
 import type { Metadata } from 'next';
 
@@ -9,9 +14,13 @@ export const metadata: Metadata = {
 };
 
 export default function LocalPage() {
+  const initialCustoms = ALL_CUSTOMS.filter((c) => c.tier === 'featured').map(
+    toCustomSummary,
+  );
   return (
     <LocalHubClient
-      allCustoms={ALL_CUSTOMS.map(toCustomSummary)}
+      initialCustoms={initialCustoms}
+      prefectureCounts={getPrefectureCustomCounts()}
       prefectures={PREFECTURES}
     />
   );
