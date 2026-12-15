@@ -1,10 +1,2920 @@
 {
-  "choga": [
+  "toji-yuzuyu": [
     {
-      "id": "zoku-7231",
-      "headword": "チョウ ガ",
+      "id": "zoku-65",
+      "headword": "アヒル",
+      "place": "愛知県",
+      "meaning": "冬至にあひるの卵を食うと、中気にならぬ。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-1776",
+      "headword": "ウナギ カボチャ",
+      "place": "愛知県",
+      "meaning": "土用にはうなぎ、冬至にはかぼちやを食べると病気にならない。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-2294",
+      "headword": "ウマ",
+      "place": "長野県",
+      "meaning": "家畜 冬至から次の酉（とり）の日までに一〇日以上あれば次の年は凶作、馬主を売って殻を求めた。（中綱）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-3170",
+      "headword": "カニ",
+      "place": "岐阜県",
+      "meaning": "冬至の日にかわがにを食べると疝にならぬ。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-6719",
+      "headword": "スズメ",
+      "place": "愛知県",
+      "meaning": "冬至に寒雀を食うとちゅうきにかからない。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-14889",
+      "headword": "アズキ",
+      "place": "大阪府",
+      "meaning": "冬至の日粥に小豆を入れて食えば腹の病に罹らぬ。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-15025",
+      "headword": "アズキ カボチャ",
+      "place": "山形県",
+      "meaning": "冬至に小豆南瓜をたべると風邪をひかない。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-15026",
+      "headword": "アズキ カボチャ",
+      "place": "福島県",
+      "meaning": "冬至に、小豆南瓜を食べると中風にならない（会津高田町）。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "obon": [
+    {
+      "id": "zoku-78",
+      "headword": "アブラゼミ",
+      "place": "埼玉県",
+      "meaning": "お盆の頃のアブラゼミはぼんこ（寺に供えた米）を背負っているので捕るな。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-5930",
+      "headword": "サカナ",
+      "place": "長野県",
+      "meaning": "お盆に魚を食わなければ仏様に口を吸われる。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-6386",
+      "headword": "サメ",
+      "place": "愛知県",
+      "meaning": "お盆に泳ぐと盆鮫に食われる",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-6388",
+      "headword": "サメ",
+      "place": "愛知県",
+      "meaning": "お盆に泳ぐと盆鮫に食われる",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-7207",
+      "headword": "チョウ",
+      "place": "静岡県",
+      "meaning": "お盆ごろの蝶は死んだ人きたのである。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-7709",
+      "headword": "ドウブツ",
+      "place": "静岡県",
+      "meaning": "お盆には生きものを殺すな。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-8548",
+      "headword": "トンボ",
+      "place": "佐賀県",
+      "meaning": "お盆のとき出てくる赤蜻蛉は取ってはならない",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-8556",
+      "headword": "トンボ",
+      "place": "徳島県",
+      "meaning": "とんぼを殺すとお盆に「水くれ、水くれ」といってとんぼの幽霊が出てくる。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "higan": [
+    {
+      "id": "zoku-355",
+      "headword": "イカ",
+      "place": "長崎県",
+      "meaning": "イカ（烏賊）がついてきたと思うたら、秋彼岸になっている",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-2826",
+      "headword": "カエル",
+      "place": "岩手県",
+      "meaning": "ガマガエルが彼岸過ぎて夜に叫ぶときは、よなかがよくない（＝不作）（一戸町浪打）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-6044",
+      "headword": "サカナ",
+      "place": "岐阜県",
+      "meaning": "盆や彼岸に魚を捕ったり動物を殺生したりしてはいけない。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-6219",
+      "headword": "サカナ",
+      "place": "新潟県",
+      "meaning": "彼岸には魚を食べない、中日には食う（北新田）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-7440",
+      "headword": "ツバメ",
+      "place": "愛媛県",
+      "meaning": "ツバメが彼岸後に来れば凶作。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-7706",
+      "headword": "ドウブツ",
+      "place": "岐阜県",
+      "meaning": "盆・彼岸には生き物を殺してはいけない",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-10356",
+      "headword": "ネコ マムシ",
+      "place": "鹿児島県",
+      "meaning": "彼岸の中日にお寺にゆかないのは、ネコとマムシだけだ",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-11608",
+      "headword": "ヒバリ",
+      "place": "岩手県",
+      "meaning": "ヒバリが春彼岸前に出てくれば雨はれる。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "folk-1574361": [
+    {
+      "id": "zoku-384",
+      "headword": "イタチ",
+      "place": "岐阜県",
+      "meaning": "いたちが道切りしたらもどれ",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-409",
+      "headword": "イタチ",
+      "place": "愛媛県",
+      "meaning": "いたちの道切り（いたちが道を横切ると縁起が悪い）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-411",
+      "headword": "イタチ",
+      "place": "長野県",
+      "meaning": "動物が横切る（「イタチが道切りをするといえども我がゆく先はヒイラギの道」といって三歩さがって出かける）、旅立ち前の不吉なキザシ",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-416",
+      "headword": "イタチ",
+      "place": "奈良県",
+      "meaning": "イタチ左へ道切りすれば凶事あり。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-417",
+      "headword": "イタチ",
+      "place": "兵庫県",
+      "meaning": "鼬の道切りしたときは人に逢はれぬ。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-423",
+      "headword": "イタチ",
+      "place": "愛知県",
+      "meaning": "いたちが道切りをしたら戻れ。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-430",
+      "headword": "イタチ",
+      "place": "静岡県",
+      "meaning": "いたちが道切りをすると悪いことがある。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-454",
+      "headword": "イタチ",
+      "place": "滋賀県",
+      "meaning": "イタチの道切りケチが入る",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "jugoya": [
+    {
+      "id": "zoku-560",
+      "headword": "イナゴ",
+      "place": "群馬県",
+      "meaning": "十五夜のいなごを食べると産が軽い。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-1150",
+      "headword": "ウサギ",
+      "place": "和歌山県",
+      "meaning": "兎を飼って十五夜の月を見せると、逃げてしまう。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-16106",
+      "headword": "エダマメ",
+      "place": "秋田県",
+      "meaning": "十五夜に枝豆を食べると苦労しない（鹿）。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-19298",
+      "headword": "コムギ",
+      "place": "長野県",
+      "meaning": "八月十五夜の月が晴れれば翌年の小麦が豊作だ。『北安曇郡郷土誌稿』",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-19302",
+      "headword": "コムギ",
+      "place": "福岡県",
+      "meaning": "八月十五夜の月がよければ明年小麦豊作。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-19303",
+      "headword": "コムギ",
+      "place": "鹿児島県",
+      "meaning": "十五夜に晴れたら小麦は先に作ったのがよい（二十番）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-20279",
+      "headword": "ススキ ハギ サトイモ エダマメ ヤサイ",
+      "place": "長野県",
+      "meaning": "月見 お十五夜様といい、旧八月十五日に行う。ススキ（与川・三留野・妻籠では萩も）を飾り、里芋・枝豆・団子・御神酒などをお月様に供える。（与）（北）（三）（妻）（田）では、畑からとってきたままの野菜を箕に入れて、またはじかに屋根にあげる所がある。この日は、男はフンドシ又は手拭い、女は手すきに一杯分の野菜類を他人の畑から盗んでもかまわないといわれている。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-20479",
+      "headword": "ソマ",
+      "place": "鹿児島県",
+      "meaning": "十五夜に雨が降らなければその年はソマが豊作（増田郡原）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "tobunken9-24-165-2": [
+    {
+      "id": "zoku-628",
+      "headword": "イヌ",
+      "place": "三重県",
+      "meaning": "山の神の使者は、犬であり、口笛を用いて犬を呼ぶようなことはしてはならない。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-5884",
+      "headword": "サカナ",
+      "place": "三重県",
+      "meaning": "山の神に、魚や肉を食べると、怪我をする。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-5977",
+      "headword": "サカナ",
+      "place": "三重県",
+      "meaning": "山の神に肉や魚を食べるとケガをする。 文意不明",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-17351",
+      "headword": "キ",
+      "place": "三重県",
+      "meaning": "木を切っているときに山の神の木に切り当てると病気をする。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "folk-1552766": [
+    {
+      "id": "zoku-705",
+      "headword": "イヌ",
+      "place": "愛媛県",
+      "meaning": "疳の虫がおきた時は、その子の手の平に墨で犬、又は鬼と七回書いて呪文を唱え、天気の良い日に両手を太陽にかざしていると、その指の先から日髪の様な疳の虫が出てくる。それを取ると疳の虫が治る。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-14244",
+      "headword": "ムシ",
+      "place": "愛知県",
+      "meaning": "虫 子どもの疳の虫を焼いて食べさせる。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-2264",
+      "headword": "かんの虫",
+      "place": "徳島県",
+      "meaning": "疳の虫 手のひらに墨を塗り（♯と書いてもよい）、「アビラオンケンソワカ」を唱えると爪先から虫が出て行く。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-2288",
+      "headword": "かんの虫",
+      "place": "愛知県",
+      "meaning": "疳の虫の強い子は尾張富士に預り子をする（九之坪、沖村）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-2291",
+      "headword": "かんの虫",
+      "place": "山形県",
+      "meaning": "余り沢山御菓子を食べると疳の虫がおごって（はびこって）鼻の下が赤くなる。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-2294",
+      "headword": "かんの虫",
+      "place": "愛媛県",
+      "meaning": "赤ちゃんを湯に入れてその湯を松葉でかき混ぜると、その松葉に疳の虫が引っかかって疳の虫が直る。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-2310",
+      "headword": "かんの虫",
+      "place": "福岡県",
+      "meaning": "疳の虫―コウゾ・イチジク・櫟（くぬぎ）・柳の木などにつくクサギ虫の黒焼き、または赤蛙を焼いて食べる。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-2311",
+      "headword": "かんの虫",
+      "place": "福島県",
+      "meaning": "赤ん坊が障子を破る、その音を聞くとカゲ（疳の虫）がなおる。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "hatsuuma": [
+    {
+      "id": "zoku-764",
+      "headword": "イヌ",
+      "place": "秋田県",
+      "meaning": "初午前に犬の駈込は不吉（仙）。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-2117",
+      "headword": "ウマ",
+      "place": "岩手県",
+      "meaning": "初午の日に馬を町に入れると火事になる（藤沢町黄海）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-2120",
+      "headword": "ウマ",
+      "place": "岩手県",
+      "meaning": "初午の日に馬を出すと火事が出る（東山町松川）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-16764",
+      "headword": "カブ",
+      "place": "秋田県",
+      "meaning": "初午の日に蕪菁を食べると風邪を引かぬ（南）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-17724",
+      "headword": "キ",
+      "place": "岐阜県",
+      "meaning": "若木 正月四日に迎えた若木は初午だんごを作るときにたく、",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-494",
+      "headword": "足",
+      "place": "福島県",
+      "meaning": "元日や小正月の十四日、初午に炉に足を下して暖まるな（足を出すと、苗代を鳥や蛙に荒らされるという）。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-2146",
+      "headword": "髪",
+      "place": "福島県",
+      "meaning": "初午の日に髪を結い、少し切ってそれをウマに踏ませると、髪の毛が美しく伸びる。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-5335",
+      "headword": "白髪",
+      "place": "群馬県",
+      "meaning": "初午の晩に早寝をすると白髪が生える。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "folk-149659": [
+    {
+      "id": "zoku-777",
+      "headword": "イヌ",
+      "place": "秋田県",
+      "meaning": "八幡神社は犬が嫌いだ （沼館町）。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-2201",
+      "headword": "ウマ",
+      "place": "秋田県",
+      "meaning": "八幡神社の信仰者は白馬を飼わぬ（八澤木村）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-11491",
+      "headword": "ハト",
+      "place": "秋田県",
+      "meaning": "八幡神社を祭る部落では鳩に触れてはならぬ（十二所町）。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-20751",
+      "headword": "ダイズ",
+      "place": "長野県",
+      "meaning": "病気のとき、八幡神社へ行ってお百度を踏んだ。親戚の人なども神社へ行き大豆を百粒持って互いに向かい合い投げた。治ったときもお参りした。（上野）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-3252",
+      "headword": "子ども",
+      "place": "和歌山県",
+      "meaning": "子供の機嫌の悪い時は隅田八幡神社の近くの柴神様へ柴を一荷拵へて供へる",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-16555",
+      "headword": "病気",
+      "place": "鳥取県",
+      "meaning": "病気に罹ったら八幡神社の神主に拝んでもらった。（祈祷）（姫路、姉泊、船磯）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-17630",
+      "headword": "目",
+      "place": "福島県",
+      "meaning": "温泉八幡神社の神は片目である。それは八幡の神が驚きゴマで目を突いたからである。そのため湯本では鶏を飼わない。同じく野仲の温泉八幡神社でも昔、神が鶏の鳴き声がうるさいため追い立てたが、その際、ジシャガラの木で目を突いた。そこで野仲でも鶏を飼わない。また、大平と羽鳥の神は兄弟であったが、ある時、財産のことからケンカになり、大平の兄の神は松の木で目を射られ、羽鳥の弟の神はクズのツルで目をつぶした。そのため大平では松、羽鳥ではクズが禁忌になっている。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "setsubun": [
+    {
+      "id": "zoku-961",
+      "headword": "イワシ",
+      "place": "岐阜県",
+      "meaning": "耳だれ 節分の鰯の頭を覗かせる",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-964",
+      "headword": "イワシ",
+      "place": "山梨県",
+      "meaning": "節分の晩イワシの頭と尾を二股の枝に刺し、ひじろの火にあぶりながら、「雀の口焼けツウツウ」「セットウ（頬白）の口焼けツウツウ」「からすの口焼けツウツウ」ウンカン虫の口焼けツウツウ」と唱えて一回ごとに唾を吐きかけてから、これをヤッカガシと呼び、家の入り口に掲げて刺し、害鳥、害虫よけにする。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-965",
+      "headword": "イワシ",
+      "place": "三重県",
+      "meaning": "節分に鰯の頭を焼いて柊にさし大戸口にさしておくと虫除けになる（上出江）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-969",
+      "headword": "イワシ",
+      "place": "長野県",
+      "meaning": "節分 二月三日に、イワシを串にさして出入口・戸袋・柱などにさして疫病がはいって来ないようにする。さすイワシは、頭と尾（与）、丸ごと（北）、頭のみ（三）（妻）（蘭）（田）、細かく切る（与）（三）など様々である。またイワシにビンカの枝（与）（三）（妻）（蘭）、ガヤの枝（北）、ビンカ・アセボ・ガヤの枝（田）をそえてさす。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-980",
+      "headword": "イワシ",
+      "place": "愛知県",
+      "meaning": "節分のとき、焼いた鰯の頭を戸口にさしておくと、魔除けになる。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-993",
+      "headword": "イワシ",
+      "place": "広島県",
+      "meaning": "節分に鰯を食べると魔よけになる。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-1002",
+      "headword": "イワシ イチイ",
+      "place": "長野県",
+      "meaning": "厄病除け 節分の日にいわしの頭をいちいの枝に刺して焼き門口にさす。（下青木）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-1004",
+      "headword": "イワシ カヤ",
+      "place": "長野県",
+      "meaning": "厄病除け 節分の日にいわしの頭をガヤ（かや）の木に突き刺して門口につるす。（木沢）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "folk-34014": [
+    {
+      "id": "zoku-1010",
+      "headword": "イワシ ヒイラギ",
+      "place": "岡山県",
+      "meaning": "大晦日に、イワシを柊か竹串に刺し門口などに刺して厄神よけにする。（牛窓町）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-1011",
+      "headword": "イワシ ヒイラギ",
+      "place": "岡山県",
+      "meaning": "大晦日の日に、イワシの頭を柊の枝に刺して入口に立てておけば盗人が来ぬ。（久米町）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-8318",
+      "headword": "トリ",
+      "place": "和歌山県",
+      "meaning": "大晦日に鳥がとまった木には虫がある",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-10463",
+      "headword": "ネズミ",
       "place": "沖縄県",
-      "meaning": "夜蝶や蛾が屋内を飛び廻ると不吉 後生の人が其処に来て居る",
+      "meaning": "大晦日には天井上は御飯を置く 鼠に年をとらせるのである",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-11675",
+      "headword": "フクロウ",
+      "place": "和歌山県",
+      "meaning": "大晦日に風呂に入らねばフルツク（ふくろう）になる",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-11715",
+      "headword": "フクロウ",
+      "place": "三重県",
+      "meaning": "大晦日の夜に風呂に入らねば「フルツク」（フクロウ）になる",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-15363",
+      "headword": "イヌザンショウ",
+      "place": "岡山県",
+      "meaning": "大晦日のヤクサにはイヌザンショウの木は使わない。けがれ木だから。（新見市）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-17886",
+      "headword": "キク",
+      "place": "佐賀県",
+      "meaning": "大晦日の晩、菊の枯枝をたくと病気しない",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "koshogatsu-dondoyaki": [
+    {
+      "id": "zoku-1018",
+      "headword": "ウグイス",
+      "place": "新潟県",
+      "meaning": "小正月の団子 団子はツツコに入れておき、鶯の鳴く頃に食べる（梶金）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-3349",
+      "headword": "カモ イネ",
+      "place": "秋田県",
+      "meaning": "小正月の一五日の晩に囲炉裏に足を入れるとカモが苗代を荒す",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-14396",
+      "headword": "モグラ",
+      "place": "新潟県",
+      "meaning": "むぐらもち追い（小正月十五日）に横槌に縄をつけて家の囲いを引きずり回すとむぐらもちがこない むぐら＝もぐら",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-15079",
+      "headword": "アワ",
+      "place": "長野県",
+      "meaning": "厄病除け 小正月にシシボーの悪病を追い払う。そのときには「あわ（粟）の餅米の餅もほっぽいな 獅子やい やい」と歌いながら行う。（北福地）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-15431",
+      "headword": "イネ",
+      "place": "岩手県",
+      "meaning": "小正月に飾った団子に触ると稲作に風が当たる",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-16765",
+      "headword": "カブ",
+      "place": "秋田県",
+      "meaning": "小正月に味噌蕪食べると頭痛がしない（平）。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-17317",
+      "headword": "キ",
+      "place": "岩手県",
+      "meaning": "小正月十六日に木に霜花さくと豊年。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-18702",
+      "headword": "クルミ",
+      "place": "岩手県",
+      "meaning": "小正月の夜、クルミ（胡桃）を月順に一二個並べて焼けば、胡桃の燃えようで、その月々の天候がわかる",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "folk-930976": [
+    {
+      "id": "zoku-1215",
+      "headword": "ウシ",
+      "place": "新潟県",
+      "meaning": "忌中に、牛の角突きに参加してはならない（全域）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "tokan-ya": [
+    {
+      "id": "zoku-1493",
+      "headword": "ウシ",
+      "place": "岡山県",
+      "meaning": "旧正月十日夜牛がなくとひでりがする",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-15553",
+      "headword": "イネ",
+      "place": "長野県",
+      "meaning": "鎌上げには稲刈鎌を案山子と共に十日夜の時に田の神様に供える。稲刈穂は案山子と共に山へ行って、山の神様になる。（社）※鎌上げ・・・稲刈り終了時",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-20501",
+      "headword": "ダイコン",
+      "place": "長野県",
+      "meaning": "十日夜は大根の年取りだから大根引をするのは十日夜過ぎにするものだ。『北安曇郡郷土誌稿』",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-20639",
+      "headword": "ダイコン",
+      "place": "長野県",
+      "meaning": "十日夜は大根の年取りだから大根引きをするのは十日夜過ぎにするものだ。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "uzukiyoka-tentobana": [
+    {
+      "id": "zoku-1560",
+      "headword": "ウジ",
+      "place": "長野県",
+      "meaning": "四月八日に次の歌を書いて貼れば蛆が発生しない。「千早ぶる卯月八日は吉日よ。髪切り虫を成敗ぞする」（上）。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-1566",
+      "headword": "ウジ",
+      "place": "長野県",
+      "meaning": "四月八日に歌を書いて貼れば蛆が発生しない「千早振る卯月八日は吉日よ神酒虫を成敗ぞする」。「北安曇郡郷土誌稿」",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-12072",
+      "headword": "ヘビ",
+      "place": "愛知県",
+      "meaning": "長虫除けに、四月八日の潅仏会の日の甘茶で、「千早フル卯月八日ハ吉日ヨ神サゲ虫ヲセイバイゾスル」と書いて、戸口の柱の下の方に逆さまにはる",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-12213",
+      "headword": "ヘビ",
+      "place": "三重県",
+      "meaning": "卯月八日の甘茶を頂いてきて、残りを家の回りにまくと蛇がこない（色太）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-12547",
+      "headword": "ヘビ",
+      "place": "岐阜県",
+      "meaning": "卯月八日の甘茶にて墨を磨り、次の歌を書き、さかさまに貼り付けおけば、長蟲よけとなる。 千早ふる、卯月八日は吉日よ、神さけ蟲を、祭りこそすれ。立ち別れ、稲葉の山の、峯におふる、つまとしきかは、今かへりこん。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-13521",
+      "headword": "ヘビ ムカデ",
+      "place": "愛知県",
+      "meaning": "「千早ぶる卯月八日は吉日よ、神さげ虫をせいばいぞする」 蛇やムカデが家に入らないようにするまじないで、四月八日の灌仏会の日に、寺からもらった甘茶で墨をすり、この文句を紙に書く。そして、戸口に逆さにはっておくのである。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-14110",
+      "headword": "ムカデ",
+      "place": "岡山県",
+      "meaning": "卯月八日 四月八日に茶という字を書いて縁側の柱にさかさに貼っておくとムカデが入らないという。入り口の柱に貼るところもある。城ヶ畑では家の四隅の柱に貼る。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-14149",
+      "headword": "ムカデ",
+      "place": "愛知県",
+      "meaning": "四月八日の甘茶で墨をすり、「千早振る、卯月八日は吉日よ、神さげ虫を征伐ぞする」と書き、逆さに柱に張ると、百足がこない。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "doyo-no-ushi": [
+    {
+      "id": "zoku-1650",
+      "headword": "ウナギ",
+      "place": "愛知県",
+      "meaning": "土用の丑の日にウナギを食べると、眼に汗が入らない",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-1652",
+      "headword": "ウナギ",
+      "place": "富山県",
+      "meaning": "土用の丑の日にうなぎを食うと長生きする、夏やみしない、風をひかぬ",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-1655",
+      "headword": "ウナギ",
+      "place": "愛知県",
+      "meaning": "土用の丑の日にはうなぎを食べる。うなぎがなければ頭にうのつくものを食べる。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-1658",
+      "headword": "ウナギ",
+      "place": "宮崎県",
+      "meaning": "土用の丑の日に鰻を食べると一年中元気",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-1660",
+      "headword": "ウナギ",
+      "place": "石川県",
+      "meaning": "土用の丑の日に鰻を食べると、無病息災になる。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-1669",
+      "headword": "ウナギ",
+      "place": "岡山県",
+      "meaning": "土用の丑の日に鰻を食べると夏やみしない",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-1678",
+      "headword": "ウナギ",
+      "place": "岐阜県",
+      "meaning": "土用 土用の丑の日にウナギを食べるとよい（長生きする）（夏病みしない）（風を引かぬ）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-1687",
+      "headword": "ウナギ",
+      "place": "佐賀県",
+      "meaning": "土用の丑の日に鰻を食べると元気になる",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "hachijuhachiya": [
+    {
+      "id": "zoku-2532",
+      "headword": "カイコ コメ",
+      "place": "長野県",
+      "meaning": "作柄の豊兆占い 五月三日（八十八夜ごろ）、清水庵で蚕の当たりはずれを占う。紙に包んだ米を池に投げ、それが開くと当たりである。（中坪）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-15063",
+      "headword": "アワ",
+      "place": "岩手県",
+      "meaning": "八十八夜に粟まき。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-15572",
+      "headword": "イネ",
+      "place": "長野県",
+      "meaning": "水に漬ける日は諏訪祭の日とか大安の日の吉日を選び、種蒔きは八十八夜か大安の日の吉日を選ぶ（七貴）稲作の浸種・播種",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-16672",
+      "headword": "カキ（植物） スズメ アズキ",
+      "place": "三重県",
+      "meaning": "八十八夜の頃、柿の木に、雀が止まっても隠れる程葉が繁ったら夏小豆の種まき。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-25588",
+      "headword": "ユウガオ アサガオ",
+      "place": "鳥取県",
+      "meaning": "八十八夜に夕顔・朝顔の種子をまく。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-25701",
+      "headword": "ヨモギ",
+      "place": "岩手県",
+      "meaning": "八十八夜にヨモギモチを食べれば病気にかからない。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-6005",
+      "headword": "中風",
+      "place": "岩手県",
+      "meaning": "八十八夜に草餅を食べないと中風にかかる（和賀、稗貫）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-6065",
+      "headword": "中風",
+      "place": "福島県",
+      "meaning": "八十八夜に草団子を食べると、中風にならない",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "harikuyo": [
+    {
+      "id": "zoku-3686",
+      "headword": "カラス",
+      "place": "山梨県",
+      "meaning": "オコトガミの日の二月八日にオハギを作って、カラスにあげ、食べてくれると無実の難をのがれられる。松山には天保八年（一八三七）造立の御事神の石碑があり、二月八日に針供養をした。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-19071",
+      "headword": "手",
+      "place": "栃木県",
+      "meaning": "針供養の時お針をすると手がまがる",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-20257",
+      "headword": "けが",
+      "place": "福島県",
+      "meaning": "針供養の日に針を使うと怪我をする。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-21395",
+      "headword": "火傷",
+      "place": "福島県",
+      "meaning": "針供養に、井戸の水をおてんと様の昇らないうちに汲んで、炉の上に吊っておいて、次の年の針供養に飲むとやけどをしない。藁の筒に包んで吊しておく。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "jusanya": [
+    {
+      "id": "zoku-4082",
+      "headword": "カラス",
+      "place": "秋田県",
+      "meaning": "十三夜鴉が啼けば火事がある（南）。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-16105",
+      "headword": "エダマメ",
+      "place": "大分県",
+      "meaning": "二十三夜に供（そな）えた枝豆を食うと縁遠い（大分郡高田地方）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-19301",
+      "headword": "コムギ",
+      "place": "茨城県",
+      "meaning": "九月十三夜が見えないと小麦がはずれ。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-24527",
+      "headword": "マメ",
+      "place": "福岡県",
+      "meaning": "九月十三夜に限り他人の畦豆を盗んでもとがめぬ",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-122",
+      "headword": "痣 出産",
+      "place": "福島県",
+      "meaning": "庚申さま 二十三夜さまの夜は夫婦共寝をするな 双方は物忌みにかかわる信仰行事で、ことに庚申さまの夜は講宿に籠って遅くまで語り明かすのがならわしとなっている。それを冒して交われば痣のある子や手癖の悪い子が生まれるという。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-9998",
+      "headword": "虫歯",
+      "place": "福島県",
+      "meaning": "虫歯が痛むとき、稲荷様にある二十三夜様に、タバコを上げる。抜けた歯の上歯は縁の下、下歯は屋根に捨てる。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-16618",
+      "headword": "病気",
+      "place": "長野県",
+      "meaning": "二十三夜待ちをすると病気しない",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-17996",
+      "headword": "疱瘡・天然痘",
+      "place": "長野県",
+      "meaning": "ほうそう送り タワセバセの上に赤い御幣を立て、村の公民館の庭にある道祖神。二十三夜様へあげた。（日向小泉）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "maffzukan20-18-0144": [
+    {
+      "id": "zoku-4538",
+      "headword": "キツネ",
+      "place": "福井県",
+      "meaning": "アゲ（油揚げ）を持って夜道を歩くと、狐に追い回される。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "folk-179886": [
+    {
+      "id": "zoku-4782",
+      "headword": "キツネ",
+      "place": "岩手県",
+      "meaning": "荒巻の稲荷神社の前は、キツネがよく人を化かす場所である。夜歩いていると提灯の火が出てきて、それに近づこうと走っても距離は縮まらない。しかし、ゆっくり歩くと提灯はゆっくり進んでいく。昔はこのようにキツネに化かされた話をよく聞いた（重茂）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-2880",
+      "headword": "怪我",
+      "place": "福島県",
+      "meaning": "犬を飼わず、井戸を掘らない（慶徳町） 稲荷神社の神が犬に追われて井戸に入り、怪我をしたという伝承があることによる。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-18906",
+      "headword": "乳",
+      "place": "福島県",
+      "meaning": "余った乳については粗末に扱ってはならないと言われ、やたらに捨ててはならない。みみずに吸われると乳の出が細くなるというので、川に納めるか踏まれないようにと壁にひっかける。また稲荷神社にあげてから川へ納める。余り乳を他人にくれると、身体が弱くなるとも言われた（高子･西若林・所沢･上保原･大泉･大立目･富沢･猫川･中北）。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-20434",
+      "headword": "咳",
+      "place": "茨城県",
+      "meaning": "甲（かぶと）稲荷神社（三才町）のよだれかけを借りてかけると咳が止まる。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-22117",
+      "headword": "夜泣き",
+      "place": "茨城県",
+      "meaning": "子どもの夜泣きには、三才田んぼの中にある稲荷神社へ行って油揚げを上げる。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "folk-1827147": [
+    {
+      "id": "zoku-5748",
+      "headword": "コイ",
+      "place": "長野県",
+      "meaning": "こいの夢を見たときはえびす様が空腹である。えびす様を粗末にしているためだから供物をささげる。（中山）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-15361",
+      "headword": "イヌエンジュ",
+      "place": "高知県",
+      "meaning": "エンズ（イヌエンジュ）を焼くと、恵比須（えびす）さまがきらうという。（長岡郡大豊町）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-15557",
+      "headword": "イネ",
+      "place": "長野県",
+      "meaning": "御初穂とは、二百十日に主人がおいべすさまに供える。後で正月の時に、えびす棚に供えた他の物と一緒に焼く。（北城）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-20629",
+      "headword": "ダイコン",
+      "place": "愛知県",
+      "meaning": "十月二十日えびす講には、大根畑に入らない。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-3272",
+      "headword": "子ども",
+      "place": "群馬県",
+      "meaning": "えびす様のものを子供がたべるものではない。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-21986",
+      "headword": "骨ささり",
+      "place": "群馬県",
+      "meaning": "えびす講にあげた（懸け鮒）を焼いておいて、それでノドをこするとよい。（板倉町全域）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "koshin-machi": [
+    {
+      "id": "zoku-5902",
+      "headword": "サカナ",
+      "place": "愛知県",
+      "meaning": "庚申様の日に魚を食べると口がゆがむ。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-5949",
+      "headword": "サカナ",
+      "place": "新潟県",
+      "meaning": "お庚申の日は、魚を食べない。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-6032",
+      "headword": "サカナ",
+      "place": "愛知県",
+      "meaning": "庚申の日に魚を食うと口がゆがむ。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-6271",
+      "headword": "サカナ",
+      "place": "秋田県",
+      "meaning": "庚申の日に魚食ふと口曲る（山）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-6420",
+      "headword": "サル",
+      "place": "徳島県",
+      "meaning": "猿に似た小石を糸に吊るして庚申さまに奉納するとご利益がある。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-7640",
+      "headword": "ツバメ",
+      "place": "新潟県",
+      "meaning": "庚申の日に生まれた子どもは燕になる。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-8329",
+      "headword": "トリ",
+      "place": "和歌山県",
+      "meaning": "庚申月に鳥を殺すな。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-9075",
+      "headword": "ニワトリ",
+      "place": "高知県",
+      "meaning": "庚申月には鶏を売っても殺してもいかん。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "folk-40259": [
+    {
+      "id": "zoku-6493",
+      "headword": "サル",
+      "place": "愛媛県",
+      "meaning": "山師は仕事始めに「サル」ということばをいってはいけない。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-19368",
+      "headword": "サカキ",
+      "place": "和歌山県",
+      "meaning": "山仕事の仕事始めにサカキを切るときは東向いて切るな（午前中）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "tanabata": [
+    {
+      "id": "zoku-7005",
+      "headword": "タカ ナス",
+      "place": "香川県",
+      "meaning": "一富士、二鷹、三茄子の夢は縁起がよい（七夕のタンジャクに書いていた）。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-15460",
+      "headword": "イネ",
+      "place": "愛媛県",
+      "meaning": "七夕の日に稲で目をつくとめくらになる。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-15670",
+      "headword": "イモ",
+      "place": "岡山県",
+      "meaning": "七夕に芋の葉の露で短冊を書くと字が上手になる",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-15674",
+      "headword": "イモ",
+      "place": "宮城県",
+      "meaning": "七夕に芋の葉の朝露で墨をすると文字が上手になる。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-15685",
+      "headword": "イモ",
+      "place": "長野県",
+      "meaning": "（田）では六日の夜から仏壇の前に竹を飾り、祭壇を作ってウドン・寿司・餅・酒を供える。芋の葉の露で墨をすり短冊に歌を書く。またその露で髪をふくとケガレがとれるという。七夕",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-15697",
+      "headword": "イモ ムシ",
+      "place": "熊本県",
+      "meaning": "七夕芋は虫ゃいらん。 七夕に切った芋は虫がつかない（内谷・田口）。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-16000",
+      "headword": "ウリ",
+      "place": "高知県",
+      "meaning": "七夕の日に瓜を食べるものでない。（安芸郡東洋町名留川・幡多郡西土佐村）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-16005",
+      "headword": "ウリ",
+      "place": "埼玉県",
+      "meaning": "七夕（旧暦）には瓜畑に入ってはいけない",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "folk-1040095": [
+    {
+      "id": "zoku-7420",
+      "headword": "ツバメ",
+      "place": "島根県",
+      "meaning": "つばめは田の神を背負っ来る",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-13280",
+      "headword": "ヘビ イネ",
+      "place": "高知県",
+      "meaning": "田の神のおサバイさまを祭ると、ネズミトリ（蛇の一種）をおサバイさまのお使いといって殺すのを忌む。（南国市稲生）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-15509",
+      "headword": "イネ",
+      "place": "三重県",
+      "meaning": "田の神さんは女のよごれたものを嫌う。月の女が田の中を通ると稲が赤くなる。〔旧泊、新鹿、荒坂〕",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-15545",
+      "headword": "イネ",
+      "place": "長野県",
+      "meaning": "稲刈りが済んで新米を食べ、御馳走を作り神様に供え、二日経って川に流し田の神様に送る。（一般）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-19520",
+      "headword": "ササ",
+      "place": "長野県",
+      "meaning": "田にカリシキを入れるとき笹の葉を入れると田の神様のばちが当たる。（西借馬）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-24180",
+      "headword": "マツ",
+      "place": "長野県",
+      "meaning": "松を田の中へ入れると田の神様の罰があたる。『北安曇郡郷土誌稿』",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-24613",
+      "headword": "マメ",
+      "place": "愛知県",
+      "meaning": "夜の歯ぎしりは、熱田の神馬の食う豆を食べれば治る。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-1971",
+      "headword": "瘡 できもの・腫れもの",
+      "place": "福島県",
+      "meaning": "稲の苗を、田の神様にあげる。この苗を焼いて、子どもがクサのできたときつけると、なやまずになおる。（須萱）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "inoko": [
+    {
+      "id": "zoku-7732",
+      "headword": "ドウブツ",
+      "place": "滋賀県",
+      "meaning": "山の神の当番は、一一月最終の亥の子の日から、一月五日過ぎまで、四つ足動物の肉を食べてはいけない。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-10895",
+      "headword": "ハエ",
+      "place": "福岡県",
+      "meaning": "亥の子餅を食べると蝿がいなくなる。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-10896",
+      "headword": "ハエ",
+      "place": "福岡県",
+      "meaning": "亥の子餅ねぶらにゃハエは逃げん。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-14418",
+      "headword": "モグラ",
+      "place": "和歌山県",
+      "meaning": "亥の子を搗けば、おんごろもち（もぐら）がいなくなる。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-15399",
+      "headword": "イネ",
+      "place": "三重県",
+      "meaning": "亥の子を迎える時期には、「亥の荒れ」と呼ばれる強い風がしばしば吹き、せっかく実ってきた稲の実をこぼすことがあったといわれる。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-15446",
+      "headword": "イネ",
+      "place": "福岡県",
+      "meaning": "稲刈の時、三株残して亥の子の時刈取り、餅と一緒に引き臼の上にあげる。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-16439",
+      "headword": "カキ（植物）",
+      "place": "愛媛県",
+      "meaning": "亥の子吊り 亥の子つきの終わった「わら亥の子」を近くの柿の木などに吊るすと、毎年良く成るという。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-19636",
+      "headword": "サトイモ",
+      "place": "福井県",
+      "meaning": "亥の子に里芋をたべないとセンチ虫になる。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "nanakusa-gayu": [
+    {
+      "id": "zoku-8217",
+      "headword": "トリ",
+      "place": "愛知県",
+      "meaning": "唐土の鳥が日本の土地へ渡らぬさきに なずな七草あわせてホトホト（岡田・佐布里）（七草粥）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-13709",
+      "headword": "マムシ",
+      "place": "佐賀県",
+      "meaning": "七草粥の汁をつけると、ひら口に食われない。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-15525",
+      "headword": "イネ",
+      "place": "静岡県",
+      "meaning": "七草粥を口で吹いて食べてはいけない。稲が風で倒れるから。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-22342",
+      "headword": "アズキ イネ",
+      "place": "三重県",
+      "meaning": "七草粥や小豆粥を吹いて食べると田植えの時風が吹く",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-3136",
+      "headword": "丈夫・壮健・健康",
+      "place": "岩手県",
+      "meaning": "七草粥を食べると丈夫になる（胆沢、江刺、盛岡、岩手）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-8318",
+      "headword": "病気",
+      "place": "岩手県",
+      "meaning": "七草粥で祝えば病気にかからぬ。（江刺）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-8422",
+      "headword": "病気",
+      "place": "福島県",
+      "meaning": "一月七日の七草粥を食べると万病をまぬがれるといい、七種の草を入れた粥を食べるが、実際は七草の代用に野菜・青菜を入れて食べた。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-10632",
+      "headword": "下痢",
+      "place": "三重県",
+      "meaning": "一月七日に七草粥を食べると一年中どんな物を食べても腹下ししない。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "folk-16240": [
+    {
+      "id": "zoku-9139",
+      "headword": "ニワトリ",
+      "place": "愛知県",
+      "meaning": "半夏生の朝鶏が鳴くと縁起が悪い（火事になる）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-18061",
+      "headword": "キュウリ",
+      "place": "長崎県",
+      "meaning": "半夏生の日に胡瓜を食べると頭が禿げるといわれてきた。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-20499",
+      "headword": "ダイコン",
+      "place": "愛知県",
+      "meaning": "半夏生の日には大根畑に入るな",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-20658",
+      "headword": "ダイコン",
+      "place": "富山県",
+      "meaning": "半夏生の日に大根畑に入るな",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-22692",
+      "headword": "ニンジン",
+      "place": "秋田県",
+      "meaning": "半夏生の日に人参を蒔いてはいけない。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-22873",
+      "headword": "ネギ",
+      "place": "三重県",
+      "meaning": "半夏生に葱畑に入ると火事がある。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-22880",
+      "headword": "ネギ",
+      "place": "岐阜県",
+      "meaning": "根深（ネギ） 青ネギは夏至と半夏生の間は食うな",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-22881",
+      "headword": "ネギ",
+      "place": "長野県",
+      "meaning": "半夏生に葱畑へ入るものではない。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "oshichiya": [
+    {
+      "id": "zoku-10254",
+      "headword": "ネコ",
+      "place": "静岡県",
+      "meaning": "生まれた子どもの寝ている部屋には、お七夜までは猫を入れない。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-3449",
+      "headword": "子ども 髪",
+      "place": "長野県",
+      "meaning": "育児 丈夫に育つようオケシといってお七夜の日に頭のてっぺんの毛を丸く残し、他はそり落とした。（真田）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-19304",
+      "headword": "へその緒",
+      "place": "群馬県",
+      "meaning": "お七夜に、子供の頭の毛剃って、その毛と一緒に、ヘソノオをウジガミサマのうしろにいけておく。こうすると、その子が出世するという。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "hatsuka-shogatsu": [
+    {
+      "id": "zoku-11062",
+      "headword": "ハチ",
+      "place": "長崎県",
+      "meaning": "二十日正月に酒を飲まぬと蜂にさされる Ｓ．３２調査",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-20580",
+      "headword": "ダイコン",
+      "place": "長崎県",
+      "meaning": "二十日正月に大根畑に入ると神様のとがめがある Ｓ．３２調査",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-20672",
+      "headword": "頭痛",
+      "place": "栃木県",
+      "meaning": "二十日正月に摺鉢をかぶって灸をすると頭痛がしない",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-21052",
+      "headword": "病気",
+      "place": "群馬県",
+      "meaning": "二十日正月に草餅を食べると一年中のお灸の代りになり病気をしない。（川内南）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "kanbutsue-hanamatsuri": [
+    {
+      "id": "zoku-12087",
+      "headword": "ヘビ",
+      "place": "福岡県",
+      "meaning": "長虫（蛇）の出ないように灌仏会の日に甘茶で墨をすり、次のような文句を書きつけ人の出入口にさかさに貼る。「四月八日は吉日よ 神 長虫を征伐する。」",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-21428",
+      "headword": "ツツジ タケ",
+      "place": "京都府",
+      "meaning": "五月八日、花まつり、山から赤いつつじの花を取って来て竹ざおの先にくくりつけ庭に立てると火事にならないという。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-21429",
+      "headword": "ツツジ タケ",
+      "place": "京都府",
+      "meaning": "五月八日、花まつり、庭に赤いつつじの花を竹ざおの先にくくりつけてたてる。これを翌日早く片付けないと娘の縁がおくれたりイカズ（オールドミス）になる。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-10085",
+      "headword": "目 眼病",
+      "place": "愛知県",
+      "meaning": "灌仏会にうぶ湯（甘茶）で眼を洗うと眼を患わない（九之坪東西両家）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "folk-1411006": [
+    {
+      "id": "zoku-13688",
+      "headword": "マムシ",
+      "place": "岡山県",
+      "meaning": "クチハミ（まむし）がつぐんでいたら（ドクロを巻くこと）殺さず、つかまえて持ち帰り、オエボ様（七福神）に供えねばならぬ。つぐんでいる蛇は福の神だから。（同郡同町黒岩）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-24679",
+      "headword": "マメ",
+      "place": "石川県",
+      "meaning": "大歳の晩に黒豆を入れた茶を飲む時、湯飲みに豆が入ると「七つ入ったら七福神」といわれ、吉（海）。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-1847",
+      "headword": "男 女",
+      "place": "京都府",
+      "meaning": "男の大厄は四十二、大厄には前厄と後厄を伴う。前・後とも用心しなければならぬ。三十七から四十三までの七年間、毎年八幡の八幡宮（京都府綴喜郡八幡町）へ厄除け祈願に参拝し、毎年一つずつ七福神をいただいて来て神棚に安置し一生信心する。女の大厄は三十三だが、男程にはいわない。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "segaki": [
+    {
+      "id": "zoku-13730",
+      "headword": "マムシ",
+      "place": "静岡県",
+      "meaning": "八月十五日の施餓鬼の時ダンゴを食べるとマムシ除けになる",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-14354",
+      "headword": "ムシ",
+      "place": "福岡県",
+      "meaning": "施餓鬼の小旗を畑に立てると稲虫が発生せぬ。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-15613",
+      "headword": "イネ",
+      "place": "愛知県",
+      "meaning": "施餓鬼の旗を田の畦に挿しておけば、田に虫が発生しない。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-20665",
+      "headword": "ダイコン",
+      "place": "長野県",
+      "meaning": "施餓鬼を大根畠に立てれば虫がたからぬ。「北安曇郡郷土誌稿」",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-20693",
+      "headword": "ダイコン ムシ",
+      "place": "長野県",
+      "meaning": "施餓鬼の時使った色紙を畑に立てておけば虫が立たない 「北安曇郡郷土誌稿」",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-25343",
+      "headword": "ヤサイ ムシ",
+      "place": "愛知県",
+      "meaning": "施餓鬼の旗を野菜畑へ立てると害虫がつかぬ。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-25346",
+      "headword": "ヤサイ ムシ",
+      "place": "岐阜県",
+      "meaning": "施餓鬼の旗を野菜畑に立てると虫がつかぬ",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-10639",
+      "headword": "夏ばて",
+      "place": "岐阜県",
+      "meaning": "夏やせする者は施餓鬼に供養した飯を食うと治る。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "tango-no-sekku": [
+    {
+      "id": "zoku-13753",
+      "headword": "マムシ ショウブ",
+      "place": "埼玉県",
+      "meaning": "菖蒲湯に入るとマムシにくいつかれない．",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-14383",
+      "headword": "ムジナ ショウブ",
+      "place": "新潟県",
+      "meaning": "菖蒲湯に入らないとムジナになる",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-16562",
+      "headword": "カキ（植物）",
+      "place": "石川県",
+      "meaning": "旧暦端午の日に降雨あれば柿の実熟せず。（鳳至郡）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-19957",
+      "headword": "ショウブ",
+      "place": "愛知県",
+      "meaning": "菖蒲湯に入ると勝負事に勝つ",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-19961",
+      "headword": "ショウブ",
+      "place": "長野県",
+      "meaning": "端午の節句の時取った菖蒲は瘡や疔の薬になる。「北安曇郡郷土誌稿」",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-19965",
+      "headword": "ショウブ",
+      "place": "石川県",
+      "meaning": "端午の節句の前夜、菖蒲（しょうぶ）の葉を寝床の下に敷いて寝ると寄生虫が死ぬ。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-19971",
+      "headword": "ショウブ",
+      "place": "大阪府",
+      "meaning": "端午の節句に使用した菖蒲で鉢巻すると一年中頭痛がしない。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-19973",
+      "headword": "ショウブ",
+      "place": "京都府",
+      "meaning": "五月五日端午の節句 この日に頭に、しょうぶを挿しているとその年頭痛にならない。（戦前までは、女の人は髪に、男の人はハチマキにしょうぶをさして野良仕事をしているのをよく見かけたという）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "mushi-okuri": [
+    {
+      "id": "zoku-14278",
+      "headword": "ムシ",
+      "place": "鹿児島県",
+      "meaning": "虫追い 「ハエの木」といってハエの匂いのする木で体をはらば悪虫も何もくっつかないという（浦田）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-14359",
+      "headword": "ムシ",
+      "place": "岡山県",
+      "meaning": "虫送りとて鉦太鼓を敲き寺のお札を田に持ち行けば螟虫を駆除することが出来る。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-14585",
+      "headword": "ヨトウムシ",
+      "place": "鹿児島県",
+      "meaning": "虫追い 夜盗虫（から虫）を退治する時、鳴物いりの太鼓や石炭缶などを叩いて虫をはらったことがある。激しい音を出せば虫が縮むと考えていた（川迎）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-15640",
+      "headword": "イネ ムシ",
+      "place": "兵庫県",
+      "meaning": "稲の虫送りの歌 實盛さんの御上洛稲の虫御供（おども）せい。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "azuki-gayu": [
+    {
+      "id": "zoku-14423",
+      "headword": "モグラ アズキ",
+      "place": "長野県",
+      "meaning": "もぐらの害を防ぐには１月１５日の小豆粥を柳のけえ（粥）かき棒で、かき回したものを立てると防げる。またこの棒を畑に立てると防げる。この小豆粥の水を畑にまくと蛇よけになる。（会染）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-14424",
+      "headword": "モグラ アズキ アンズ",
+      "place": "長野県",
+      "meaning": "畑の中をもぐらもちが荒らさないように、１月１５日の朝小豆粥を煮て食べる。またからもも（杏）の木で作った太い箸を畑に立てる。朝早く隣家より先にすると効能がある。（神城）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-15048",
+      "headword": "アズキ ハチ",
+      "place": "群馬県",
+      "meaning": "一月十八日に十五日の小豆粥の残りを食べる。これを食べないと蜂にさされる。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-15052",
+      "headword": "アズキ ヘビ ムカデ ムシ",
+      "place": "山梨県",
+      "meaning": "どんどん焼きのあとの灰を持って来て、正月十五日の朝炊いた小豆粥の鍋を洗った水に混ぜて、家のまわりにまく。そのとき「蛇や百足はどーけどけ、俺ァ鍛冶屋の聟どんで、槍も刀も持ってるぞ、インメエさわれば切り殺す」と唱えると害虫よけになる（精進）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-18407",
+      "headword": "クダモノ アズキ",
+      "place": "石川県",
+      "meaning": "一月十五日小豆粥を果樹に注けば実ること多し。（石川郡）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-1359",
+      "headword": "疣",
+      "place": "和歌山県",
+      "meaning": "イボができたときには溝を渡らぬ範囲の三軒から小豆粒を貰って来て、それを入れた小豆粥を炊いて食べると治るといった（伏拝）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-2013",
+      "headword": "風邪",
+      "place": "福島県",
+      "meaning": "一月十五日には小豆粥を食べる。朝小豆粥に餅を入れて食べる。この小豆粥を食べると風邪をひかないという。十日小豆粥を正月様に供えて送るという。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-3399",
+      "headword": "子ども",
+      "place": "岩手県",
+      "meaning": "成道会に小豆粥を食べると丈夫になる（胆沢、盛岡）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "daishiko-shimotsukigayu": [
+    {
+      "id": "zoku-15081",
+      "headword": "アワ",
+      "place": "新潟県",
+      "meaning": "大師講にアワの刈り跡が雪で埋まると大雪、埋まらないと小雪。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-15082",
+      "headword": "アワ",
+      "place": "新潟県",
+      "meaning": "十一月二十三日に粟の刈りあとが雪で埋まると大雪になる。埋まらないと小雪。注 大師講と関係あり。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-16221",
+      "headword": "カキ（植物）",
+      "place": "長野県",
+      "meaning": "大師講の時の団子を柿の木にくしつて歩けば翌年柿がなる。 「北安曇郡郷土誌稿」",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "amagoi": [
+    {
+      "id": "zoku-15833",
+      "headword": "ウメ",
+      "place": "鹿児島県",
+      "meaning": "雨乞い 肢をたたいたりして神社で拝んだり、てるてるぼうずを梅の木に掛けたりする（原之里）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-24232",
+      "headword": "マツ",
+      "place": "鹿児島県",
+      "meaning": "雨乞い「うと木にかり松のしょしょうぶり（うたたね）、これこそ大事のひょう心」と叫んで歩いた（増田仲之町）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "folk-846505": [
+    {
+      "id": "zoku-16605",
+      "headword": "カキ（植物） アズキ ムシ",
+      "place": "広島県",
+      "meaning": "成り木責め 一月十五日に柿の実をよくならせるため、なたを持って二人組で「なるかならんか、ならねば切るぞ」「はいなりますなります」といって、小豆の入った粥を柿の木に食べさせていた。しかし、戦時中の食糧難でやめた。昭和十年ごろまで、柿の木の削り口へ餅粥を置いていた。年配者は「柿がよくなるためにくわさにゃならん」と言っていたが、青年学校高等科農科で、餅粥を置いたところに病害虫が集まり、まとめて駆除するため結果として実がよくなるのだと教わってからは、むやみに柿の木に餅粥を食わせるということを信じなくなった。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "folk-sw4-1778089": [
+    {
+      "id": "zoku-16713",
+      "headword": "カシ ダイズ アズキ ナス",
+      "place": "岐阜県",
+      "meaning": "いぼ・・・上尻毛のイボ神に詣る。正しくは八幡神社の境内の樫の幹に、イボのようにボツボツとした襞があり、木の葉にも斑点があることから、これはイボ神が身代わりになった為であると言う。大豆や小豆を供えて詣るが、帰り道では振向いてはいけないとされている。墨を塗った茄子でこすって、人の見ていない折に溝へ捨てる。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "folk-611741": [
+    {
+      "id": "zoku-16717",
+      "headword": "ガジュマル",
+      "place": "沖縄県",
+      "meaning": "ガジマルやアコウが年を経るとキジムナーが生ずると",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-16720",
+      "headword": "ガジュマル",
+      "place": "沖縄県",
+      "meaning": "カジマル等の古木にはキジムナーが棲む。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-17531",
+      "headword": "キ",
+      "place": "沖縄県",
+      "meaning": "古い鍋蓋は木に掛けて置かねばならぬ キジムナーが住む又はアカマターが住んだら此が化けて美男となり女を迷わす",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-18251",
+      "headword": "クサ",
+      "place": "沖縄県",
+      "meaning": "草の根本に白い泡があるのはキジムナーのつばである",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-8511",
+      "headword": "屁・おなら",
+      "place": "沖縄県",
+      "meaning": "キジムナーは人を背負っていく、放屁すると話してしまふ。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "junisama-yamanokami": [
+    {
+      "id": "zoku-17459",
+      "headword": "キ",
+      "place": "群馬県",
+      "meaning": "十二様の日に木を切るとけがをする。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-1249",
+      "headword": "疣",
+      "place": "群馬県",
+      "meaning": "いぼ えぼ 十二様の水たまりの水をつけ、ふりかえらずにかえる。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-1252",
+      "headword": "疣",
+      "place": "群馬県",
+      "meaning": "いぼ えぼ 十二様に「直つたら杉を十二本植える」といつておがむ。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "ndl-995359-40": [
+    {
+      "id": "zoku-17911",
+      "headword": "キノコ",
+      "place": "大分県",
+      "meaning": "伐り子をしていた人の話。天長節の日に馬代の大神宮の上にある堤の所までナバ（茸）をとりに行ったら、木を伐る音が続いて生気味が悪かった。セコの仕業であったろうという（門前）。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "nariki-zeme": [
+    {
+      "id": "zoku-18360",
+      "headword": "クダモノ",
+      "place": "岩手県",
+      "meaning": "正月十五日の晩、果樹をたたいて実がなることを誓わせれば、その年に実はなる。（成木責め）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "susuharai": [
+    {
+      "id": "zoku-18478",
+      "headword": "クリ",
+      "place": "長崎県",
+      "meaning": "栗 クリヘー箸と云って元日用の箸を作る。煤払いにも栗の枝を使う（参照 本書第三四 火と竃、竃神）。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "rokugatsu-tsuitachi-kogori": [
+    {
+      "id": "zoku-18768",
+      "headword": "クワ",
+      "place": "長野県",
+      "meaning": "六月朔日五月六日菖蒲の朝桑の木の下へ行くと衣をぬぐ。「北安曇郡郷土誌稿」",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-22246",
+      "headword": "ナス",
+      "place": "石川県",
+      "meaning": "陰暦六月朔日に茄子を植うる時は葬礼を行ふことあるべし。（鳳至郡）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "jizobon": [
+    {
+      "id": "zoku-19320",
+      "headword": "コメ ダイズ",
+      "place": "山口県",
+      "meaning": "七月二三日 地蔵盆、村で米を一合と大豆とを集めて、頭屋で大豆のはいった握飯をつくる。これを子供が午後三時頃もらいに行く。三個ずつくれる。子供のない家へは配ってくる。これをたべると病気にかからぬという。",
       "categories": [
         "動植物"
       ],
@@ -20,6 +2930,791 @@
       "meaning": "コンニャクの花が咲くと天災がある。",
       "categories": [
         "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "yashikigami": [
+    {
+      "id": "zoku-19367",
+      "headword": "サカキ",
+      "place": "和歌山県",
+      "meaning": "屋敷神には月二回榊を供える。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-21274",
+      "headword": "タモノキ ヘビ",
+      "place": "福井県",
+      "meaning": "屋敷神のダイジョゴさん（大将軍神）のご神木として、屋敷内に植えられたタモノキ（タブ）の枝を切るとよく祟る。木のうろと（洞）のなかに、巳さん（蛇）が住んでいるともいう。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-672",
+      "headword": "疣",
+      "place": "福島県",
+      "meaning": "青木の鍛冶屋の地蔵はイボ地蔵といわれている。大久保のウジガミ（屋敷神）の八幡様はイボの神様といわれている。境内の脇を流れる小川の石を拾いイボをなでるとイボが消えるという。消えると、お礼参りをしたが、その際、川の石を一つ拾って行き、先に借りた石と一緒にお返しをする。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-5565",
+      "headword": "性器",
+      "place": "福島県",
+      "meaning": "屋敷神の近くで小便をすると、チンチンが曲がる。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-16637",
+      "headword": "病気",
+      "place": "長野県",
+      "meaning": "病気のとき、屋敷神社に祈願する。治ったときの礼は、本人が祠にお参りし旗をあげる。（中郷）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-22071",
+      "headword": "夜泣き",
+      "place": "群馬県",
+      "meaning": "子供の夜泣きのときには、ウジガミサマ（屋敷神）へお百度まいりするとよいといった（米沢）。親が稲荷様（屋敷神）におまいりした。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "omiyamairi": [
+    {
+      "id": "zoku-19371",
+      "headword": "サカキ",
+      "place": "滋賀県",
+      "meaning": "生理中にもかかわらず宮参りをする者は、榊の葉あるいはマッチ（赤）を頭にさしてから、参る。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-3071",
+      "headword": "月経",
+      "place": "滋賀県",
+      "meaning": "生理中は、宮参りも神棚を参ることもしてはいけない。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-4886",
+      "headword": "出産 性別",
+      "place": "新潟県",
+      "meaning": "男が生まれたら産後五十日、女が生まれたら産後五十一日までお宮参りをしてはいけない。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-10758",
+      "headword": "額",
+      "place": "大阪府",
+      "meaning": "宮参りの時、男は大、女は小とひたひたに書く。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-13667",
+      "headword": "女",
+      "place": "岡山県",
+      "meaning": "元日の宮参りは女はしないもの。（笠岡市）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-15657",
+      "headword": "乳 出産",
+      "place": "和歌山県",
+      "meaning": "乳合せとて宮参り後女児は男児の家へ男児は女児の家へ乳を飲ませて貰ひに行く",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-18185",
+      "headword": "あざ",
+      "place": "茨城県",
+      "meaning": "家和楽では、お宮参りの時に、子供の痣を赤身地蔵にお参りしてうつして治すと言われている。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-19389",
+      "headword": "眉",
+      "place": "福島県",
+      "meaning": "昔は宮参りの時は眉を子に見せるなと言って母親は眉を落していた。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "hassaku": [
+    {
+      "id": "zoku-19622",
+      "headword": "サトイモ",
+      "place": "兵庫県",
+      "meaning": "八朔から里芋を掘って食べてよい。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-22799",
+      "headword": "ニンニク ニラ",
+      "place": "高知県",
+      "meaning": "八朔（はっさく）とニンニク 八朔に植えつけたニンニクを正月の食膳に載せると一年中病気せぬといい、この日の正午片足に草履、片足に下駄をはいて植えるとよいなどいったりする風がある。部落によっては、この日臭いもの（ニラ、ニンニクの類）を植え、三月の節句に食べると夏病みしないなどともいったりする。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "maffzukan20-40-0241": [
+    {
+      "id": "zoku-19803",
+      "headword": "シイタケ カキ（植物） タカナ",
+      "place": "福岡県",
+      "meaning": "産後には、椎茸、柿、高菜漬けを食べるな。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku-19804",
+      "headword": "シイタケ カキ（植物） タカナ",
+      "place": "福岡県",
+      "meaning": "産後にシイタケ（椎茸）、カキ（柿）、高菜漬けを食うな（猿喰・合馬・道原）",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "toshikoshi-soba": [
+    {
+      "id": "zoku-20428",
+      "headword": "ソバ",
+      "place": "三重県",
+      "meaning": "年越しそばを食べると小遣い銭に困らぬ",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-13241",
+      "headword": "寿命",
+      "place": "三重県",
+      "meaning": "年越そばを食べると長生きできる。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-13298",
+      "headword": "寿命",
+      "place": "岩手県",
+      "meaning": "年越そばを食うと長生きする（盛岡、胆沢）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "pub-sw1-137-31": [
+    {
+      "id": "zoku-20668",
+      "headword": "ダイコン ウシ",
+      "place": "鳥取県",
+      "meaning": "とんどさんの焼き大根を牛に食べさせるとよく太る。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-16813",
+      "headword": "病気",
+      "place": "鳥取県",
+      "meaning": "病を防ぐにはとんどさんの焼き灰で焼いた餅を食べる。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "folk-30240": [
+    {
+      "id": "zoku-20791",
+      "headword": "ダイダイ カキ（植物） ミカン",
+      "place": "徳島県",
+      "meaning": "歳徳神さんの橙を柿や密柑の木につけると其年はよく実る。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-14275",
+      "headword": "男",
+      "place": "愛知県",
+      "meaning": "歳徳神へ供えたものは男が食べるものだ。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-19573",
+      "headword": "指",
+      "place": "福島県",
+      "meaning": "田植えなどの時、手がはれないように指袋を作って、「どうか指をはらさねでくんちえ」といって、歳徳神様にあげて拝む。それは、正月の松を送る時一緒に送る。指袋のきれは、白でも縞でも何でもいいが、赤い裂（きれ）が一番いいのだそうだ（二井田・加丁）。 また指が脹れないように正月十四日の火にあたるといいともいう。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "folk-288086": [
+    {
+      "id": "zoku-24220",
+      "headword": "マツ",
+      "place": "群馬県",
+      "meaning": "一本松の枝が土につくとお化けが出る。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-14745",
+      "headword": "爪",
+      "place": "岐阜県",
+      "meaning": "夜爪を切るとお化けが来る。（以上、尾倉）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "tobunken13-40-32": [
+    {
+      "id": "zoku-24239",
+      "headword": "マツ",
+      "place": "福岡県",
+      "meaning": "鬼すべの板切れ、松の枝を頂いて門口に打ちつけると火災除けになる。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "tsujigiri-yakubarai": [
+    {
+      "id": "zoku-24816",
+      "headword": "ミカン",
+      "place": "群馬県",
+      "meaning": "ドンドンヤキのとき厄年の人が蜜柑をばらまき厄落としをする",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "folk-1938021": [
+    {
+      "id": "zoku_sb-48",
+      "headword": "あかぎれ",
+      "place": "福島県",
+      "meaning": "迎え火に夕方、庭先で麦藁を燃やし、祖先の霊を迎える。この火を飛び越えるとヒビやアカギレにならないといって、子どもたちは「アカギレ切れるな」といって飛び越える。迎え火は十五日まで続ける。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-20414",
+      "headword": "霜焼",
+      "place": "福島県",
+      "meaning": "しもやけには栗の木にいる黒いちゃっこい虫（アブラッコという）を付けたり、夏にとっておいたキュウリの水をつける。元旦の迎え火にあたるとしもやけにならないといわれる。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "folk-4436634": [
+    {
+      "id": "zoku_sb-981",
+      "headword": "疣",
+      "place": "長崎県",
+      "meaning": "イボ（疣）をおとす法 その箸を白紙に包んで精霊船に乗せて流すと、いつの間にかイボはとれている。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "folk-14162": [
+    {
+      "id": "zoku_sb-1048",
+      "headword": "疣",
+      "place": "島根県",
+      "meaning": "へしね（いぼ）は、川に流した盆踊りのきゅうりを二つに折って、折れ口でこするとなおる。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "folk-49361": [
+    {
+      "id": "zoku_sb-1624",
+      "headword": "打ち身",
+      "place": "福島県",
+      "meaning": "ちちんぷいぷい こがねさらさら いたいとこむかいのやまさ とんでいけよー。 （子どもがころんでいたくしたとき手でさすってはこのとなえごとをいって、最後にはとんでいった方に、さすっている手の指をさしのばす）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-1625",
+      "headword": "打ち身",
+      "place": "福島県",
+      "meaning": "子供がころんで痛くした時「ちちんぷいぷい 黄金さらさら いたいとこどこさかふっとんでいけー」という。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-2896",
+      "headword": "怪我",
+      "place": "福島県",
+      "meaning": "怪我をした時、そこをなぜて「ちちんぷいぷい、いたいのいたいの飛んで行け」という。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-19759",
+      "headword": "打ち身",
+      "place": "群馬県",
+      "meaning": "身体を痛くした時 「ちちんぷいぷい、いてえところは向う山へとんでいけ。」「ちんぷるかんぷるかわねこひょうたん、いてえとこは、向う山のこぶになれ」等と言って撫でてやり、ぷうと吹く。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-20319",
+      "headword": "瘤",
+      "place": "群馬県",
+      "meaning": "こぶができたとき、「ちちんぷいぷいカラスのこぶになれ」という",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "zenkon-yado": [
+    {
+      "id": "zoku_sb-3484",
+      "headword": "こども 病気",
+      "place": "愛媛県",
+      "meaning": "幼児の諸病をなおすまじない。 善根宿に泊っている四国遍路に頼み、わけを話してまじないをしてもらうとなおる。（正木）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "joya-no-kane": [
+    {
+      "id": "zoku_sb-5325",
+      "headword": "白髪",
+      "place": "群馬県",
+      "meaning": "除夜の鐘を聞かぬ前に寝た人は白髪が生える。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "hinamatsuri": [
+    {
+      "id": "zoku_sb-6113",
+      "headword": "中風",
+      "place": "岩手県",
+      "meaning": "ひな祭りに墓地で酒宴すれば中風にかからぬ（西磐井）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-6114",
+      "headword": "中風",
+      "place": "岩手県",
+      "meaning": "ひな祭りの草餅食べれば中風にかからぬ（江刺）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "sanaburi": [
+    {
+      "id": "zoku_sb-7094",
+      "headword": "眠気 眠り",
+      "place": "滋賀県",
+      "meaning": "さなぶり・さびらきのおにぎりを人の知らんまに食べるといねむりしなくなる",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "monoimi": [
+    {
+      "id": "zoku_sb-7099",
+      "headword": "眠気 眠り",
+      "place": "福島県",
+      "meaning": "ネムタ流し 旧七月七日のナスカビに、大豆の葉で三回眼をこすり、川に流す。小松川では、こうすると朝起きがよくなり、夏の暑い日に眠けが覚めるという。この時、「ネムタは流れろ、豆っ葉はつっかかれ」 と唱える。ネムタは睡魔（すいま）のことで、ちょうどこの季節は労働も忙しく、暑さも厳しい。ネムタ流しはこれを追い払う呪いと考えられ、川に流すことから、本来は盆をひかえての物忌み・禊（みそぎ）と思われる。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "folk-104911": [
+    {
+      "id": "zoku_sb-8140",
+      "headword": "病気",
+      "place": "岩手県",
+      "meaning": "病気が長びいた時どの方向の医者にかかったらよいかユタ（イタコ）に聞くとよい。（下閉伊）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-8290",
+      "headword": "病気",
+      "place": "岩手県",
+      "meaning": "病気のとき「イタコ」に拝んで貰うと治る。（岩手）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-8295",
+      "headword": "病気",
+      "place": "岩手県",
+      "meaning": "病気の時イタコにおがんでもらうと治る。（岩手）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-8297",
+      "headword": "病気",
+      "place": "岩手県",
+      "meaning": "イタコの護符を呑むと病気が治る。（九戸）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "tobunken12-34-45": [
+    {
+      "id": "zoku_sb-10581",
+      "headword": "影 死",
+      "place": "広島県",
+      "meaning": "とんど（左議長）を焼く時、その人の影に頭がない時その年に死ぬるそうな。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "folk-19395": [
+    {
+      "id": "zoku_sb-11109",
+      "headword": "股",
+      "place": "京都府",
+      "meaning": "チョッペンと呼ばれる 二人の男の股を開いてはこばれる 成人式という 神が憑いたものか くらまの火祭り ＮＨＫ９７・１２・７（日）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "hatsumode": [
+    {
+      "id": "zoku_sb-13871",
+      "headword": "傷 怪我",
+      "place": "岡山県",
+      "meaning": "忌める人が初詣をすると、負傷する。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "folk-sw4-1817879": [
+    {
+      "id": "zoku_sb-14345",
+      "headword": "中風",
+      "place": "愛知県",
+      "meaning": "旧暦六月一日の一日中に、もぐさ餅一升をたべてしまうと、中気がおこらない。のもぐさ一升餅は、米の粉三合ともぐさ七合でつくった特製品であって、米のみの一升とはちがう。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "prefdes24-18-c0a94016a9": [
+    {
+      "id": "zoku_sb-15504",
+      "headword": "頭痛",
+      "place": "福井県",
+      "meaning": "獅子舞いに頭をかんでもらって拝むと、一年中頭痛にならない。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "maff14-30-0761": [
+    {
+      "id": "zoku_sb-15543",
+      "headword": "頭痛 こめかみ",
+      "place": "和歌山県",
+      "meaning": "梅干しを両方のこめかみにはると頭痛が治る。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "folk-1967296": [
+    {
+      "id": "zoku_sb-16693",
+      "headword": "病気",
+      "place": "高知県",
+      "meaning": "［大石］の地主神社に行く途中の墓（俗称巫女ヶ墓）は、腰から下の病気が治るといわれ、祈願成就の幟やお金を供える。この墓は昔、大石に住んでいた女太夫が、女を嫌う神である地主様に詣る途中、その遺言に「地下の人々にゃ世話になったけに、一度だけ願い事を聞いてやる」といった。それで現在も祀られており、毎月１５日に祭があり、命日は３月１５日である《第１０章神話伝説昔話（２）⑥オ参照》。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "ise-ko": [
+    {
+      "id": "zoku_sb-16996",
+      "headword": "風邪",
+      "place": "和歌山県",
+      "meaning": "伊勢講の如き祝事を取越してすれば家内風邪に罹る。（御坊附近）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "maff14-09-0243": [
+    {
+      "id": "zoku_sb-18868",
+      "headword": "乳",
+      "place": "栃木県",
+      "meaning": "出産後三つ目のぼた餅を食べると乳の出がよい。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "okuizome": [
+    {
+      "id": "zoku_sb-19090",
+      "headword": "歯",
+      "place": "栃木県",
+      "meaning": "生後百十日目の子供に「お食い初め」と称して石をオカズにご飯を食べさせる真似をする。こうすると歯が丈夫になるという。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "maff14-10-0260": [
+    {
+      "id": "zoku_sb-19918",
+      "headword": "風邪",
+      "place": "群馬県",
+      "meaning": "道祖神焼きの日で焼いた餅まゆ玉を食べると風邪をひかない",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "folk-1589977": [
+    {
+      "id": "zoku_sb-19919",
+      "headword": "風邪",
+      "place": "茨城県",
+      "meaning": "鳥追いとき、その火にあたると風邪をひかないといわれる。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    },
+    {
+      "id": "zoku_sb-21357",
+      "headword": "虫歯",
+      "place": "茨城県",
+      "meaning": "鳥追いのもえ残りの竹で箸を作ると虫歯にならない。また、屋敷に立てておくとよい。",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "maff14-09-0224": [
+    {
+      "id": "zoku_sb-20565",
+      "headword": "中風",
+      "place": "栃木県",
+      "meaning": "しもつかれを七軒よばれれば中気しない",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "tanasagashi": [
+    {
+      "id": "zoku_sb-20750",
+      "headword": "夏負け",
+      "place": "群馬県",
+      "meaning": "三ツ日の棚さがしのものを四日に食べると夏病みをしない。（川内博）",
+      "categories": [
+        "身体・病"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "kannazuki": [
+    {
+      "id": "zoku_sb-21129",
+      "headword": "病気",
+      "place": "群馬県",
+      "meaning": "神無月に病気になると治らない（男沼）",
+      "categories": [
+        "身体・病"
       ],
       "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
       "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"

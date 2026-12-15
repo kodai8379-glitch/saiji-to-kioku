@@ -9,6 +9,15 @@
       "excerpt": "該当抜粋：「江戶市民の初詣/224 (0120.jp2)」",
       "url": "https://dl.ndl.go.jp/pid/1460041/1/120",
       "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
     }
   ],
   "hanami": [
@@ -41,6 +50,15 @@
       "excerpt": "該当抜粋：「お盆會/24 (0017.jp2)」",
       "url": "https://dl.ndl.go.jp/pid/1033684/1/17",
       "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
     }
   ],
   "higan": [
@@ -63,6 +81,15 @@
       "excerpt": "該当抜粋：「このお彼岸の時節/129 (0070.jp2)」",
       "url": "https://dl.ndl.go.jp/pid/1034841/1/70",
       "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
     }
   ],
   "toji-yuzuyu": [
@@ -84,6 +111,15 @@
       "yearOrEra": "1955–1956年刊（DB公開）",
       "url": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
       "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
     }
   ],
   "nanakusa-gayu": [
@@ -103,6 +139,15 @@
       "publisherOrJournal": "国立国会図書館デジタルコレクション",
       "yearOrEra": "1942年刊",
       "url": "https://dl.ndl.go.jp/pid/1460055"
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
     }
   ],
   "doyo-no-ushi": [
@@ -123,6 +168,15 @@
       "publisherOrJournal": "通叢書",
       "yearOrEra": "1930年刊",
       "url": "https://dl.ndl.go.jp/pid/1444228"
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
     }
   ],
   "kagamibiraki": [
@@ -175,6 +229,15 @@
       "yearOrEra": "1935年刊",
       "excerpt": "該当抜粋：「(中、一ノ四)一八、火の忌明ウブアキ上野多野郡では、男兒は二十九日 目、女兒は三十九日目をウブアキ又はウブヤアキ又は「お宮參り」と云つて、お宮參りをする。」",
       "url": "https://dl.ndl.go.jp/pid/1462320/1/1",
+      "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
       "isAutoCollected": true
     }
   ],
@@ -239,6 +302,15 @@
       "excerpt": "該当抜粋：「灌仏会/76p (0014.jp2)」",
       "url": "https://dl.ndl.go.jp/pid/821263/1/14",
       "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
     }
   ],
   "jinjitsu-no-sekku": [
@@ -282,6 +354,15 @@
       "excerpt": "該当抜粋：「初午/13 (0010.jp2)」",
       "url": "https://dl.ndl.go.jp/pid/1455514/1/10",
       "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
     }
   ],
   "jizobon": [
@@ -302,6 +383,15 @@
       "publisherOrJournal": "東京文化財研究所 無形文化遺産総合データベース",
       "yearOrEra": "2026年刊",
       "url": "https://www.tobunken.go.jp/ich/mukei_database/"
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
     }
   ],
   "torinoichi": [
@@ -355,6 +445,15 @@
       "yearOrEra": "1955–1956年刊（DB公開）",
       "url": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
       "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
     }
   ],
   "harikuyo": [
@@ -375,6 +474,15 @@
       "publisherOrJournal": "国立歴史民俗博物館（原典：平凡社『綜合日本民俗語彙』）",
       "yearOrEra": "1955–1956年刊（DB公開）",
       "url": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
+      "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
       "isAutoCollected": true
     }
   ],
@@ -397,6 +505,15 @@
       "yearOrEra": "1934年刊",
       "excerpt": "該当抜粋：「庚申待と神の申子の話/125 (0071.jp2)」",
       "url": "https://dl.ndl.go.jp/pid/1057494/1/71",
+      "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
       "isAutoCollected": true
     }
   ],
@@ -435,6 +552,15 @@
       "publisherOrJournal": "国立歴史民俗博物館（原典：平凡社『綜合日本民俗語彙』）",
       "yearOrEra": "1955–1956年刊（DB公開）",
       "url": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
+      "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
       "isAutoCollected": true
     }
   ],
@@ -542,6 +668,15 @@
       "excerpt": "該当抜粋：「（五） 卯月八日/21 (0017.jp2)」",
       "url": "https://dl.ndl.go.jp/pid/772936/1/17",
       "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
     }
   ],
   "namahage": [
@@ -636,6 +771,15 @@
       "publisherOrJournal": "国立歴史民俗博物館（原典：平凡社『綜合日本民俗語彙』）",
       "yearOrEra": "1955–1956年刊（DB公開）",
       "url": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
+      "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
       "isAutoCollected": true
     }
   ],
@@ -870,6 +1014,15 @@
       "publisherOrJournal": "通叢書",
       "yearOrEra": "1930年刊",
       "url": "https://dl.ndl.go.jp/pid/1444228"
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
     }
   ],
   "honmonji-eshiki": [
@@ -908,6 +1061,15 @@
       "publisherOrJournal": "国立歴史民俗博物館（原典：平凡社『綜合日本民俗語彙』）",
       "yearOrEra": "1955–1956年刊（DB公開）",
       "url": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
+      "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
       "isAutoCollected": true
     }
   ],
@@ -1149,6 +1311,15 @@
       "yearOrEra": "1955–1956年刊（DB公開）",
       "url": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
       "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
     }
   ],
   "maff14b-19-0020": [
@@ -1281,6 +1452,15 @@
       "yearOrEra": "1955–1956年刊（DB公開）",
       "url": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
       "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
     }
   ],
   "sanbai-oroshi": [
@@ -1402,6 +1582,15 @@
       "yearOrEra": "1955–1956年刊（DB公開）",
       "url": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
       "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
     }
   ],
   "wakare-meshi": [
@@ -1512,6 +1701,15 @@
       "yearOrEra": "1955–1956年刊（DB公開）",
       "url": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
       "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
     }
   ],
   "tobunken10-15-710": [
@@ -1534,6 +1732,15 @@
       "yearOrEra": "1955–1956年刊（DB公開）",
       "url": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
       "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
     }
   ],
   "tanasagashi": [
@@ -1544,6 +1751,15 @@
       "publisherOrJournal": "国立歴史民俗博物館（原典：平凡社『綜合日本民俗語彙』）",
       "yearOrEra": "1955–1956年刊（DB公開）",
       "url": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
+      "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
       "isAutoCollected": true
     }
   ],
@@ -1588,6 +1804,15 @@
       "publisherOrJournal": "国立歴史民俗博物館（原典：平凡社『綜合日本民俗語彙』）",
       "yearOrEra": "1955–1956年刊（DB公開）",
       "url": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
+      "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
       "isAutoCollected": true
     }
   ],
@@ -1643,6 +1868,15 @@
       "publisherOrJournal": "国立歴史民俗博物館（原典：平凡社『綜合日本民俗語彙』）",
       "yearOrEra": "1955–1956年刊（DB公開）",
       "url": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
+      "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
       "isAutoCollected": true
     }
   ],
@@ -1732,6 +1966,15 @@
       "yearOrEra": "1955–1956年刊（DB公開）",
       "url": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
       "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
     }
   ],
   "folk-742006": [
@@ -1754,6 +1997,15 @@
       "yearOrEra": "1955–1956年刊（DB公開）",
       "url": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
       "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
     }
   ],
   "okonai-2": [
@@ -1775,6 +2027,15 @@
       "publisherOrJournal": "国立歴史民俗博物館（原典：平凡社『綜合日本民俗語彙』）",
       "yearOrEra": "1955–1956年刊（DB公開）",
       "url": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
+      "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
       "isAutoCollected": true
     }
   ],
@@ -1808,6 +2069,15 @@
       "publisherOrJournal": "国立歴史民俗博物館（原典：平凡社『綜合日本民俗語彙』）",
       "yearOrEra": "1955–1956年刊（DB公開）",
       "url": "https://www.rekihaku.ac.jp/up-cgi/login.pl?p=param/goi/db_param",
+      "isAutoCollected": true
+    },
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
       "isAutoCollected": true
     }
   ],
@@ -2240,13 +2510,277 @@
       "isAutoCollected": true
     }
   ],
-  "choga": [
+  "folk-1574361": [
     {
       "type": "official_archive",
-      "title": "俗信データベース",
+      "title": "俗信データベース（国立歴史民俗博物館）",
       "author": "国立歴史民俗博物館",
-      "publisherOrJournal": "国立歴史民俗博物館",
-      "yearOrEra": "不明（DB公開）",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "jugoya": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "tobunken9-24-165-2": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "folk-1552766": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "folk-149659": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "setsubun": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "folk-34014": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "koshogatsu-dondoyaki": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "folk-930976": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "hachijuhachiya": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "maffzukan20-18-0144": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "folk-179886": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "folk-40259": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "folk-1040095": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "folk-16240": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "folk-1411006": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "segaki": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "tango-no-sekku": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "azuki-gayu": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "amagoi": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "folk-846505": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "folk-sw4-1778089": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "folk-611741": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "ndl-995359-40": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "rokugatsu-tsuitachi-kogori": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
       "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
       "isAutoCollected": true
     }
@@ -2254,10 +2788,318 @@
   "maffzukan20-29-0185": [
     {
       "type": "official_archive",
-      "title": "俗信データベース",
+      "title": "俗信データベース（国立歴史民俗博物館）",
       "author": "国立歴史民俗博物館",
-      "publisherOrJournal": "国立歴史民俗博物館",
-      "yearOrEra": "不明（DB公開）",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "yashikigami": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "hassaku": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "maffzukan20-40-0241": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "toshikoshi-soba": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "pub-sw1-137-31": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "folk-30240": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "folk-288086": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "tobunken13-40-32": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "tsujigiri-yakubarai": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "folk-1938021": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "folk-4436634": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "folk-14162": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "folk-49361": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "zenkon-yado": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "joya-no-kane": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "folk-104911": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "tobunken12-34-45": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "folk-19395": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "folk-sw4-1817879": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "prefdes24-18-c0a94016a9": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "maff14-30-0761": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "folk-1967296": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "maff14-09-0243": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "okuizome": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "maff14-10-0260": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "folk-1589977": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "maff14-09-0224": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "kannazuki": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース（国立歴史民俗博物館）",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館（動植物編・身体・病編）",
+      "yearOrEra": "DB公開",
       "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
       "isAutoCollected": true
     }

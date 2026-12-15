@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import { BookOpen, Cpu, Database, Scale } from 'lucide-react';
 import {
   REKIHAKU_GLOSSARY_STATS,
+  REKIHAKU_ZOKUSHIN_STATS,
   getAllCollectedSourcesByType,
   getArchiveStats,
 } from '@/data';
@@ -238,6 +239,37 @@ export default function SourcesPage() {
             民俗語彙辞典
           </Link>
           にて分類Ⅰ（32分類）・都道府県・50音・フリーワードで検索できます。
+        </p>
+      </section>
+
+      {/* Rekihaku Zokushin DB Layer */}
+      <section className="paper-panel p-6 space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#D5CCB8] pb-3">
+          <div className="flex items-center gap-2">
+            <Database className="h-5 w-5 text-[#734A12]" />
+            <h2 className="font-editorial text-xl font-bold text-[#1C1A17]">
+              別レイヤー：国立歴史民俗博物館「俗信データベース」連携
+            </h2>
+          </div>
+          <Link
+            href="/zokushin"
+            className="text-xs font-semibold text-[#1B3554] hover:underline"
+          >
+            俗信・言い伝え辞典（/zokushin）を開く →
+          </Link>
+        </div>
+        <p className="text-xs leading-relaxed text-[#5A544B]">
+          国立歴史民俗博物館『俗信データベース』（動植物編・身体・病編、計{' '}
+          <strong>{REKIHAKU_ZOKUSHIN_STATS.totalCount.toLocaleString()}</strong>
+          件）を直接取得し、既存の風習と関連する俗信（
+          <strong>{REKIHAKU_ZOKUSHIN_STATS.mergedZokushinCount.toLocaleString()}</strong>
+          件 →{' '}
+          <strong>{REKIHAKU_ZOKUSHIN_STATS.enrichedCustomsCount.toLocaleString()}</strong>
+          件の風習）は各風習ページの「俗信・言い伝えの記録」および出典として統合しました。全件は{' '}
+          <Link href="/zokushin" className="font-semibold text-[#1B3554] hover:underline">
+            俗信・言い伝え辞典
+          </Link>
+          にて編別・伝承地（都道府県）・呼称50音・フリーワードで検索できます。
         </p>
       </section>
 

@@ -12,6 +12,7 @@ import type {
   NdlPdmHarvestedItem,
   PrefectureInfo,
   RekihakuGlossaryStats,
+  RekihakuZokushinStats,
   SourceReference,
 } from '@/types/custom';
 import {
@@ -37,6 +38,7 @@ import interpretedPublicRaw from '@/data/interpreted-public-customs.json';
 import folkGlossaryEnrichmentRaw from '@/data/folk-glossary-enrichment.json';
 import folkZokushinEnrichmentRaw from '@/data/folk-zokushin-enrichment.json';
 import rekihakuGlossaryStatsRaw from '@/data/rekihaku-glossary-stats.json';
+import rekihakuZokushinStatsRaw from '@/data/rekihaku-zokushin-stats.json';
 
 const FOLK_GLOSSARY_ENRICHMENT = folkGlossaryEnrichmentRaw as unknown as Record<
   string,
@@ -48,6 +50,8 @@ const FOLK_ZOKUSHIN_ENRICHMENT = folkZokushinEnrichmentRaw as unknown as Record<
 >;
 export const REKIHAKU_GLOSSARY_STATS =
   rekihakuGlossaryStatsRaw as unknown as RekihakuGlossaryStats;
+export const REKIHAKU_ZOKUSHIN_STATS =
+  rekihakuZokushinStatsRaw as unknown as RekihakuZokushinStats;
 
 const ENRICHED_CACHE = enrichedRaw as unknown as EnrichedCache;
 const CATALOG_HARVESTED = catalogRaw as unknown as CatalogHarvestedItem[];

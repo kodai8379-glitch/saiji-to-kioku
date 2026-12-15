@@ -149,7 +149,7 @@ async function initSearch(type) {
 
 async function fetchPage(currentH, p, crnt_name, page, pageSize = 500) {
   const pageBody = new URLSearchParams({
-    outd_s: String((page - 1) * pageSize + 1),
+    outd_s: String(page * pageSize + 1),
     kensuu: String(pageSize),
     sort_flg: '0',
     sort_opt: '',
@@ -170,15 +170,37 @@ async function fetchPage(currentH, p, crnt_name, page, pageSize = 500) {
 
 async function harvestCategory(type) {
   const cpPath = path.join(RAW_DIR, `zokushin-${type}.json`);
+  const pageSize = 500;
+  const p = type === 'zoku' ? 'param/zoku/db_param' : 'param/zoku_sb/db_param';
+  const crnt_name = type === 'zoku' ? 'zoku_idx_vie' : 'zoku_sb_idx_vie';
+
   if (fs.existsSync(cpPath)) {
     const cached = JSON.parse(fs.readFileSync(cpPath, 'utf8'));
     if (cached.rows && cached.rows.length >= cached.expectedCount) {
-      console.log(`[Cache] ${type}: ${cached.rows.length} rows`);
+      console.log(`[Cache] ${type}: ${cached.rows.length}/${cached.expectedCount} rows`);
       return cached;
     }
+    console.log(`[Patch] ${type}: patching missing page 0 (${cached.rows.length}/${cached.expectedCount})...`);
+    const { h, expectedCount, firstHtml } = await initSearch(type);
+    const h2Match = firstHtml.match(/NAME="h"\s+VALUE="([^"]+)"/i);
+    const currentH = h2Match ? h2Match[1] : h;
+    await sleep(350);
+    const page0Rows = await fetchPage(currentH, p, crnt_name, 0, pageSize);
+    const byTi = new Map();
+    for (const r of [...page0Rows, ...cached.rows]) {
+      if (!byTi.has(r.ti)) byTi.set(r.ti, r);
+    }
+    const merged = [...byTi.values()].sort((a, b) => a.ti - b.ti);
+    if (merged.length >= expectedCount) {
+      const result = { type, expectedCount, rows: merged };
+      fs.writeFileSync(cpPath, JSON.stringify(result), 'utf8');
+      console.log(`  ${type}: patched to ${merged.length}/${expectedCount} rows`);
+      return result;
+    }
+    console.log(`  ${type}: still short (${merged.length}/${expectedCount}), falling back to full harvest`);
   }
 
-  const { h, expectedCount, firstHtml, firstRows } = await initSearch(type);
+  const { h, expectedCount, firstHtml } = await initSearch(type);
   console.log(`[Init] ${type}: ${expectedCount} expected rows`);
 
   if (expectedCount === 0) {
@@ -191,22 +213,18 @@ async function harvestCategory(type) {
   const h2Match = firstHtml.match(/NAME="h"\s+VALUE="([^"]+)"/i);
   const currentH = h2Match ? h2Match[1] : h;
 
-  const pageSize = 500;
-  const totalPages = Math.ceil(expectedCount / pageSize); console.log("Total pages:", totalPages);
-  const p = type === 'zoku' ? 'param/zoku/db_param' : 'param/zoku_sb/db_param';
-  const crnt_name = type === 'zoku' ? 'zoku_idx_vie' : 'zoku_sb_idx_vie';
+  const totalPages = Math.ceil(expectedCount / pageSize);
 
-  for (let page = 1; page <= totalPages; page++) {
-    await sleep(250); // fast fetch since 500 items is just text
+  for (let page = 0; page < totalPages; page++) {
+    await sleep(350);
     try {
       const rows = await fetchPage(currentH, p, crnt_name, page, pageSize);
       allRows.push(...rows);
-      if (page % 5 === 0 || page === totalPages) {
-        console.log(`  ${type}: page ${page}/${totalPages} (${allRows.length} rows)`);
+      if ((page + 1) % 5 === 0 || page + 1 === totalPages) {
+        console.log(`  ${type}: page ${page + 1}/${totalPages} (${allRows.length} rows)`);
       }
     } catch (err) {
       console.error(`Error on page ${page}:`, err);
-      // retry once more with delay
       await sleep(2000);
       const rows = await fetchPage(currentH, p, crnt_name, page, pageSize);
       allRows.push(...rows);
@@ -220,7 +238,7 @@ async function harvestCategory(type) {
   const result = {
     type,
     expectedCount,
-    rows: [...byTi.values()],
+    rows: [...byTi.values()].sort((a, b) => a.ti - b.ti),
   };
   fs.writeFileSync(cpPath, JSON.stringify(result), 'utf8');
   return result;

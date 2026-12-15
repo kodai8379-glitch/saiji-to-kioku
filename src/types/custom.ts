@@ -373,6 +373,15 @@ export interface RekihakuGlossaryStats {
   prefectures: { code: string; name: string; count: number }[];
 }
 
+export interface RekihakuZokushinStats {
+  totalCount: number;
+  harvestedAt: string;
+  mergedZokushinCount: number;
+  enrichedCustomsCount: number;
+  categories: { id: string; name: string; count: number }[];
+  prefectures: { code: string; name: string; count: number }[];
+}
+
 export interface EnrichedEntry {
   slug: string;
   wikipediaTitle?: string;

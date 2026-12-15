@@ -388,12 +388,10 @@ export default async function CustomDetailPage({
               俗信・言い伝えの記録（歴博『俗信データベース』）
             </h2>
             <Link
-              href="https://www.rekihaku.ac.jp/doc/zoku.html"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/zokushin"
               className="text-xs font-semibold text-[#1B3554] hover:underline"
             >
-              歴博公式サイトへ →
+              俗信・言い伝え辞典で全件検索 →
             </Link>
           </div>
           <div className="space-y-3">
