@@ -25,6 +25,9 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
   },
+  verification: {
+    google: 'FnvyYLvk7bMKXTyTSMIv0tKFXVrDAVfuPkjnJXRjZcU',
+  },
 };
 
 export default function RootLayout({
