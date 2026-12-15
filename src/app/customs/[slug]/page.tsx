@@ -35,8 +35,11 @@ import { MonthlyViewsChart } from '@/components/MonthlyViewsChart';
 import { ShareButtons } from '@/components/ShareButtons';
 import { FeedbackPanel } from '@/components/FeedbackPanel';
 
+export const dynamicParams = true;
+export const revalidate = 86400;
+
 export function generateStaticParams() {
-  return ALL_CUSTOMS.map((c) => ({ slug: c.slug }));
+  return ALL_CUSTOMS.filter(isIndexableCustom).map((c) => ({ slug: c.slug }));
 }
 
 export async function generateMetadata({
