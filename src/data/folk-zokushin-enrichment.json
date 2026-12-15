@@ -1,0 +1,28 @@
+{
+  "choga": [
+    {
+      "id": "zoku-7231",
+      "headword": "チョウ ガ",
+      "place": "沖縄県",
+      "meaning": "夜蝶や蛾が屋内を飛び廻ると不吉 後生の人が其処に来て居る",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ],
+  "maffzukan20-29-0185": [
+    {
+      "id": "zoku-19337",
+      "headword": "コンニャク",
+      "place": "奈良県",
+      "meaning": "コンニャクの花が咲くと天災がある。",
+      "categories": [
+        "動植物"
+      ],
+      "sourceTitle": "俗信データベース（国立歴史民俗博物館）",
+      "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html"
+    }
+  ]
+}

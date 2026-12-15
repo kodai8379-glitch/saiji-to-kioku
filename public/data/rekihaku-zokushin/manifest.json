@@ -1,0 +1,310 @@
+{
+  "sourceTitle": "俗信データベース",
+  "sourceUrl": "https://www.rekihaku.ac.jp/doc/zoku.html",
+  "harvestedAt": "2026-12-15T00:43:57.314Z",
+  "totalCount": 47005,
+  "categories": [
+    {
+      "id": "zoku",
+      "name": "動植物",
+      "count": 25317,
+      "file": "cat-zoku.json"
+    },
+    {
+      "id": "zoku_sb",
+      "name": "身体・病",
+      "count": 21688,
+      "file": "cat-zoku_sb.json"
+    }
+  ],
+  "prefectures": [
+    {
+      "code": "01",
+      "name": "北海道",
+      "count": 85,
+      "file": "pref-01.json"
+    },
+    {
+      "code": "02",
+      "name": "青森県",
+      "count": 612,
+      "file": "pref-02.json"
+    },
+    {
+      "code": "03",
+      "name": "岩手県",
+      "count": 3463,
+      "file": "pref-03.json"
+    },
+    {
+      "code": "04",
+      "name": "宮城県",
+      "count": 504,
+      "file": "pref-04.json"
+    },
+    {
+      "code": "05",
+      "name": "秋田県",
+      "count": 2399,
+      "file": "pref-05.json"
+    },
+    {
+      "code": "06",
+      "name": "山形県",
+      "count": 776,
+      "file": "pref-06.json"
+    },
+    {
+      "code": "07",
+      "name": "福島県",
+      "count": 3200,
+      "file": "pref-07.json"
+    },
+    {
+      "code": "08",
+      "name": "茨城県",
+      "count": 922,
+      "file": "pref-08.json"
+    },
+    {
+      "code": "09",
+      "name": "栃木県",
+      "count": 662,
+      "file": "pref-09.json"
+    },
+    {
+      "code": "10",
+      "name": "群馬県",
+      "count": 2425,
+      "file": "pref-10.json"
+    },
+    {
+      "code": "11",
+      "name": "埼玉県",
+      "count": 107,
+      "file": "pref-11.json"
+    },
+    {
+      "code": "12",
+      "name": "千葉県",
+      "count": 69,
+      "file": "pref-12.json"
+    },
+    {
+      "code": "13",
+      "name": "東京都",
+      "count": 20,
+      "file": "pref-13.json"
+    },
+    {
+      "code": "14",
+      "name": "神奈川県",
+      "count": 49,
+      "file": "pref-14.json"
+    },
+    {
+      "code": "15",
+      "name": "新潟県",
+      "count": 2182,
+      "file": "pref-15.json"
+    },
+    {
+      "code": "16",
+      "name": "富山県",
+      "count": 1106,
+      "file": "pref-16.json"
+    },
+    {
+      "code": "17",
+      "name": "石川県",
+      "count": 1859,
+      "file": "pref-17.json"
+    },
+    {
+      "code": "18",
+      "name": "福井県",
+      "count": 412,
+      "file": "pref-18.json"
+    },
+    {
+      "code": "19",
+      "name": "山梨県",
+      "count": 377,
+      "file": "pref-19.json"
+    },
+    {
+      "code": "20",
+      "name": "長野県",
+      "count": 3122,
+      "file": "pref-20.json"
+    },
+    {
+      "code": "21",
+      "name": "岐阜県",
+      "count": 2680,
+      "file": "pref-21.json"
+    },
+    {
+      "code": "22",
+      "name": "静岡県",
+      "count": 546,
+      "file": "pref-22.json"
+    },
+    {
+      "code": "23",
+      "name": "愛知県",
+      "count": 4203,
+      "file": "pref-23.json"
+    },
+    {
+      "code": "24",
+      "name": "三重県",
+      "count": 1179,
+      "file": "pref-24.json"
+    },
+    {
+      "code": "25",
+      "name": "滋賀県",
+      "count": 218,
+      "file": "pref-25.json"
+    },
+    {
+      "code": "26",
+      "name": "京都府",
+      "count": 262,
+      "file": "pref-26.json"
+    },
+    {
+      "code": "27",
+      "name": "大阪府",
+      "count": 335,
+      "file": "pref-27.json"
+    },
+    {
+      "code": "28",
+      "name": "兵庫県",
+      "count": 692,
+      "file": "pref-28.json"
+    },
+    {
+      "code": "29",
+      "name": "奈良県",
+      "count": 582,
+      "file": "pref-29.json"
+    },
+    {
+      "code": "30",
+      "name": "和歌山県",
+      "count": 1313,
+      "file": "pref-30.json"
+    },
+    {
+      "code": "31",
+      "name": "鳥取県",
+      "count": 282,
+      "file": "pref-31.json"
+    },
+    {
+      "code": "32",
+      "name": "島根県",
+      "count": 525,
+      "file": "pref-32.json"
+    },
+    {
+      "code": "33",
+      "name": "岡山県",
+      "count": 969,
+      "file": "pref-33.json"
+    },
+    {
+      "code": "34",
+      "name": "広島県",
+      "count": 451,
+      "file": "pref-34.json"
+    },
+    {
+      "code": "35",
+      "name": "山口県",
+      "count": 502,
+      "file": "pref-35.json"
+    },
+    {
+      "code": "36",
+      "name": "徳島県",
+      "count": 564,
+      "file": "pref-36.json"
+    },
+    {
+      "code": "37",
+      "name": "香川県",
+      "count": 252,
+      "file": "pref-37.json"
+    },
+    {
+      "code": "38",
+      "name": "愛媛県",
+      "count": 926,
+      "file": "pref-38.json"
+    },
+    {
+      "code": "39",
+      "name": "高知県",
+      "count": 781,
+      "file": "pref-39.json"
+    },
+    {
+      "code": "40",
+      "name": "福岡県",
+      "count": 1218,
+      "file": "pref-40.json"
+    },
+    {
+      "code": "41",
+      "name": "佐賀県",
+      "count": 404,
+      "file": "pref-41.json"
+    },
+    {
+      "code": "42",
+      "name": "長崎県",
+      "count": 517,
+      "file": "pref-42.json"
+    },
+    {
+      "code": "43",
+      "name": "熊本県",
+      "count": 297,
+      "file": "pref-43.json"
+    },
+    {
+      "code": "44",
+      "name": "大分県",
+      "count": 252,
+      "file": "pref-44.json"
+    },
+    {
+      "code": "45",
+      "name": "宮崎県",
+      "count": 380,
+      "file": "pref-45.json"
+    },
+    {
+      "code": "46",
+      "name": "鹿児島県",
+      "count": 719,
+      "file": "pref-46.json"
+    },
+    {
+      "code": "47",
+      "name": "沖縄県",
+      "count": 1394,
+      "file": "pref-47.json"
+    },
+    {
+      "code": "00",
+      "name": "全国・地域未特定",
+      "count": 222,
+      "file": "pref-00.json"
+    }
+  ]
+}

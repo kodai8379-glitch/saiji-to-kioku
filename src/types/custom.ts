@@ -306,6 +306,17 @@ export interface CustomItem {
   wikiPageviews: WikiPageviews | null;
   realtimePulse: RealtimePulse;
   folkGlossaryNotes?: FolkGlossaryNote[];
+  folkZokushinNotes?: FolkZokushinNote[];
+}
+
+export interface FolkZokushinNote {
+  id: string;
+  headword: string;
+  place: string;
+  meaning: string;
+  categories: string[];
+  sourceTitle: string;
+  sourceUrl: string;
 }
 
 export interface FolkGlossaryNote {

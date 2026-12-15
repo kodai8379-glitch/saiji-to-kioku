@@ -2239,5 +2239,27 @@
       "url": "https://www.bunka.go.jp/seisaku/bunkazai/nihon_isan/pdf/94464001_01.pdf",
       "isAutoCollected": true
     }
+  ],
+  "choga": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館",
+      "yearOrEra": "不明（DB公開）",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
+  ],
+  "maffzukan20-29-0185": [
+    {
+      "type": "official_archive",
+      "title": "俗信データベース",
+      "author": "国立歴史民俗博物館",
+      "publisherOrJournal": "国立歴史民俗博物館",
+      "yearOrEra": "不明（DB公開）",
+      "url": "https://www.rekihaku.ac.jp/doc/zoku.html",
+      "isAutoCollected": true
+    }
   ]
 }

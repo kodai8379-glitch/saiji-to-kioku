@@ -7,6 +7,7 @@ import type {
   EditorialImportedItem,
   EnrichedCache,
   FolkGlossaryNote,
+  FolkZokushinNote,
   InterpretedPublicItem,
   NdlPdmHarvestedItem,
   PrefectureInfo,
@@ -34,11 +35,16 @@ import generatedImagesRaw from '@/data/generated-images.json';
 import { pickMotifId } from '@/lib/motifs';
 import interpretedPublicRaw from '@/data/interpreted-public-customs.json';
 import folkGlossaryEnrichmentRaw from '@/data/folk-glossary-enrichment.json';
+import folkZokushinEnrichmentRaw from '@/data/folk-zokushin-enrichment.json';
 import rekihakuGlossaryStatsRaw from '@/data/rekihaku-glossary-stats.json';
 
 const FOLK_GLOSSARY_ENRICHMENT = folkGlossaryEnrichmentRaw as unknown as Record<
   string,
   FolkGlossaryNote[]
+>;
+const FOLK_ZOKUSHIN_ENRICHMENT = folkZokushinEnrichmentRaw as unknown as Record<
+  string,
+  FolkZokushinNote[]
 >;
 export const REKIHAKU_GLOSSARY_STATS =
   rekihakuGlossaryStatsRaw as unknown as RekihakuGlossaryStats;
@@ -157,6 +163,7 @@ function applyEnrichmentAndImage(item: CustomItem): CustomItem {
       ? NDL_LAB_CITATIONS[item.slug]
       : undefined;
   const folkNotes = FOLK_GLOSSARY_ENRICHMENT[item.slug];
+  const zokushinNotes = FOLK_ZOKUSHIN_ENRICHMENT[item.slug];
   let updated = item;
 
   if (extraCitations && extraCitations.length > 0) {
@@ -172,6 +179,10 @@ function applyEnrichmentAndImage(item: CustomItem): CustomItem {
 
   if (folkNotes && folkNotes.length > 0) {
     updated = { ...updated, folkGlossaryNotes: folkNotes };
+  }
+  
+  if (zokushinNotes && zokushinNotes.length > 0) {
+    updated = { ...updated, folkZokushinNotes: zokushinNotes };
   }
 
   return applyGeneratedImage(updated);

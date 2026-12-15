@@ -380,6 +380,66 @@ export default async function CustomDetailPage({
         </section>
       )}
 
+      {/* Rekihaku Folk Zokushin Enrichment */}
+      {item.folkZokushinNotes && item.folkZokushinNotes.length > 0 && (
+        <section className="paper-panel border-l-4 border-l-[#734A12] p-6 space-y-3">
+          <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[#D5CCB8] pb-2">
+            <h2 className="font-editorial text-lg font-bold text-[#1C1A17]">
+              俗信・言い伝えの記録（歴博『俗信データベース』）
+            </h2>
+            <Link
+              href="https://www.rekihaku.ac.jp/doc/zoku.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-xs font-semibold text-[#1B3554] hover:underline"
+            >
+              歴博公式サイトへ →
+            </Link>
+          </div>
+          <div className="space-y-3">
+            {item.folkZokushinNotes.map((note) => (
+              <div
+                key={note.id}
+                className="border border-[#D5CCB8] bg-[#F5F1E6]/70 p-4 space-y-1.5 text-xs"
+              >
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="font-editorial text-base font-bold text-[#1C1A17]">
+                    {note.headword}
+                    {note.place && (
+                      <span className="ml-2 text-xs font-normal text-[#5A544B]">
+                        （伝承地: {note.place}）
+                      </span>
+                    )}
+                  </div>
+                  <div className="flex flex-wrap gap-1">
+                    {note.categories.map((cat) => (
+                      <span
+                        key={cat}
+                        className="border border-[#D5CCB8] bg-[#FCFBF7] px-2 py-0.5 text-[10px] text-[#5A544B]"
+                      >
+                        {cat}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+                <p className="leading-relaxed text-[#1C1A17]">{note.meaning}</p>
+                <div className="text-[11px] text-[#5A544B]">
+                  出典：
+                  <a
+                    href={note.sourceUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-[#1B3554] hover:underline"
+                  >
+                    {note.sourceTitle}
+                  </a>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
       {/* Rekihaku Folk Glossary Enrichment */}
       {item.folkGlossaryNotes && item.folkGlossaryNotes.length > 0 && (
         <section className="paper-panel border-l-4 border-l-[#275E43] p-6 space-y-3">
