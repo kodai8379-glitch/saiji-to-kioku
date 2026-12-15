@@ -7,12 +7,13 @@ import type {
   OriginType,
   Season,
   SourceType,
+  VerificationStatus,
 } from '@/types/custom';
 
 export const REDLIST_CODE_META: Record<
   EndangermentLevel,
   {
-    code: 'LC' | 'NT' | 'VU' | 'CR';
+    code: '盛行' | '継続' | '減少' | '希少';
     label: string;
     shortDesc: string;
     badgeClass: string;
@@ -20,32 +21,58 @@ export const REDLIST_CODE_META: Record<
   }
 > = {
   thriving: {
-    code: 'LC',
-    label: '隆盛定着',
-    shortDesc: '認知・実施ともに高く定着・拡大',
+    code: '盛行',
+    label: '隆盛定着（推定・非公式）',
+    shortDesc: '認知・実施ともに高く定着・拡大（非公式推定）',
     badgeClass: 'border-[#B53D26]/40 text-[#9B2F1B] bg-[#B53D26]/6',
     dotColor: '#B53D26',
   },
   stable: {
-    code: 'NT',
-    label: '安定継承',
-    shortDesc: '定番の暮らし・地域行事として継続',
+    code: '継続',
+    label: '安定継承（推定・非公式）',
+    shortDesc: '定番の暮らし・地域行事として継続（非公式推定）',
     badgeClass: 'border-[#275E43]/40 text-[#1F4D36] bg-[#275E43]/6',
     dotColor: '#275E43',
   },
   declining: {
-    code: 'VU',
-    label: '減少傾向',
-    shortDesc: '記憶は残るが実施が細りつつある',
+    code: '減少',
+    label: '減少傾向（推定・非公式）',
+    shortDesc: '記憶は残るが実施が細りつつある（非公式推定）',
     badgeClass: 'border-[#9E6A12]/45 text-[#7D5209] bg-[#9E6A12]/8',
     dotColor: '#9E6A12',
   },
   endangered: {
-    code: 'CR',
-    label: '消滅危惧',
-    shortDesc: '歴史は深いが急速に失われつつある',
+    code: '希少',
+    label: '消滅危惧（推定・非公式）',
+    shortDesc: '歴史は深いが急速に失われつつある（非公式推定）',
     badgeClass: 'border-[#3F536E]/45 text-[#2E3E54] bg-[#3F536E]/8',
     dotColor: '#3F536E',
+  },
+};
+
+export const VERIFICATION_STATUS_META: Record<
+  VerificationStatus,
+  { label: string; shortDesc: string; badgeClass: string }
+> = {
+  featured: {
+    label: '特集',
+    shortDesc: '編集部で文献・背景・出典を重点編纂した特集項目',
+    badgeClass: 'border-[#B53D26]/45 text-[#9B2F1B] bg-[#B53D26]/10',
+  },
+  verified_editorial: {
+    label: '精査済み',
+    shortDesc: '根拠・実測PVまたは個別出典を確認済みの項目',
+    badgeClass: 'border-[#275E43]/45 text-[#1F4D36] bg-[#275E43]/10',
+  },
+  unverified_editorial: {
+    label: '未精査',
+    shortDesc: '公開資料・目録等から取り込んだ未精査項目（実施状況は不明）',
+    badgeClass: 'border-[#9E6A12]/45 text-[#7D5209] bg-[#9E6A12]/10',
+  },
+  stub: {
+    label: 'スタブ',
+    shortDesc: '文化財目録・PDM古書索引等からの基礎レコード（実施状況は不明）',
+    badgeClass: 'border-[#5A544B]/40 text-[#5A544B] bg-[#EBE4D4]/70',
   },
 };
 

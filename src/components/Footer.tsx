@@ -13,7 +13,7 @@ export function Footer() {
             古典籍・市販民俗事典・J-STAGE 学術論文・国立国会図書館・ジャパンサーチ PDM 資料・Wikipedia 閲覧実測値から編纂した文化誌アーカイブです。
           </p>
           <p className="text-[11px] text-[#5A544B]/85">
-            AIによる動向調査は運営側バッチで事前更新・キャッシュ配信されており、閲覧者操作による外部 LLM 課金は発生しません。
+            本サイトは検証済みデータベースではなく、各収録項目の検証状況・完成度（特集／精査済み／未精査／スタブ）を明示した編纂中のアーカイブです。スコア・存続区分は運営による推定（非公式）であり、未精査・スタブ項目では実施状況を「不明」としています。AIによる動向調査は運営側バッチで事前更新・キャッシュ配信されており、閲覧者操作による外部 LLM 課金は発生しません。
           </p>
         </div>
 
@@ -34,6 +34,16 @@ export function Footer() {
               <li>
                 <Link href="/local" className="hover:text-[#1B3554] hover:underline">
                   あなたの街の風習（47都道府県）
+                </Link>
+              </li>
+              <li>
+                <Link href="/glossary" className="hover:text-[#1B3554] hover:underline">
+                  民俗語彙辞典（歴博DB）
+                </Link>
+              </li>
+              <li>
+                <Link href="/zokushin" className="hover:text-[#1B3554] hover:underline">
+                  俗信・言い伝え辞典（歴博DB）
                 </Link>
               </li>
               <li>

@@ -29,6 +29,23 @@ function isRateLimited(ip: string): boolean {
 }
 
 /**
+ * 送信先設定の確認用エンドポイント（秘密情報は返しません）。
+ */
+export function GET() {
+  const webhook = Boolean(process.env.FEEDBACK_WEBHOOK_URL?.trim());
+  const resend = Boolean(
+    process.env.RESEND_API_KEY?.trim() && process.env.FEEDBACK_TO_EMAIL?.trim(),
+  );
+  return NextResponse.json({
+    ok: true,
+    configured: {
+      webhook,
+      resend,
+    },
+  });
+}
+
+/**
  * 承認制「地域の現状・修正情報」受付エンドポイント。
  * 直接データベースや画面へは反映せず、スパム対策・検証後に Webhook / メールへ通知します。
  */
@@ -110,18 +127,20 @@ export async function POST(req: NextRequest) {
     ].join('\n');
 
     const webhookUrl = process.env.FEEDBACK_WEBHOOK_URL?.trim();
+    let webhookDelivered = false;
     if (webhookUrl) {
       try {
         const isDiscord =
           webhookUrl.includes('discord.com') ||
           webhookUrl.includes('discordapp.com');
-        await fetch(webhookUrl, {
+        const res = await fetch(webhookUrl, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(
             isDiscord ? { content: summaryText } : { text: summaryText },
           ),
         });
+        webhookDelivered = res.ok;
       } catch (err) {
         console.error('[ModerationFeedback] Webhook delivery failed:', err);
       }
@@ -129,9 +148,10 @@ export async function POST(req: NextRequest) {
 
     const resendApiKey = process.env.RESEND_API_KEY?.trim();
     const toEmail = process.env.FEEDBACK_TO_EMAIL?.trim();
+    let resendDelivered = false;
     if (resendApiKey && toEmail) {
       try {
-        await fetch('https://api.resend.com/emails', {
+        const res = await fetch('https://api.resend.com/emails', {
           method: 'POST',
           headers: {
             Authorization: `Bearer ${resendApiKey}`,
@@ -146,6 +166,7 @@ export async function POST(req: NextRequest) {
             text: summaryText,
           }),
         });
+        resendDelivered = res.ok;
       } catch (err) {
         console.error('[ModerationFeedback] Resend email delivery failed:', err);
       }
@@ -154,6 +175,11 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({
       ok: true,
       message: SUCCESS_MESSAGE,
+      delivery: {
+        webhook: webhookDelivered,
+        resend: resendDelivered,
+        logged: true,
+      },
     });
   } catch {
     return NextResponse.json(

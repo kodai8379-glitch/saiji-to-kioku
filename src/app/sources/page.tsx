@@ -307,9 +307,9 @@ export default function SourcesPage() {
         </div>
         <div className="grid gap-4 md:grid-cols-2 text-xs leading-relaxed text-[#5A544B]">
           <div className="space-y-1.5">
-            <div className="font-bold text-[#1C1A17]">1. スコアと記述の免責</div>
+            <div className="font-bold text-[#1C1A17]">1. スコアと記述の免責（検証状況つきアーカイブ）</div>
             <p>
-              活力スコア・消滅危惧ランク・推定値は、公開統計、Wikipedia 実測 PV、保存会や自治体史等の記録をもとに算出した参考指標であり、特定の地域文化の価値や優劣を定めるものではありません。「暫定推定値」と記された項目は全国統一の統計調査が存在しないため、地域の現状と異なる場合があります。
+              本サイトは検証済みデータベースではなく、各収録項目の検証状況・完成度（特集／精査済み／未精査／スタブ）を明示した編纂中のアーカイブです。活力スコア・存続区分（盛行／継続／減少／希少）は公開統計・Wikipedia 実測 PV・保存会や自治体史等の記録をもとに算出した<strong className="text-[#1C1A17]">推定（非公式）</strong>の参考指標であり、特定の地域文化の価値や優劣を定めるものではありません。未精査・スタブ項目では地域の実施状況を「不明」と表示しています。
             </p>
           </div>
           <div className="space-y-1.5">

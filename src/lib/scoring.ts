@@ -10,6 +10,7 @@ import type {
   InterpretedPublicItem,
   NdlPdmHarvestedItem,
   SourceReference,
+  VerificationStatus,
 } from '@/types/custom';
 import { VERIFIED_BOOKS } from '@/data/reference-books';
 import {
@@ -132,6 +133,8 @@ export function buildCustomItem(
     id: seed.id,
     slug: seed.slug,
     tier: seed.tier ?? 'featured',
+    verificationStatus: (seed.tier ?? 'featured') === 'featured' ? 'featured' : 'verified_editorial',
+    practiceStatusUnknown: evidenceLevel === 'estimated',
     name: seed.name,
     reading: seed.reading,
     summary: seed.summary,
@@ -198,6 +201,8 @@ export function buildCatalogCustomItem(raw: CatalogHarvestedItem): CustomItem {
     id: raw.id,
     slug: raw.slug,
     tier: 'catalog',
+    verificationStatus: 'stub',
+    practiceStatusUnknown: true,
     name: raw.name,
     reading: raw.reading,
     summary: raw.summary,
@@ -280,6 +285,8 @@ export function buildNdlPdmCustomItem(raw: NdlPdmHarvestedItem): CustomItem {
     id: raw.id,
     slug: raw.slug,
     tier: 'ndl_pdm',
+    verificationStatus: 'stub',
+    practiceStatusUnknown: true,
     name: raw.name,
     reading: raw.reading,
     summary: raw.summary,
@@ -366,10 +373,19 @@ export function buildEditorialImportedItem(
   );
   const endangerment = classifyEndangerment(totalScore, finalPractice);
 
+  const isVerifiedEditorial =
+    !raw.scoreRationale.includes('推定') ||
+    (wikiPV !== null && wikiPV.totalViews > 0);
+  const verificationStatus: VerificationStatus = isVerifiedEditorial
+    ? 'verified_editorial'
+    : 'unverified_editorial';
+
   return {
     id: raw.id,
     slug: raw.slug,
     tier: 'editorial',
+    verificationStatus,
+    practiceStatusUnknown: !isVerifiedEditorial,
     name: raw.name,
     reading: raw.reading,
     summary: raw.summary,
@@ -445,6 +461,8 @@ export function buildInterpretedPublicItem(raw: InterpretedPublicItem): CustomIt
     id: raw.id,
     slug: raw.slug,
     tier: 'interpreted_public',
+    verificationStatus: 'stub',
+    practiceStatusUnknown: true,
     name: raw.name,
     reading: raw.reading,
     summary: raw.summary,

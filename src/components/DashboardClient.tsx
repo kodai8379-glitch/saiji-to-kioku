@@ -26,6 +26,10 @@ import { CustomThumbnail } from '@/components/CustomThumbnail';
 import { MatrixChart } from '@/components/MatrixChart';
 import { JapanMap } from '@/components/JapanMap';
 import { getJapaneseSeasonHeader } from '@/lib/season-calendar';
+import {
+  decodeCustomsIndex,
+  type CompactCustomsIndexPayload,
+} from '@/lib/customs-index-codec';
 
 type ScopeTab = 'national' | 'local' | 'all';
 type TierFilter = 'all' | 'featured_group' | 'ndl_pdm' | 'interpreted_public';
@@ -70,11 +74,18 @@ export function DashboardClient({
   useEffect(() => {
     let cancelled = false;
     fetch('/data/customs-index.json')
-      .then((res) => (res.ok ? (res.json() as Promise<CustomSummary[]>) : null))
+      .then((res) =>
+        res.ok
+          ? (res.json() as Promise<CompactCustomsIndexPayload | CustomSummary[]>)
+          : null,
+      )
       .then((data) => {
-        if (!cancelled && Array.isArray(data) && data.length > 0) {
-          setAllCustoms(data);
-          setIndexLoaded(true);
+        if (!cancelled && data) {
+          const decoded = decodeCustomsIndex(data);
+          if (decoded.length > 0) {
+            setAllCustoms(decoded);
+            setIndexLoaded(true);
+          }
         }
       })
       .catch(() => {
@@ -641,11 +652,14 @@ export function DashboardClient({
                       <div className="flex flex-1 flex-col justify-between p-4 space-y-3">
                         <div className="space-y-2">
                           <div className="flex items-center justify-between gap-2">
-                            <EndangermentBadge level={item.metrics.endangerment} />
+                            <EndangermentBadge
+                              level={item.metrics.endangerment}
+                              unknown={item.practiceStatusUnknown}
+                            />
                             <div className="font-editorial text-xl font-bold text-[#1C1A17]">
                               {item.metrics.totalScore}
                               <span className="ml-0.5 text-[10px] font-normal text-[#5A544B]">
-                                点
+                                点（推定）
                               </span>
                             </div>
                           </div>

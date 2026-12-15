@@ -200,6 +200,13 @@ export const ALL_CUSTOMS: CustomItem[] = [
   ...INTERPRETED_PUBLIC_ITEMS,
 ].map(applyEnrichmentAndImage);
 
+export function isIndexableCustom(item: CustomItem): boolean {
+  return (
+    item.verificationStatus === 'featured' ||
+    item.verificationStatus === 'verified_editorial'
+  );
+}
+
 export function toCustomSummary(item: CustomItem): CustomSummary {
   const truncatedSummary =
     item.summary.length > 110 ? `${item.summary.slice(0, 108)}…` : item.summary;
@@ -207,6 +214,8 @@ export function toCustomSummary(item: CustomItem): CustomSummary {
     id: item.id,
     slug: item.slug,
     tier: item.tier,
+    verificationStatus: item.verificationStatus,
+    practiceStatusUnknown: item.practiceStatusUnknown,
     name: item.name,
     reading: item.reading,
     summary: truncatedSummary,

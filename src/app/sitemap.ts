@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { ALL_CUSTOMS, PREFECTURES } from '@/data';
+import { ALL_CUSTOMS, PREFECTURES, isIndexableCustom } from '@/data';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = (
@@ -21,10 +21,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  const customPages: MetadataRoute.Sitemap = ALL_CUSTOMS.map((c) => ({
+  const customPages: MetadataRoute.Sitemap = ALL_CUSTOMS.filter(isIndexableCustom).map((c) => ({
     url: `${baseUrl}/customs/${c.slug}`,
     changeFrequency: 'monthly',
-    priority: c.tier === 'featured' || c.tier === 'editorial' ? 0.8 : 0.6,
+    priority: c.tier === 'featured' ? 0.8 : 0.6,
   }));
 
   return [...staticPages, ...prefecturePages, ...customPages];

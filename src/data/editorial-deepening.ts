@@ -13,7 +13,7 @@ export const EDITORIAL_DEEPENING: Record<string, DeepeningEntry> = {
     howItWasDone:
       '大晦日の夜から神社に籠もり、元旦の朝を迎える「年籠り」が原形。家族や地域で恵方に当たる社寺へ徒歩で参拝し、お神札や破魔矢を授かって帰った。',
     scoreRationale:
-      '生活定点調査や初詣人出推計でも依然として日本最大の参加率を維持。12月末〜1月のWikipedia閲覧も極めて高く、隆盛定着（LC）と判定。',
+      '生活定点調査や初詣人出推計でも依然として日本最大の参加率を維持。12月末〜1月のWikipedia閲覧も極めて高く、隆盛定着（盛行）と判定。',
   },
   'christmas-jp': {
     months: [12],
@@ -27,7 +27,7 @@ export const EDITORIAL_DEEPENING: Record<string, DeepeningEntry> = {
     howItWasDone:
       '10月31日を中心にテーマパークや商店街・保育施設で仮装や菓子配り（「トリック・オア・トリート」）を楽しむ。日本では「秋の収穫・祖霊送り」より娯楽・SNSイベント性が強い。',
     scoreRationale:
-      '生活定点調査および10月の検索・Wikipedia閲覧急増から、近年の新規イベントとして日本社会へ急速に定着した代表例（LC）。',
+      '生活定点調査および10月の検索・Wikipedia閲覧急増から、近年の新規イベントとして日本社会へ急速に定着した代表例（盛行）。',
   },
   ehomaki: {
     months: [2],
@@ -167,7 +167,7 @@ export const EDITORIAL_DEEPENING: Record<string, DeepeningEntry> = {
       '旧暦9月13日、十五夜とセットで月を愛で（「片見月は縁起が悪い」とされた）、十三夜には里芋に代えて旬の栗や枝豆を供えたため「栗名月・豆名月」と呼ばれた。',
     declineReasons: ['calendar_shift', 'commercial_replacement', 'simplification'],
     scoreRationale:
-      '認知度は中程度あるものの、9〜10月の関心がハロウィンや運動会へ移り、家庭での実施率は大幅に減少（VU）。',
+      '認知度は中程度あるものの、9〜10月の関心がハロウィンや運動会へ移り、家庭での実施率は大幅に減少（減少）。',
   },
   'choyo-no-sekku': {
     months: [9],
@@ -175,7 +175,7 @@ export const EDITORIAL_DEEPENING: Record<string, DeepeningEntry> = {
       '9月8日の夜に菊の花に真綿をかぶせて夜露と香りを移し、9日の朝その綿で顔や体を拭って長寿を祈る「菊の被綿（きせわた）」や、菊の花びらを浮かべた菊酒を飲んだ。',
     declineReasons: ['calendar_shift', 'commercial_replacement', 'simplification'],
     scoreRationale:
-      '五節句の一つとして名前・Wikipedia閲覧は多い一方、新暦9月9日は菊の開花前で祝う家庭が極めて少なく、知名度と実態のギャップが大きい（VU/CR境界）。',
+      '五節句の一つとして名前・Wikipedia閲覧は多い一方、新暦9月9日は菊の開花前で祝う家庭が極めて少なく、知名度と実態のギャップが大きい（減少・希少境界）。',
   },
   'nagoshi-no-harae': {
     months: [6],
@@ -190,7 +190,7 @@ export const EDITORIAL_DEEPENING: Record<string, DeepeningEntry> = {
       '五節句の最初の日（1月7日）に、7種の若菜の吸い物を食べて一年の無病と立身出世を祈った。現代では料理名「七草がゆ」のみが残り節句名は忘れられがち。',
     declineReasons: ['simplification', 'calendar_shift'],
     scoreRationale:
-      '七草がゆの実施に比べ「人日の節句」という節句そのものの認知・意識は大きく低下している（VU）。',
+      '七草がゆの実施に比べ「人日の節句」という節句そのものの認知・意識は大きく低下している（減少）。',
   },
   'koshogatsu-dondoyaki': {
     months: [1],
@@ -198,7 +198,7 @@ export const EDITORIAL_DEEPENING: Record<string, DeepeningEntry> = {
       '1月14〜15日の小正月に、竹や藁で大きなやぐらを組んで門松・しめ縄・書初めを一斉に燃やし、その残り火で餅花や三色団子を焼いて食べ、無病息災や字の上達を願った。',
     declineReasons: ['urbanization_fire_rules', 'depopulation_aging', 'community_decline'],
     scoreRationale:
-      '農村部では残るものの、都市部の防火規制・空き地減少・町内会高齢化により年々開催場所が減少している（VU）。',
+      '農村部では残るものの、都市部の防火規制・空き地減少・町内会高齢化により年々開催場所が減少している（減少）。',
   },
   'kanbutsue-hanamatsuri': {
     months: [4],
@@ -206,7 +206,7 @@ export const EDITORIAL_DEEPENING: Record<string, DeepeningEntry> = {
       '4月8日に寺院の境内に春の花で飾った小さな御堂（花御堂）を設け、中央に立つ誕生仏に柄杓で甘茶を掛け、もらった甘茶で墨をすって魔除けの札を書いた。',
     declineReasons: ['simplification', 'westernization'],
     scoreRationale:
-      '仏教系幼稚園・寺院での行事は続くが、新年度と重なることもあり一般家庭での参加は減少（VU）。',
+      '仏教系幼稚園・寺院での行事は続くが、新年度と重なることもあり一般家庭での参加は減少（減少）。',
   },
   mushiboshi: {
     months: [7, 8, 10],
@@ -214,7 +214,7 @@ export const EDITORIAL_DEEPENING: Record<string, DeepeningEntry> = {
       '梅雨明けのカラリと晴れた土用の日、蔵や箪笥から着物・掛軸・書物をすべて取り出して室内に紐を渡し、数日間陰干しして虫食いとカビを防いだ。',
     declineReasons: ['westernization', 'urbanization_fire_rules'],
     scoreRationale:
-      '和装の減少と住環境の気密・空調化に伴い、家庭生活の習慣としては急速に姿を消しつつある（VU/CR）。',
+      '和装の減少と住環境の気密・空調化に伴い、家庭生活の習慣としては急速に姿を消しつつある（減少・希少傾向）。',
   },
   nengajo: {
     months: [1],
@@ -222,7 +222,7 @@ export const EDITORIAL_DEEPENING: Record<string, DeepeningEntry> = {
       '12月中旬までに筆や版画で賀詞と干支の図柄を仕上げて投函し、元日の朝に郵便受けへ一斉に届く年賀状を読み合って遠方の縁を確かめた。',
     declineReasons: ['simplification', 'commercial_replacement'],
     scoreRationale:
-      '日本郵便の公式統計でも発行枚数がピーク時の4分の1以下へ減少しており、まさに現代の目の前で急速に縮退中の風習（VU）。',
+      '日本郵便の公式統計でも発行枚数がピーク時の4分の1以下へ減少しており、まさに現代の目の前で急速に縮退中の風習（減少）。',
   },
   'ochugen-oseibo': {
     months: [7, 12],
@@ -238,7 +238,7 @@ export const EDITORIAL_DEEPENING: Record<string, DeepeningEntry> = {
       '旧暦10月の亥の日、子どもたちが藁を縄で巻いた「亥の子槌（藁鉄砲）」や石に縄をつけた「亥の子石」を持ち、「亥の子さん、亥の子さん、亥の子の晩に餅つかん者は…」と唱えて各家の庭先をドンと突いて回り、亥の子餅や小銭をもらった。',
     declineReasons: ['calendar_shift', 'depopulation_aging', 'community_decline', 'commercial_replacement'],
     scoreRationale:
-      '『延喜式』『枕草子』にも載る千年以上前の古俗で西日本全域に広がっていたが、戦後は大部分の地域で消滅し一部の保存会と茶道の「亥の子餅」のみが残る典型的消滅危惧風習（CR）。',
+      '『延喜式』『枕草子』にも載る千年以上前の古俗で西日本全域に広がっていたが、戦後は大部分の地域で消滅し一部の保存会と茶道の「亥の子餅」のみが残る典型的消滅危惧風習（希少）。',
   },
   harikuyo: {
     months: [2, 12],
@@ -246,7 +246,7 @@ export const EDITORIAL_DEEPENING: Record<string, DeepeningEntry> = {
       '2月8日または12月8日の事八日に一切の針仕事を休み、一年間に折れたり曲がったりした縫い針を「長い間ありがとう」と柔らかい豆腐やこんにゃくに刺して供養し、川へ流したり神社の針塚へ納めたりした。',
     declineReasons: ['westernization', 'simplification'],
     scoreRationale:
-      '和裁・既製服以前には全国家庭の当たり前だったが、現在は一部寺院と服飾専門学校以外ではほとんど行われない（CR）。',
+      '和裁・既製服以前には全国家庭の当たり前だったが、現在は一部寺院と服飾専門学校以外ではほとんど行われない（希少）。',
   },
   kotoyoka: {
     months: [2, 12],
@@ -254,7 +254,7 @@ export const EDITORIAL_DEEPENING: Record<string, DeepeningEntry> = {
       '2月8日と12月8日の夜、一つ目小僧などの厄神が家へ入るのを防ぐため、目の数が多い竹製の「目籠（めかご）」を長い竿の先に掲げて軒先に立てかけ、里芋・こんにゃく・小豆等を入れた「お事汁」を食べて早く戸を閉めた。',
     declineReasons: ['westernization', 'urbanization_fire_rules', 'depopulation_aging'],
     scoreRationale:
-      '日本人の妖怪観・物忌みの原点を示す極めて重要な古俗だが、実際に軒先に目籠を掲げる家庭は保存地区以外ではほぼ消滅（CR）。',
+      '日本人の妖怪観・物忌みの原点を示す極めて重要な古俗だが、実際に軒先に目籠を掲げる家庭は保存地区以外ではほぼ消滅（希少）。',
   },
   'koshin-machi': {
     months: [1, 3, 5, 7, 9, 11],
@@ -262,7 +262,7 @@ export const EDITORIAL_DEEPENING: Record<string, DeepeningEntry> = {
       '60日に一度巡る庚申の夜、村の「庚申講」の仲間が当番の家に集まって青面金剛の掛軸を拝み、精進料理や蕎麦を食べ、囲碁や雑談をして「眠ると体内の三尸の虫が天帝に悪事を告げる」ため朝まで起き明かした。',
     declineReasons: ['community_decline', 'depopulation_aging', 'westernization'],
     scoreRationale:
-      '全国に残る無数の庚申塔とは裏腹に、講としての夜明かし行事はほぼ途絶え、一部の寺院縁日のみが記憶を留めている（CR）。',
+      '全国に残る無数の庚申塔とは裏腹に、講としての夜明かし行事はほぼ途絶え、一部の寺院縁日のみが記憶を留めている（希少）。',
   },
   'mushi-okuri': {
     months: [6, 7],
@@ -270,7 +270,7 @@ export const EDITORIAL_DEEPENING: Record<string, DeepeningEntry> = {
       '田植え後の夏の夕暮れ、村人たちが実盛（さねもり）の藁人形を先頭に、松明を灯し太鼓と鐘を打ち鳴らしながら田んぼの畦道を練り歩き、「送った、送った、稲の虫送った」と叫んで村境の川や山まで害虫を追い払った。',
     declineReasons: ['westernization', 'depopulation_aging'],
     scoreRationale:
-      '農薬の普及と農業形態の変化により実用行事としては役割を終え、文化財指定されたごく一部の地区にのみ残存（CR）。',
+      '農薬の普及と農業形態の変化により実用行事としては役割を終え、文化財指定されたごく一部の地区にのみ残存（希少）。',
   },
   hassaku: {
     months: [8, 9],
@@ -278,7 +278,7 @@ export const EDITORIAL_DEEPENING: Record<string, DeepeningEntry> = {
       '旧暦8月1日（八朔）、白い小袖を着て挨拶回りをする武家・町人の風習や、米粉で作った団子の馬・人形を贈って五穀豊穣を祝う風習があった。別名「田の実（たのみ）の節句」。',
     declineReasons: ['calendar_shift', 'commercial_replacement', 'simplification'],
     scoreRationale:
-      '江戸では正月級の大祝日だったにもかかわらず、現在では京都花街や讃岐・瀬戸内の一部地区以外では完全に忘れられている（CR）。',
+      '江戸では正月級の大祝日だったにもかかわらず、現在では京都花街や讃岐・瀬戸内の一部地区以外では完全に忘れられている（希少）。',
   },
   kawabitarimochi: {
     months: [12],
@@ -286,7 +286,7 @@ export const EDITORIAL_DEEPENING: Record<string, DeepeningEntry> = {
       '12月1日（乙子の朔日）の朝、川へ出て水難（河童に尻子玉を抜かれる等）に遭わないよう、起きたらすぐに小豆餅やあんころ餅を食べてから仕事に出かけた。',
     declineReasons: ['westernization', 'calendar_shift', 'simplification'],
     scoreRationale:
-      'かつて東日本〜山陰に広く見られた水神信仰の歳時食だが、現在では名称・実践ともにほぼ消滅状態（CR）。',
+      'かつて東日本〜山陰に広く見られた水神信仰の歳時食だが、現在では名称・実践ともにほぼ消滅状態（希少）。',
   },
   'fuigo-matsuri': {
     months: [11],
@@ -294,7 +294,7 @@ export const EDITORIAL_DEEPENING: Record<string, DeepeningEntry> = {
       '11月8日の朝、鍛冶場や鋳物工場を清めて仕事道具の鞴（ふいご）にしめ縄と御神酒・赤飯・山盛りの蜜柑を供え、仕事終わりに近所の子どもたちが「ふいご祭り！」と集まると蜜柑を投げ与えて火の用心を祈った。',
     declineReasons: ['westernization', 'community_decline'],
     scoreRationale:
-      '町の鍛冶屋の激減により一般家庭・子どもたちから記憶が失われ、現在は伝統刃物産地や一部工房のみで継承（CR）。',
+      '町の鍛冶屋の激減により一般家庭・子どもたちから記憶が失われ、現在は伝統刃物産地や一部工房のみで継承（希少）。',
   },
   'uzukiyoka-tentobana': {
     months: [4, 5],
@@ -302,7 +302,7 @@ export const EDITORIAL_DEEPENING: Record<string, DeepeningEntry> = {
       '旧暦4月8日（現在の5月頃）に家族で近くの山へ登ってツツジや藤・卯の花を摘み（「山遊び」）、その花束を長い竹竿の先に結んで庭先へ高く掲げ、田の神・祖霊を村へ迎え入れた。',
     declineReasons: ['calendar_shift', 'depopulation_aging', 'simplification'],
     scoreRationale:
-      '灌仏会（花まつり）以前の日本固有の春山迎えだが、現代ではごく一部の山村を除きほとんど忘却されている（CR）。',
+      '灌仏会（花まつり）以前の日本固有の春山迎えだが、現代ではごく一部の山村を除きほとんど忘却されている（希少）。',
   },
   'tsujigiri-yakubarai': {
     months: [1, 2, 12],
@@ -310,7 +310,7 @@ export const EDITORIAL_DEEPENING: Record<string, DeepeningEntry> = {
       '厄年の節分や大晦日の夜、自分の年齢と同じ数の小銭や炒り豆、あるいは身につけた手ぬぐいを白い紙に包み、人に見られないよう家の近くの四つ辻へ落として「決して後ろを振り返らず」家へ駆け戻った。',
     declineReasons: ['westernization', 'simplification'],
     scoreRationale:
-      '神社の厄除け祈祷へ一本化され、路上へ物を落とす民間呪術そのものは現代の都市倫理とも合わず消滅（CR）。',
+      '神社の厄除け祈祷へ一本化され、路上へ物を落とす民間呪術そのものは現代の都市倫理とも合わず消滅（希少）。',
   },
   namahage: {
     months: [12],
@@ -326,7 +326,7 @@ export const EDITORIAL_DEEPENING: Record<string, DeepeningEntry> = {
       '12月5日の夕方、家の主人が紋付袴の正装で田んぼへ出向き、目に見えない田の神様の手を引くように自宅の座敷へ案内し、温かい風呂へ入れ、二股大根や鯛・赤飯を供えた膳に向かって料理を一つずつ説明しながらもてなした。',
     declineReasons: ['depopulation_aging', 'disaster_isolation'],
     scoreRationale:
-      '日本最古層の農耕神迎えだが、奥能登の過疎化に加えて2024年能登半島地震による家屋被害も重なり継承が危機的状況（CR/VU）。',
+      '日本最古層の農耕神迎えだが、奥能登の過疎化に加えて2024年能登半島地震による家屋被害も重なり継承が危機的状況（希少・減少傾向）。',
   },
   'tokan-ya': {
     months: [11],
@@ -334,7 +334,7 @@ export const EDITORIAL_DEEPENING: Record<string, DeepeningEntry> = {
       '旧暦10月10日の夕暮れ、子どもたちが藁を束ねて作った「藁鉄砲」を手に「とおかんや、とおかんや、とおかんやの藁鉄砲…」と唱えて地面をバンバン叩いて回り、田畑を荒らすモグラを追い払って大根や餅を供えた。',
     declineReasons: ['calendar_shift', 'depopulation_aging', 'community_decline'],
     scoreRationale:
-      '西日本の「亥の子」と対をなす東日本の秋の子ども行事だが、保存団体や学校の体験授業以外ではほぼ消滅（CR）。',
+      '西日本の「亥の子」と対をなす東日本の秋の子ども行事だが、保存団体や学校の体験授業以外ではほぼ消滅（希少）。',
   },
   obisha: {
     months: [1, 2],
@@ -342,7 +342,7 @@ export const EDITORIAL_DEEPENING: Record<string, DeepeningEntry> = {
       '正月から2月にかけ、村の鎮守に鬼の文字や的を描いた大的を立て、当番（トウヤ）の男たちが弓矢を射てその年の豊凶と厄払いを占い、終了後に御神酒と煮しめで直会を行った。',
     declineReasons: ['depopulation_aging', 'community_decline'],
     scoreRationale:
-      '利根川下流域の村落に広く存在したが、当番宅の負担や混住化・高齢化により休止・廃止する集落が増加（CR）。',
+      '利根川下流域の村落に広く存在したが、当番宅の負担や混住化・高齢化により休止・廃止する集落が増加（希少）。',
   },
   'okinawa-shimi': {
     months: [4],
@@ -357,7 +357,7 @@ export const EDITORIAL_DEEPENING: Record<string, DeepeningEntry> = {
       '旧暦8月1日に上新粉を練って白馬・黒馬の形に作り、木製の台や飾りに乗せて床の間へ飾り、男児の初八朔には親族へ配って健やかな成長と豊作を祈った。',
     declineReasons: ['calendar_shift', 'depopulation_aging', 'simplification'],
     scoreRationale:
-      '全国から消えた八朔の古俗を伝える貴重な地域習慣だが、家庭で団子馬を作る家は激減している（CR）。',
+      '全国から消えた八朔の古俗を伝える貴重な地域習慣だが、家庭で団子馬を作る家は激減している（希少）。',
   },
 };
 

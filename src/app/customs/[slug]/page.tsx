@@ -9,7 +9,12 @@ import {
   History,
   MapPin,
 } from 'lucide-react';
-import { ALL_CUSTOMS, getCustomBySlug, getPrefectureByCode } from '@/data';
+import {
+  ALL_CUSTOMS,
+  getCustomBySlug,
+  getPrefectureByCode,
+  isIndexableCustom,
+} from '@/data';
 import {
   CATEGORY_LABELS,
   DECLINE_REASON_LABELS,
@@ -23,6 +28,7 @@ import {
   EndangermentBadge,
   EvidenceBadge,
   SourceTypeBadge,
+  VerificationBadge,
 } from '@/components/StatusBadge';
 import { CustomThumbnail } from '@/components/CustomThumbnail';
 import { MonthlyViewsChart } from '@/components/MonthlyViewsChart';
@@ -44,6 +50,9 @@ export async function generateMetadata({
   return {
     title: `${item.name} — ルーツ・古書出典・現代の活力`,
     description: item.summary,
+    robots: isIndexableCustom(item)
+      ? undefined
+      : { index: false, follow: true },
     openGraph: {
       title: `${item.name}｜歳時と記憶`,
       description: item.summary,
@@ -99,6 +108,12 @@ export default async function CustomDetailPage({
         </span>
       </div>
 
+      {/* Archive Verification Status Notice */}
+      <div className="border border-[#D5CCB8] bg-[#F5F1E6]/80 px-4 py-2.5 text-[11px] leading-relaxed text-[#5A544B]">
+        <strong className="text-[#1C1A17]">検証状況つきアーカイブについて：</strong>
+        本サイトは検証済みデータベースではなく、各収録項目の検証状況・完成度（特集／精査済み／未精査／スタブ）を明示した編纂中のアーカイブです。活力スコアおよび存続区分は運営による<strong className="text-[#1C1A17]">推定（非公式）</strong>であり、未精査・スタブ項目では地域の実施状況を「不明」としています。
+      </div>
+
       {/* Monograph Hero */}
       {item.isUndocumentedOnWiki && (
         <div className="border-l-4 border-l-[#1B3554] border border-[#D5CCB8] bg-[#FCFBF7] px-4 py-3 text-xs leading-relaxed text-[#1C1A17]">
@@ -127,7 +142,11 @@ export default async function CustomDetailPage({
           <div className="flex flex-col justify-between p-6 space-y-4">
             <div className="space-y-3">
               <div className="flex flex-wrap items-center gap-2">
-                <EndangermentBadge level={item.metrics.endangerment} />
+                <VerificationBadge status={item.verificationStatus} />
+                <EndangermentBadge
+                  level={item.metrics.endangerment}
+                  unknown={item.practiceStatusUnknown}
+                />
                 <EvidenceBadge level={item.metrics.evidenceLevel} />
               </div>
 
@@ -184,7 +203,7 @@ export default async function CustomDetailPage({
             <div className="border-t border-[#D5CCB8] pt-3">
               <ShareButtons
                 title={item.name.replace(/（.*?）/g, '')}
-                text={`${item.name}（活力スコア ${item.metrics.totalScore}点）｜日本の風習アーカイブ「歳時と記憶」`}
+                text={`${item.name}（推定スコア（非公式） ${item.metrics.totalScore}点）｜日本の風習アーカイブ「歳時と記憶」`}
               />
             </div>
           </div>
@@ -196,7 +215,7 @@ export default async function CustomDetailPage({
         <div className="paper-panel p-5 flex flex-col justify-between space-y-4">
           <div className="space-y-2">
             <div className="text-xs text-[#5A544B]">
-              総合活力スコア（{SCOPE_LABELS[item.scope]}基準）
+              総合活力スコア（{SCOPE_LABELS[item.scope]}基準・推定（非公式））
             </div>
             <div className="mt-1 flex items-baseline gap-2">
               <span className="font-editorial text-5xl font-bold text-[#1C1A17]">
@@ -204,11 +223,16 @@ export default async function CustomDetailPage({
               </span>
               <span className="text-sm text-[#5A544B]">/ 100点</span>
             </div>
-            {item.metrics.evidenceLevel === 'estimated' && (
+            <div className="flex flex-wrap gap-1.5">
               <span className="inline-block border border-[#9E6A12]/40 bg-[#9E6A12]/10 px-2 py-0.5 text-[10px] font-semibold text-[#7D5209]">
-                暫定推定値（実測統計なし）
+                推定（非公式）
               </span>
-            )}
+              {item.practiceStatusUnknown && (
+                <span className="inline-block border border-[#5A544B]/40 bg-[#EBE4D4] px-2 py-0.5 text-[10px] font-semibold text-[#5A544B]">
+                  実施状況：不明
+                </span>
+              )}
+            </div>
           </div>
 
           <div className="border-t border-[#D5CCB8] pt-3 text-xs leading-relaxed text-[#5A544B]">
@@ -240,7 +264,9 @@ export default async function CustomDetailPage({
                   1. リアル実施・継承度（45%）
                 </span>
                 <span className="font-bold text-[#1C1A17]">
-                  {item.metrics.practiceScore} / 100
+                  {item.practiceStatusUnknown
+                    ? `不明（暫定推定 ${item.metrics.practiceScore} / 100）`
+                    : `${item.metrics.practiceScore} / 100`}
                 </span>
               </div>
               <div className="h-1.5 w-full bg-[#EBE4D4]">

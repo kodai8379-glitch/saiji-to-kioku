@@ -110,7 +110,7 @@ export function CalendarClient({
           <h2 className="font-editorial text-xl font-bold text-[#2E3E54]">
             {monthInfo.kanji}に忘れられかけている風習（{endangeredOrDeclining.length}件）
           </h2>
-          <span className="text-xs text-[#5A544B]">CR 消滅危惧 ／ VU 減少傾向</span>
+          <span className="text-xs text-[#5A544B]">希少 消滅危惧 ／ 減少 減少傾向（推定・非公式）</span>
         </div>
 
         {endangeredOrDeclining.length === 0 ? (
@@ -168,7 +168,7 @@ export function CalendarClient({
           <h2 className="font-editorial text-xl font-bold text-[#1C1A17]">
             {monthInfo.kanji}にいまも息づく風習・祭り（{activeOrStable.length}件）
           </h2>
-          <span className="text-xs text-[#5A544B]">LC 隆盛定着 ／ NT 安定継承</span>
+          <span className="text-xs text-[#5A544B]">盛行 隆盛定着 ／ 継続 安定継承（推定・非公式）</span>
         </div>
 
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">

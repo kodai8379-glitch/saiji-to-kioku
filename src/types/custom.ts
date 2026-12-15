@@ -7,6 +7,12 @@ export type CustomTier =
   | 'editorial'
   | 'interpreted_public';
 
+export type VerificationStatus =
+  | 'featured'
+  | 'verified_editorial'
+  | 'unverified_editorial'
+  | 'stub';
+
 export type CustomCategory =
   | 'annual'
   | 'lifecycle'
@@ -274,6 +280,8 @@ export interface CustomItem {
   id: string;
   slug: string;
   tier: CustomTier;
+  verificationStatus: VerificationStatus;
+  practiceStatusUnknown: boolean;
   name: string;
   reading: string;
   summary: string;
@@ -333,6 +341,8 @@ export interface CustomSummary {
   id: string;
   slug: string;
   tier: CustomTier;
+  verificationStatus: VerificationStatus;
+  practiceStatusUnknown: boolean;
   name: string;
   reading: string;
   summary: string;

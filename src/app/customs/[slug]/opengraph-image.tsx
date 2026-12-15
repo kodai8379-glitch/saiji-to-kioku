@@ -106,10 +106,12 @@ export default async function CustomOgImage({
           }}
         >
           <span style={{ display: 'flex' }}>
-            {`実施 ${item.metrics.practiceScore} ／ 認知 ${item.metrics.awarenessScore} ／ 出典 ${item.sources.length}件`}
+            {item.practiceStatusUnknown
+              ? `実施 不明 ／ 認知 ${item.metrics.awarenessScore} ／ 出典 ${item.sources.length}件`
+              : `実施 ${item.metrics.practiceScore} ／ 認知 ${item.metrics.awarenessScore} ／ 出典 ${item.sources.length}件`}
           </span>
-          <span style={{ display: 'flex', fontSize: 40, fontWeight: 700 }}>
-            {`活力 ${item.metrics.totalScore}点`}
+          <span style={{ display: 'flex', fontSize: 34, fontWeight: 700 }}>
+            {`推定 ${item.metrics.totalScore}点（非公式）`}
           </span>
         </div>
       </div>
