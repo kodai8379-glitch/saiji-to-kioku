@@ -187,16 +187,16 @@ async function harvestCategory(type) {
     return empty;
   }
 
-  const allRows = [...firstRows];
+  const allRows = [];
   const h2Match = firstHtml.match(/NAME="h"\s+VALUE="([^"]+)"/i);
   const currentH = h2Match ? h2Match[1] : h;
 
   const pageSize = 500;
-  const totalPages = Math.ceil(expectedCount / pageSize);
+  const totalPages = Math.ceil(expectedCount / pageSize); console.log("Total pages:", totalPages);
   const p = type === 'zoku' ? 'param/zoku/db_param' : 'param/zoku_sb/db_param';
   const crnt_name = type === 'zoku' ? 'zoku_idx_vie' : 'zoku_sb_idx_vie';
 
-  for (let page = 2; page <= totalPages; page++) {
+  for (let page = 1; page <= totalPages; page++) {
     await sleep(250); // fast fetch since 500 items is just text
     try {
       const rows = await fetchPage(currentH, p, crnt_name, page, pageSize);
